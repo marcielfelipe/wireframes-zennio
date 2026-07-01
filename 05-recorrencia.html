@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zennio · Tela 05 · Recorrencia</title>
+
+  <!-- Tabler Icons (CDN) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.5.0/dist/tabler-icons.min.css">
+
+  <!-- Inter font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: #FAFBFC;
+      color: #0F1923;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    body { max-width: 1280px; margin: 0 auto; }
+    .wireframe-header {
+      background: #0F1923;
+      color: #fff;
+      padding: 16px 20px;
+      border-radius: 8px;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .wireframe-header h1 {
+      font-size: 16px;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wireframe-header h1 .num {
+      background: #1A56DB;
+      color: #fff;
+      padding: 3px 10px;
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .wireframe-header .meta {
+      font-size: 12px;
+      color: #94A3B8;
+    }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0,0,0,0);
+      white-space: nowrap;
+      border: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="wireframe-header">
+    <h1>
+      <span class="num">05</span>
+      Zennio · Recorrencia
+    </h1>
+    <span class="meta">Wireframe · Para Claude Design ou time</span>
+  </div>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter', system-ui, -apple-system, sans-serif;background:#FAFBFC;color:#0F1923}
+.shell{display:flex;min-height:680px;border:0.5px solid #F3F4F6;border-radius:8px;overflow:hidden}
+.sidebar{width:200px;flex-shrink:0;background:#FFFFFF;border-right:0.5px solid #F3F4F6;display:flex;flex-direction:column}
+.logo{padding:16px;border-bottom:0.5px solid #F3F4F6;font-weight:500;font-size:15px;display:flex;align-items:center;gap:8px}
+.logo-dot{width:24px;height:24px;border-radius:6px;background:#1A56DB;display:flex;align-items:center;justify-content:center}
+.logo-dot i{font-size:13px;color:#fff}
+.nav{padding:8px;flex:1}
+.nav-section{font-size:11px;color:#9CA3AF;padding:12px 8px 4px;letter-spacing:.5px;text-transform:uppercase}
+.nav-item{display:flex;align-items:center;gap:8px;padding:7px 8px;border-radius:6px;font-size:13px;cursor:pointer;color:#4B5563;margin-bottom:2px}
+.nav-item:hover{background:#F5F7FA}
+.nav-item.active{background:#FEF3C7;color:#854F0B;font-weight:500}
+.nav-item.active i{color:#D97706}
+.nav-item i{font-size:16px;width:16px}
+.nav-badge{margin-left:auto;background:#E24B4A;color:#fff;font-size:10px;font-weight:500;padding:1px 6px;border-radius:10px}
+.nav-badge.green{background:#639922}
+.nav-badge.orange{background:#D97706}
+.sidebar-bottom{padding:12px;border-top:0.5px solid #F3F4F6}
+.store-pill{display:flex;align-items:center;gap:8px;padding:8px;border-radius:6px;background:#F5F7FA}
+.store-avatar{width:28px;height:28px;border-radius:50%;background:#1A56DB;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:500;color:#fff}
+.store-name{font-size:12px;font-weight:500}
+.store-plan{font-size:11px;color:#9CA3AF}
+.main{flex:1;display:flex;flex-direction:column;overflow:hidden}
+.topbar{padding:14px 20px;background:#FFFFFF;border-bottom:0.5px solid #F3F4F6;display:flex;align-items:center;justify-content:space-between;flex-shrink:0}
+.topbar-title{font-size:16px;font-weight:500}
+.topbar-right{display:flex;align-items:center;gap:8px}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:6px;font-size:13px;border:0.5px solid #E5E7EB;background:transparent;cursor:pointer;color:#0F1923}
+.btn-primary{background:#D97706;color:#fff;border-color:#D97706}
+.btn i{font-size:14px}
+.body{flex:1;display:flex;overflow:hidden}
+.list-col{flex:1;overflow-y:auto;padding:20px;display:flex;flex-direction:column;gap:14px}
+.detail-col{width:290px;flex-shrink:0;border-left:0.5px solid #F3F4F6;background:#FFFFFF;overflow-y:auto}
+.summary-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.metric-card{background:#F5F7FA;border-radius:6px;padding:12px 14px}
+.metric-label{font-size:11px;color:#4B5563;margin-bottom:4px;display:flex;align-items:center;gap:5px}
+.metric-label i{font-size:13px}
+.metric-value{font-size:20px;font-weight:500}
+.metric-sub{font-size:10px;color:#9CA3AF;margin-top:2px}
+.info-bar{display:flex;align-items:center;gap:10px;padding:10px 14px;background:#FEF3C7;border:0.5px solid #FAC775;border-radius:6px;font-size:13px;color:#854F0B}
+.info-bar i{font-size:16px;color:#D97706;flex-shrink:0}
+.section-header{display:flex;align-items:center;justify-content:space-between}
+.section-title{font-size:14px;font-weight:500;display:flex;align-items:center;gap:7px}
+.section-title i{font-size:16px;color:#D97706}
+.section-link{font-size:12px;color:#D97706;cursor:pointer}
+.rec-cards{display:flex;flex-direction:column;gap:8px}
+.rec-card{background:#FFFFFF;border:0.5px solid #F3F4F6;border-radius:8px;padding:13px 15px;cursor:pointer;transition:background .1s}
+.rec-card:hover{background:#F5F7FA}
+.rec-card.active{border-color:#FAC775;background:#FFFBEB}
+.rec-card.urgent{border-left:3px solid #D97706;border-radius:0 8px 8px 0}
+.rec-top{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.client-avatar{width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:500;flex-shrink:0}
+.rec-info{flex:1}
+.rec-name{font-size:13px;font-weight:500}
+.rec-product{font-size:12px;color:#4B5563}
+.rec-meta{display:flex;align-items:center;gap:10px;margin-left:auto}
+.badge{font-size:11px;padding:2px 9px;border-radius:10px;font-weight:500;white-space:nowrap}
+.badge-today{background:#FEF3C7;color:#854F0B}
+.badge-tomorrow{background:#EFF6FF;color:#185FA5}
+.badge-soon{background:#F5F7FA;color:#4B5563}
+.badge-conv{background:#EAF3DE;color:#3B6D11}
+.badge-skip{background:#FCEBEB;color:#791F1F}
+.badge-pause{background:#F5F7FA;color:#4B5563}
+.rec-progress{display:flex;align-items:center;gap:8px}
+.cycle-bar{flex:1;height:5px;border-radius:3px;background:#F5F7FA;overflow:hidden}
+.cycle-fill{height:100%;border-radius:3px;background:#D97706}
+.cycle-label{font-size:11px;color:#9CA3AF;white-space:nowrap}
+.rec-footer{display:flex;align-items:center;justify-content:space-between;margin-top:8px}
+.rec-value{font-size:13px;font-weight:500;color:#059669}
+.rec-actions{display:flex;gap:5px}
+.mini-btn{padding:4px 10px;border-radius:6px;border:0.5px solid #E5E7EB;background:transparent;font-size:11px;cursor:pointer;color:#4B5563;display:flex;align-items:center;gap:4px}
+.mini-btn i{font-size:12px}
+.mini-btn.primary{background:#D97706;color:#fff;border-color:#D97706}
+.wa-preview{background:#F0FDF4;border:0.5px solid #9FE1CB;border-radius:6px;padding:10px 12px;font-size:12px;color:#085041;line-height:1.5;margin-top:6px;position:relative}
+.wa-preview-label{font-size:10px;font-weight:500;color:#059669;margin-bottom:4px;display:flex;align-items:center;gap:4px}
+.wa-preview-label i{font-size:12px}
+.detail-section{padding:14px 16px;border-bottom:0.5px solid #F3F4F6}
+.detail-label{font-size:11px;color:#9CA3AF;text-transform:uppercase;letter-spacing:.4px;margin-bottom:10px;display:flex;align-items:center;gap:5px}
+.detail-label i{font-size:13px}
+.stat-row{display:flex;justify-content:space-between;font-size:12px;padding:3px 0}
+.stat-val{font-weight:500}
+.hist-item{font-size:12px;padding:5px 0;border-bottom:0.5px solid #F3F4F6;display:flex;justify-content:space-between;align-items:center}
+.hist-item:last-child{border-bottom:none}
+.hist-ok{color:#059669;font-size:11px;font-weight:500}
+.hist-skip{color:#E24B4A;font-size:11px}
+.config-row{display:flex;align-items:center;justify-content:space-between;padding:6px 0;font-size:12px;border-bottom:0.5px solid #F3F4F6}
+.config-row:last-child{border-bottom:none}
+.config-val{font-weight:500;font-size:12px}
+select-sm{font-size:12px;padding:3px 6px;border-radius:6px;border:0.5px solid #E5E7EB;background:#F5F7FA;color:#0F1923}
+.action-row{display:flex;gap:6px;padding:14px 16px}
+.action-btn{flex:1;padding:7px;border-radius:6px;border:0.5px solid #E5E7EB;background:transparent;font-size:12px;font-weight:500;cursor:pointer;color:#0F1923;display:flex;align-items:center;justify-content:center;gap:5px}
+.action-btn i{font-size:14px}
+.action-btn.primary{background:#D97706;color:#fff;border-color:#D97706}
+</style>
+
+<h2 class="sr-only">Tela de recorrência — motor de reposições automáticas por cliente</h2>
+
+<div class="shell">
+  <div class="sidebar">
+    <div class="logo">
+      <div class="logo-dot"><i class="ti ti-bolt" aria-hidden="true"></i></div>
+      <span>Zennio</span>
+    </div>
+    <div class="nav">
+      <div class="nav-section">Principal</div>
+      <div class="nav-item"><i class="ti ti-layout-dashboard" aria-hidden="true"></i> Painel</div>
+      <div class="nav-item"><i class="ti ti-brand-whatsapp" aria-hidden="true"></i> WhatsApp <span class="nav-badge">12</span></div>
+      <div class="nav-item"><i class="ti ti-shopping-cart" aria-hidden="true"></i> Pedidos <span class="nav-badge">3</span></div>
+      <div class="nav-item"><i class="ti ti-package" aria-hidden="true"></i> Catálogo</div>
+      <div class="nav-section">Canais</div>
+      <div class="nav-item"><i class="ti ti-robot" aria-hidden="true"></i> Agente IA</div>
+      <div class="nav-item"><i class="ti ti-search" aria-hidden="true"></i> IAs externas</div>
+      <div class="nav-item active"><i class="ti ti-refresh" aria-hidden="true"></i> Recorrência <span class="nav-badge orange">5</span></div>
+      <div class="nav-section">Gestão</div>
+      <div class="nav-item"><i class="ti ti-credit-card" aria-hidden="true"></i> Pagamentos</div>
+      <div class="nav-item"><i class="ti ti-truck" aria-hidden="true"></i> Entregas</div>
+      <div class="nav-item"><i class="ti ti-chart-bar" aria-hidden="true"></i> Relatórios</div>
+      <div class="nav-item"><i class="ti ti-settings" aria-hidden="true"></i> Configurações</div>
+    </div>
+    <div class="sidebar-bottom">
+      <div class="store-pill">
+        <div class="store-avatar">DJ</div>
+        <div><div class="store-name">Dalia Varejo</div><div class="store-plan">Plano Growth</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="topbar-title">Recorrência</div>
+      <div class="topbar-right">
+        <button class="btn"><i class="ti ti-chart-bar" aria-hidden="true"></i> Relatório</button>
+        <button class="btn btn-primary"><i class="ti ti-plus" aria-hidden="true"></i> Nova recorrência</button>
+      </div>
+    </div>
+
+    <div class="body">
+      <div class="list-col">
+
+        <div class="summary-row">
+          <div class="metric-card">
+            <div class="metric-label"><i class="ti ti-refresh" aria-hidden="true"></i> Recorrências ativas</div>
+            <div class="metric-value" style="color:#D97706">23</div>
+            <div class="metric-sub">5 disparam hoje</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-label"><i class="ti ti-currency-real" aria-hidden="true"></i> Receita recorrente/mês</div>
+            <div class="metric-value">R$ 4.180</div>
+            <div class="metric-sub">+R$ 420 vs mês passado</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-label"><i class="ti ti-check" aria-hidden="true"></i> Taxa de conversão</div>
+            <div class="metric-value" style="color:#059669">78%</div>
+            <div class="metric-sub">Reposições aceitas</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-label"><i class="ti ti-clock" aria-hidden="true"></i> Próximo disparo</div>
+            <div class="metric-value" style="color:#D97706">18h</div>
+            <div class="metric-sub">Carlos M. · Ração</div>
+          </div>
+        </div>
+
+        <div class="info-bar">
+          <i class="ti ti-robot" aria-hidden="true"></i>
+          <span>O motor de recorrência aprendeu os ciclos de 23 clientes automaticamente. Ele dispara mensagens no melhor momento — antes do produto acabar, nunca depois.</span>
+        </div>
+
+        <div>
+          <div class="section-header" style="margin-bottom:10px">
+            <div class="section-title"><i class="ti ti-clock" aria-hidden="true"></i> Disparando hoje (5)</div>
+            <span class="section-link">Ver todos →</span>
+          </div>
+          <div class="rec-cards">
+
+            <div class="rec-card urgent active">
+              <div class="rec-top">
+                <div class="client-avatar" style="background:#B5D4F4;color:#0C447C">CM</div>
+                <div class="rec-info">
+                  <div class="rec-name">Carlos Mendes</div>
+                  <div class="rec-product">Ração Golden 15kg · Ciclo de 28 dias</div>
+                </div>
+                <div class="rec-meta">
+                  <span class="badge badge-today">Hoje 18h</span>
+                </div>
+              </div>
+              <div class="rec-progress">
+                <div class="cycle-bar"><div class="cycle-fill" style="width:96%"></div></div>
+                <span class="cycle-label">Dia 27/28</span>
+              </div>
+              <div class="wa-preview">
+                <div class="wa-preview-label"><i class="ti ti-brand-whatsapp" aria-hidden="true"></i> Mensagem que será enviada às 18h</div>
+                Oi Carlos! 🐾 A ração do seu pet deve estar quase acabando. Posso separar mais uma Golden 15kg por R$ 189? Frete grátis hoje!
+              </div>
+              <div class="rec-footer">
+                <span class="rec-value">R$ 189 esperados</span>
+                <div class="rec-actions">
+                  <button class="mini-btn"><i class="ti ti-edit" aria-hidden="true"></i> Editar</button>
+                  <button class="mini-btn"><i class="ti ti-player-pause" aria-hidden="true"></i> Pausar</button>
+                  <button class="mini-btn primary"><i class="ti ti-send" aria-hidden="true"></i> Enviar agora</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="rec-card">
+              <div class="rec-top">
+                <div class="client-avatar" style="background:#F5C4B3;color:#712B13">AP</div>
+                <div class="rec-info">
+                  <div class="rec-name">Ana Paula</div>
+                  <div class="rec-product">Shampoo Pantene 400ml · Ciclo de 45 dias</div>
+                </div>
+                <div class="rec-meta">
+                  <span class="badge badge-today">Hoje 19h</span>
+                </div>
+              </div>
+              <div class="rec-progress">
+                <div class="cycle-bar"><div class="cycle-fill" style="width:100%"></div></div>
+                <span class="cycle-label">Dia 45/45</span>
+              </div>
+              <div class="rec-footer">
+                <span class="rec-value">R$ 34 esperados</span>
+                <div class="rec-actions">
+                  <button class="mini-btn"><i class="ti ti-edit" aria-hidden="true"></i> Editar</button>
+                  <button class="mini-btn"><i class="ti ti-player-pause" aria-hidden="true"></i> Pausar</button>
+                  <button class="mini-btn primary"><i class="ti ti-send" aria-hidden="true"></i> Enviar agora</button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div>
+          <div class="section-header" style="margin-bottom:10px">
+            <div class="section-title"><i class="ti ti-calendar" aria-hidden="true"></i> Próximos 7 dias (8)</div>
+            <span class="section-link">Ver todos →</span>
+          </div>
+          <div class="rec-cards">
+
+            <div class="rec-card">
+              <div class="rec-top">
+                <div class="client-avatar" style="background:#EDE9FE;color:#3C3489">PL</div>
+                <div class="rec-info">
+                  <div class="rec-name">Pedro Lima</div>
+                  <div class="rec-product">Café Orfeu 500g · Ciclo de 30 dias</div>
+                </div>
+                <div class="rec-meta">
+                  <span class="badge badge-tomorrow">Amanhã</span>
+                </div>
+              </div>
+              <div class="rec-progress">
+                <div class="cycle-bar"><div class="cycle-fill" style="width:93%"></div></div>
+                <span class="cycle-label">Dia 28/30</span>
+              </div>
+              <div class="rec-footer">
+                <span class="rec-value">R$ 42 esperados</span>
+                <div class="rec-actions">
+                  <button class="mini-btn"><i class="ti ti-edit" aria-hidden="true"></i> Editar</button>
+                  <button class="mini-btn"><i class="ti ti-player-pause" aria-hidden="true"></i> Pausar</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="rec-card">
+              <div class="rec-top">
+                <div class="client-avatar" style="background:#C0DD97;color:#27500A">JR</div>
+                <div class="rec-info">
+                  <div class="rec-name">Julia Ramos</div>
+                  <div class="rec-product">Suplemento Whey 2kg · Ciclo de 60 dias</div>
+                </div>
+                <div class="rec-meta">
+                  <span class="badge badge-soon">28 mai</span>
+                </div>
+              </div>
+              <div class="rec-progress">
+                <div class="cycle-bar"><div class="cycle-fill" style="width:80%"></div></div>
+                <span class="cycle-label">Dia 48/60</span>
+              </div>
+              <div class="rec-footer">
+                <span class="rec-value">R$ 189 esperados</span>
+                <div class="rec-actions">
+                  <button class="mini-btn"><i class="ti ti-edit" aria-hidden="true"></i> Editar</button>
+                  <button class="mini-btn"><i class="ti ti-player-pause" aria-hidden="true"></i> Pausar</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="rec-card">
+              <div class="rec-top">
+                <div class="client-avatar" style="background:#FAC775;color:#633806">RS</div>
+                <div class="rec-info">
+                  <div class="rec-name">Roberto Santos</div>
+                  <div class="rec-product">Cerveja Artesanal IPA 6un · Ciclo de 14 dias</div>
+                </div>
+                <div class="rec-meta">
+                  <span class="badge badge-soon">30 mai</span>
+                </div>
+              </div>
+              <div class="rec-progress">
+                <div class="cycle-bar"><div class="cycle-fill" style="width:71%"></div></div>
+                <span class="cycle-label">Dia 10/14</span>
+              </div>
+              <div class="rec-footer">
+                <span class="rec-value">R$ 98 esperados</span>
+                <div class="rec-actions">
+                  <button class="mini-btn"><i class="ti ti-edit" aria-hidden="true"></i> Editar</button>
+                  <button class="mini-btn"><i class="ti ti-player-pause" aria-hidden="true"></i> Pausar</button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div>
+          <div class="section-header" style="margin-bottom:10px">
+            <div class="section-title"><i class="ti ti-player-pause" aria-hidden="true"></i> Pausadas / Puladas (3)</div>
+            <span class="section-link">Reativar →</span>
+          </div>
+          <div class="rec-cards">
+            <div class="rec-card" style="opacity:.7">
+              <div class="rec-top">
+                <div class="client-avatar" style="background:#FBEAF0;color:#72243E">LF</div>
+                <div class="rec-info">
+                  <div class="rec-name">Luana Ferreira</div>
+                  <div class="rec-product">Ração Golden 15kg · Pausada pelo cliente</div>
+                </div>
+                <div class="rec-meta">
+                  <span class="badge badge-pause">Pausada</span>
+                </div>
+              </div>
+              <div class="rec-footer">
+                <span style="font-size:12px;color:#4B5563">Retorna em 15 jun</span>
+                <div class="rec-actions">
+                  <button class="mini-btn"><i class="ti ti-player-play" aria-hidden="true"></i> Reativar</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="detail-col">
+        <div class="detail-section">
+          <div style="display:flex;align-items:center;gap:8px;margin-bottom:4px">
+            <div class="client-avatar" style="background:#B5D4F4;color:#0C447C;width:34px;height:34px;border-radius:50%;font-size:11px">CM</div>
+            <div>
+              <div style="font-size:14px;font-weight:500">Carlos Mendes</div>
+              <div style="font-size:11px;color:#4B5563">(11) 97654-3210</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="detail-section">
+          <div class="detail-label"><i class="ti ti-chart-bar" aria-hidden="true"></i> Desempenho</div>
+          <div class="stat-row"><span>Recorrências enviadas</span><span class="stat-val">6</span></div>
+          <div class="stat-row"><span>Aceitas</span><span class="stat-val" style="color:#059669">5 (83%)</span></div>
+          <div class="stat-row"><span>Puladas</span><span class="stat-val">1</span></div>
+          <div class="stat-row"><span>Receita gerada</span><span class="stat-val">R$ 945</span></div>
+          <div class="stat-row"><span>Próximo ciclo</span><span class="stat-val">Hoje 18h</span></div>
+        </div>
+
+        <div class="detail-section">
+          <div class="detail-label"><i class="ti ti-history" aria-hidden="true"></i> Histórico de ciclos</div>
+          <div class="hist-item">
+            <div>
+              <div style="font-size:12px">25 abr · Ração 15kg</div>
+              <div style="font-size:11px;color:#4B5563">Aceito em 2h</div>
+            </div>
+            <span class="hist-ok">R$ 189</span>
+          </div>
+          <div class="hist-item">
+            <div>
+              <div style="font-size:12px">28 mar · Ração 15kg</div>
+              <div style="font-size:11px;color:#4B5563">Aceito em 45min</div>
+            </div>
+            <span class="hist-ok">R$ 189</span>
+          </div>
+          <div class="hist-item">
+            <div>
+              <div style="font-size:12px">29 fev · Ração 15kg</div>
+              <div style="font-size:11px;color:#4B5563">Pulado pelo cliente</div>
+            </div>
+            <span class="hist-skip">Pulado</span>
+          </div>
+          <div class="hist-item">
+            <div>
+              <div style="font-size:12px">01 fev · Ração 15kg</div>
+              <div style="font-size:11px;color:#4B5563">Aceito em 1h</div>
+            </div>
+            <span class="hist-ok">R$ 189</span>
+          </div>
+        </div>
+
+        <div class="detail-section">
+          <div class="detail-label"><i class="ti ti-settings" aria-hidden="true"></i> Configurações do ciclo</div>
+          <div class="config-row">
+            <span>Produto</span>
+            <span class="config-val">Ração Golden 15kg</span>
+          </div>
+          <div class="config-row">
+            <span>Ciclo aprendido</span>
+            <span class="config-val">28 dias</span>
+          </div>
+          <div class="config-row">
+            <span>Horário de disparo</span>
+            <span class="config-val">18h (preferência)</span>
+          </div>
+          <div class="config-row">
+            <span>Canal</span>
+            <span class="config-val" style="display:flex;align-items:center;gap:4px"><i class="ti ti-brand-whatsapp" aria-hidden="true" style="font-size:13px;color:#059669"></i> WhatsApp</span>
+          </div>
+          <div class="config-row">
+            <span>Status</span>
+            <span class="config-val" style="color:#D97706">Disparando hoje</span>
+          </div>
+        </div>
+
+        <div class="action-row">
+          <button class="action-btn primary"><i class="ti ti-send" aria-hidden="true"></i> Enviar agora</button>
+          <button class="action-btn"><i class="ti ti-edit" aria-hidden="true"></i> Editar</button>
+          <button class="action-btn"><i class="ti ti-player-pause" aria-hidden="true"></i> Pausar</button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+
+</body>
+</html>

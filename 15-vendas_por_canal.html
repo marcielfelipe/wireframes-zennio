@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Zennio · Tela 15 · Vendas por Canal</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.5.0/dist/tabler-icons.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{font-family:'Inter',system-ui,sans-serif;background:#FAFBFC;color:#0F1923;min-height:100vh;padding:20px}
+body{max-width:1280px;margin:0 auto}
+.wireframe-header{background:#0F1923;color:#fff;padding:16px 20px;border-radius:8px;margin-bottom:16px;display:flex;align-items:center;justify-content:space-between}
+.wireframe-header h1{font-size:16px;font-weight:500;display:flex;align-items:center;gap:8px}
+.wireframe-header .num{background:#1A56DB;color:#fff;padding:3px 10px;border-radius:12px;font-size:12px;font-weight:600}
+.wireframe-header .meta{font-size:12px;color:#94A3B8}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+</style>
+</head>
+<body>
+<div class="wireframe-header">
+<h1><span class="num">15</span>Zennio · Vendas por Canal</h1>
+<span class="meta">Wireframe · Para Claude Design ou time</span>
+</div>
+<style>
+.shell{display:flex;min-height:820px;border:0.5px solid #F3F4F6;border-radius:8px;overflow:hidden}
+.sidebar{width:200px;flex-shrink:0;background:#FFFFFF;border-right:0.5px solid #F3F4F6;display:flex;flex-direction:column}
+.logo{padding:16px;border-bottom:0.5px solid #F3F4F6;font-weight:500;font-size:15px;display:flex;align-items:center;gap:8px}
+.logo-dot{width:24px;height:24px;border-radius:6px;background:#1A56DB;display:flex;align-items:center;justify-content:center}
+.logo-dot i{font-size:13px;color:#fff}
+.nav{padding:8px;flex:1}
+.nav-section{font-size:11px;color:#9CA3AF;padding:12px 8px 4px;letter-spacing:.5px;text-transform:uppercase}
+.nav-item{display:flex;align-items:center;gap:8px;padding:7px 8px;border-radius:6px;font-size:13px;cursor:pointer;color:#4B5563;margin-bottom:2px}
+.nav-item:hover{background:#F5F7FA}
+.nav-item.active{background:#EFF6FF;color:#1A56DB;font-weight:500}
+.nav-item.active i{color:#1A56DB}
+.nav-item i{font-size:16px;width:16px}
+.nb{margin-left:auto;font-size:10px;font-weight:500;padding:1px 6px;border-radius:10px}
+.nb-r{background:#E24B4A;color:#fff}.nb-o{background:#D97706;color:#fff}.nb-g{background:#639922;color:#fff}
+.sidebar-bottom{padding:12px;border-top:0.5px solid #F3F4F6}
+.store-pill{display:flex;align-items:center;gap:8px;padding:8px;border-radius:6px;background:#F5F7FA}
+.store-av{width:28px;height:28px;border-radius:50%;background:#1A56DB;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:500;color:#fff}
+.store-name{font-size:12px;font-weight:500}
+.store-plan{font-size:11px;color:#9CA3AF}
+.main{flex:1;display:flex;flex-direction:column;overflow:hidden}
+.topbar{padding:14px 20px;background:#FFFFFF;border-bottom:0.5px solid #F3F4F6;display:flex;align-items:center;justify-content:space-between;flex-shrink:0}
+.topbar-title{font-size:16px;font-weight:500}
+.topbar-right{display:flex;align-items:center;gap:8px}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:6px;font-size:13px;border:0.5px solid #E5E7EB;background:transparent;cursor:pointer;color:#0F1923}
+.btn i{font-size:14px}
+.period-tabs{display:flex;gap:4px}
+.ptab{font-size:12px;padding:5px 12px;border-radius:10px;border:0.5px solid #E5E7EB;cursor:pointer;color:#4B5563}
+.ptab.active{background:#1A56DB;color:#fff;border-color:#1A56DB;font-weight:500}
+.content{flex:1;overflow-y:auto;padding:20px;display:flex;flex-direction:column;gap:16px}
+.top-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.tm{background:#F5F7FA;border-radius:6px;padding:12px 14px}
+.tm-label{font-size:11px;color:#4B5563;margin-bottom:4px;display:flex;align-items:center;gap:4px}
+.tm-label i{font-size:13px}
+.tm-val{font-size:22px;font-weight:500;margin-bottom:3px}
+.tm-delta{font-size:11px;display:flex;align-items:center;gap:3px}
+.up{color:#059669}.dn{color:#E24B4A}
+.compare-card{background:#FFFFFF;border:0.5px solid #F3F4F6;border-radius:8px;padding:16px}
+.cc-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.cc-title{font-size:14px;font-weight:500;display:flex;align-items:center;gap:7px}
+.cc-title i{font-size:16px;color:#1A56DB}
+.cc-toggle{display:flex;gap:4px}
+.cct{font-size:11px;padding:4px 10px;border-radius:10px;border:0.5px solid #E5E7EB;cursor:pointer;color:#4B5563}
+.cct.active{background:#0F1923;color:#fff;border-color:#0F1923;font-weight:500}
+.bar-row{display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:0.5px dashed #F3F4F6}
+.bar-row:last-child{border-bottom:none}
+.bar-icon{width:30px;height:30px;border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.bar-icon i{font-size:15px}
+.bar-name{font-size:12px;font-weight:500;width:120px;flex-shrink:0}
+.bar-wrap{flex:1;height:26px;background:#F5F7FA;border-radius:4px;overflow:hidden}
+.bar-fill{height:100%;display:flex;align-items:center;padding:0 10px;color:#fff;font-size:11px;font-weight:500}
+.bar-val{font-size:12px;font-weight:500;width:90px;text-align:right;flex-shrink:0}
+.bar-pct{font-size:11px;color:#4B5563;width:50px;text-align:right;flex-shrink:0}
+.ch-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ch-card{background:#FFFFFF;border:0.5px solid #F3F4F6;border-radius:8px;overflow:hidden}
+.ch-card.champion{border-color:#9FE1CB;border-top:3px solid #059669}
+.ch-card.weak{border-color:#FAC775}
+.ch-head{padding:12px 14px;display:flex;align-items:center;gap:10px;border-bottom:0.5px solid #F3F4F6}
+.ch-ico{width:36px;height:36px;border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.ch-ico i{font-size:18px}
+.ch-name{font-size:14px;font-weight:500}
+.ch-sub{font-size:11px;color:#4B5563;margin-top:1px}
+.ch-status{margin-left:auto;font-size:10px;padding:3px 9px;border-radius:10px;font-weight:500}
+.cs-champion{background:#EAF3DE;color:#27500A}
+.cs-good{background:#EFF6FF;color:#0C447C}
+.cs-warn{background:#FEF3C7;color:#633806}
+.cs-low{background:#FCEBEB;color:#791F1F}
+.cs-new{background:#EDE9FE;color:#3C3489}
+.ch-body{padding:12px 14px}
+.ch-kpis{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-bottom:12px;padding-bottom:10px;border-bottom:0.5px solid #F3F4F6}
+.kpi{text-align:center}
+.kpi-val{font-size:16px;font-weight:500;margin-bottom:2px}
+.kpi-label{font-size:10px;color:#9CA3AF;line-height:1.2}
+.ch-top{font-size:11px;color:#4B5563;margin-bottom:6px;display:flex;justify-content:space-between}
+.top-prod{display:flex;align-items:center;gap:8px;padding:4px 0;font-size:12px}
+.tp-num{width:18px;height:18px;border-radius:50%;background:#F5F7FA;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:500;color:#4B5563;flex-shrink:0}
+.tp-name{flex:1}
+.tp-qty{color:#4B5563;font-size:11px}
+.ch-action{margin-top:8px;padding-top:8px;border-top:0.5px dashed #F3F4F6;font-size:11px;color:#4B5563;display:flex;align-items:center;gap:5px}
+.ch-action i{font-size:13px}
+.act-good{color:#059669}.act-warn{color:#D97706}.act-bad{color:#E24B4A}
+.cat-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:10px}
+.cat-cell{background:#F5F7FA;border-radius:6px;padding:8px 10px}
+.cat-name{font-size:11px;color:#4B5563;margin-bottom:3px}
+.cat-val{font-size:13px;font-weight:500}
+.cat-pct{font-size:10px;color:#9CA3AF;margin-top:1px}
+.insight-card{background:#FFFFFF;border:0.5px solid #F3F4F6;border-radius:8px;padding:14px}
+.ins-title{font-size:13px;font-weight:500;margin-bottom:10px;display:flex;align-items:center;gap:6px;color:#1A56DB}
+.ins-title i{font-size:15px}
+.ins-row{display:flex;align-items:flex-start;gap:10px;padding:9px;border-radius:6px;margin-bottom:6px}
+.ins-row:last-child{margin-bottom:0}
+.ins-ico{width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.ins-ico i{font-size:14px}
+.ins-name{font-size:12px;font-weight:500;margin-bottom:2px}
+.ins-desc{font-size:11px;line-height:1.5}
+</style>
+
+<div class="shell">
+<div class="sidebar">
+<div class="logo"><div class="logo-dot"><i class="ti ti-bolt"></i></div><span>Zennio</span></div>
+<div class="nav">
+<div class="nav-section">Principal</div>
+<div class="nav-item"><i class="ti ti-layout-dashboard"></i> Painel</div>
+<div class="nav-item active"><i class="ti ti-broadcast"></i> Vendas por Canal</div>
+<div class="nav-item"><i class="ti ti-brand-whatsapp"></i> WhatsApp <span class="nb nb-r">12</span></div>
+<div class="nav-item"><i class="ti ti-shopping-cart"></i> Pedidos</div>
+<div class="nav-item"><i class="ti ti-package"></i> Catalogo</div>
+<div class="nav-section">Automacao</div>
+<div class="nav-item"><i class="ti ti-robot"></i> Motor IA <span class="nb nb-g">14</span></div>
+<div class="nav-item"><i class="ti ti-list-check"></i> Fila Manual <span class="nb nb-r">8</span></div>
+<div class="nav-section">Oportunidades</div>
+<div class="nav-item"><i class="ti ti-target-arrow"></i> Recuperacao <span class="nb nb-r">47</span></div>
+<div class="nav-item"><i class="ti ti-refresh"></i> Recorrencia <span class="nb nb-o">5</span></div>
+<div class="nav-section">Gestao</div>
+<div class="nav-item"><i class="ti ti-trending-up"></i> Ranking Produtos</div>
+<div class="nav-item"><i class="ti ti-chart-bar"></i> Relatorios</div>
+<div class="nav-item"><i class="ti ti-users"></i> Gestores</div>
+<div class="nav-item"><i class="ti ti-settings"></i> Configuracoes</div>
+</div>
+<div class="sidebar-bottom"><div class="store-pill"><div class="store-av">DJ</div><div><div class="store-name">Dalia Varejo</div><div class="store-plan">Plano Growth</div></div></div></div>
+</div>
+
+<div class="main">
+<div class="topbar">
+<div class="topbar-title">Vendas por Canal</div>
+<div class="topbar-right">
+<div class="period-tabs"><div class="ptab">7 dias</div><div class="ptab active">30 dias</div><div class="ptab">90 dias</div></div>
+<button class="btn"><i class="ti ti-download"></i> Exportar</button>
+</div>
+</div>
+
+<div class="content">
+
+<div class="top-metrics">
+<div class="tm"><div class="tm-label"><i class="ti ti-currency-real"></i> Receita total</div><div class="tm-val" style="color:#059669">R$ 48.234</div><div class="tm-delta up">+22% vs ant</div></div>
+<div class="tm"><div class="tm-label"><i class="ti ti-package"></i> Produtos vendidos</div><div class="tm-val">189</div><div class="tm-delta up">+31 unidades</div></div>
+<div class="tm"><div class="tm-label"><i class="ti ti-crown"></i> Canal lider</div><div class="tm-val" style="color:#059669">WhatsApp</div><div class="tm-delta" style="color:#4B5563">71% · R$ 34.246</div></div>
+<div class="tm"><div class="tm-label"><i class="ti ti-percentage"></i> Conversao media</div><div class="tm-val" style="color:#1A56DB">62%</div><div class="tm-delta up">+5pts vs ant</div></div>
+</div>
+
+<div class="compare-card">
+<div class="cc-header">
+<div class="cc-title"><i class="ti ti-chart-bar"></i> Comparativo de canais</div>
+<div class="cc-toggle"><div class="cct active">Receita</div><div class="cct">Quantidade</div><div class="cct">Conversao</div><div class="cct">Ticket medio</div></div>
+</div>
+
+<div class="bar-row"><div class="bar-icon" style="background:#DCFCE7"><i class="ti ti-brand-whatsapp" style="color:#059669"></i></div><div class="bar-name">WhatsApp</div><div class="bar-wrap"><div class="bar-fill" style="width:100%;background:#059669">134 vendas</div></div><div class="bar-val">R$ 34.246</div><div class="bar-pct">71%</div></div>
+
+<div class="bar-row"><div class="bar-icon" style="background:#EFF6FF"><i class="ti ti-message-circle" style="color:#1A56DB"></i></div><div class="bar-name">ChatGPT</div><div class="bar-wrap"><div class="bar-fill" style="width:21%;background:#1A56DB">26 vendas</div></div><div class="bar-val">R$ 7.184</div><div class="bar-pct">15%</div></div>
+
+<div class="bar-row"><div class="bar-icon" style="background:#EDE9FE"><i class="ti ti-search" style="color:#7C3AED"></i></div><div class="bar-name">Perplexity</div><div class="bar-wrap"><div class="bar-fill" style="width:13%;background:#7C3AED">19 vendas</div></div><div class="bar-val">R$ 4.412</div><div class="bar-pct">9%</div></div>
+
+<div class="bar-row"><div class="bar-icon" style="background:#FFF0F5"><i class="ti ti-brand-instagram" style="color:#E1306C"></i></div><div class="bar-name">Instagram DM</div><div class="bar-wrap"><div class="bar-fill" style="width:8%;background:#E1306C">7 vendas</div></div><div class="bar-val">R$ 1.587</div><div class="bar-pct">3%</div></div>
+
+<div class="bar-row"><div class="bar-icon" style="background:#E1F5EE"><i class="ti ti-robot" style="color:#0D9488"></i></div><div class="bar-name">Claude (MCP)</div><div class="bar-wrap"><div class="bar-fill" style="width:5%;background:#0D9488">3 vendas</div></div><div class="bar-val">R$ 805</div><div class="bar-pct">2%</div></div>
+
+<div class="bar-row"><div class="bar-icon" style="background:#F5F7FA"><i class="ti ti-world" style="color:#4B5563"></i></div><div class="bar-name">Site direto</div><div class="bar-wrap"><div class="bar-fill" style="width:0%;background:#9CA3AF"></div></div><div class="bar-val" style="color:#9CA3AF">R$ 0</div><div class="bar-pct" style="color:#9CA3AF">0%</div></div>
+</div>
+
+<div class="ch-grid">
+
+<div class="ch-card champion">
+<div class="ch-head">
+<div class="ch-ico" style="background:#DCFCE7"><i class="ti ti-brand-whatsapp" style="color:#059669"></i></div>
+<div><div class="ch-name">WhatsApp Business</div><div class="ch-sub">Agente IA + conversas humanas</div></div>
+<span class="ch-status cs-champion">Lider</span>
+</div>
+<div class="ch-body">
+<div class="ch-kpis">
+<div class="kpi"><div class="kpi-val" style="color:#059669">R$ 34.246</div><div class="kpi-label">Receita</div></div>
+<div class="kpi"><div class="kpi-val">134</div><div class="kpi-label">Produtos</div></div>
+<div class="kpi"><div class="kpi-val" style="color:#059669">74%</div><div class="kpi-label">Conversao</div></div>
+</div>
+<div class="ch-top"><span>Top produtos no canal</span><span>30 dias</span></div>
+<div class="top-prod"><div class="tp-num">1</div><div class="tp-name">Salomon Speedcross 6</div><div class="tp-qty">28 un. · R$ 20.972</div></div>
+<div class="top-prod"><div class="tp-num">2</div><div class="tp-name">Columbia Montrail Trinity</div><div class="tp-qty">19 un. · R$ 11.381</div></div>
+<div class="top-prod"><div class="tp-num">3</div><div class="tp-name">Deuter Trail 30L</div><div class="tp-qty">12 un. · R$ 10.788</div></div>
+<div class="cat-grid">
+<div class="cat-cell"><div class="cat-name">Calcados</div><div class="cat-val">R$ 21.4k</div><div class="cat-pct">62%</div></div>
+<div class="cat-cell"><div class="cat-name">Mochilas</div><div class="cat-val">R$ 8.2k</div><div class="cat-pct">24%</div></div>
+<div class="cat-cell"><div class="cat-name">Acessorios</div><div class="cat-val">R$ 4.6k</div><div class="cat-pct">14%</div></div>
+</div>
+<div class="ch-action act-good"><i class="ti ti-trophy"></i> Canal de maior conversao. Mantenha o agente sempre ativo.</div>
+</div>
+</div>
+
+<div class="ch-card">
+<div class="ch-head">
+<div class="ch-ico" style="background:#EFF6FF"><i class="ti ti-message-circle" style="color:#1A56DB"></i></div>
+<div><div class="ch-name">ChatGPT</div><div class="ch-sub">Via GPT Actions + ACP</div></div>
+<span class="ch-status cs-good">Crescendo</span>
+</div>
+<div class="ch-body">
+<div class="ch-kpis">
+<div class="kpi"><div class="kpi-val" style="color:#1A56DB">R$ 7.184</div><div class="kpi-label">Receita</div></div>
+<div class="kpi"><div class="kpi-val">26</div><div class="kpi-label">Produtos</div></div>
+<div class="kpi"><div class="kpi-val">58%</div><div class="kpi-label">Conversao</div></div>
+</div>
+<div class="ch-top"><span>Top produtos no canal</span><span>30 dias</span></div>
+<div class="top-prod"><div class="tp-num">1</div><div class="tp-name">Salomon Speedcross 6</div><div class="tp-qty">6 un. · R$ 4.494</div></div>
+<div class="top-prod"><div class="tp-num">2</div><div class="tp-name">Columbia Titanium Jacket</div><div class="tp-qty">2 un. · R$ 2.398</div></div>
+<div class="top-prod"><div class="tp-num">3</div><div class="tp-name">Camelbak Hydrobak</div><div class="tp-qty">1 un. · R$ 289</div></div>
+<div class="cat-grid">
+<div class="cat-cell"><div class="cat-name">Calcados</div><div class="cat-val">R$ 4.5k</div><div class="cat-pct">63%</div></div>
+<div class="cat-cell"><div class="cat-name">Jaquetas</div><div class="cat-val">R$ 2.4k</div><div class="cat-pct">33%</div></div>
+<div class="cat-cell"><div class="cat-name">Hidratacao</div><div class="cat-val">R$ 289</div><div class="cat-pct">4%</div></div>
+</div>
+<div class="ch-action act-good"><i class="ti ti-trending-up"></i> +38% no periodo. ChatGPT esta descobrindo seu catalogo.</div>
+</div>
+</div>
+
+<div class="ch-card">
+<div class="ch-head">
+<div class="ch-ico" style="background:#EDE9FE"><i class="ti ti-search" style="color:#7C3AED"></i></div>
+<div><div class="ch-name">Perplexity Shopping</div><div class="ch-sub">Feed de produtos + UCP</div></div>
+<span class="ch-status cs-good">Bom ritmo</span>
+</div>
+<div class="ch-body">
+<div class="ch-kpis">
+<div class="kpi"><div class="kpi-val" style="color:#7C3AED">R$ 4.412</div><div class="kpi-label">Receita</div></div>
+<div class="kpi"><div class="kpi-val">19</div><div class="kpi-label">Produtos</div></div>
+<div class="kpi"><div class="kpi-val">52%</div><div class="kpi-label">Conversao</div></div>
+</div>
+<div class="ch-top"><span>Top produtos no canal</span><span>30 dias</span></div>
+<div class="top-prod"><div class="tp-num">1</div><div class="tp-name">Deuter Trail 30L</div><div class="tp-qty">5 un. · R$ 4.495</div></div>
+<div class="top-prod"><div class="tp-num">2</div><div class="tp-name">Salomon Speedcross 6</div><div class="tp-qty">3 un. · R$ 2.247</div></div>
+<div class="top-prod"><div class="tp-num">3</div><div class="tp-name">Trail Socks Injinji</div><div class="tp-qty">8 un. · R$ 472</div></div>
+<div class="cat-grid">
+<div class="cat-cell"><div class="cat-name">Mochilas</div><div class="cat-val">R$ 2.4k</div><div class="cat-pct">55%</div></div>
+<div class="cat-cell"><div class="cat-name">Calcados</div><div class="cat-val">R$ 1.5k</div><div class="cat-pct">35%</div></div>
+<div class="cat-cell"><div class="cat-name">Acessorios</div><div class="cat-val">R$ 472</div><div class="cat-pct">10%</div></div>
+</div>
+<div class="ch-action act-good"><i class="ti ti-bulb"></i> Mochilas vendem mais aqui que no WhatsApp. Investigar por que.</div>
+</div>
+</div>
+
+<div class="ch-card weak">
+<div class="ch-head">
+<div class="ch-ico" style="background:#FFF0F5"><i class="ti ti-brand-instagram" style="color:#E1306C"></i></div>
+<div><div class="ch-name">Instagram DM</div><div class="ch-sub">Comment-to-DM + Shopping</div></div>
+<span class="ch-status cs-warn">Subutilizado</span>
+</div>
+<div class="ch-body">
+<div class="ch-kpis">
+<div class="kpi"><div class="kpi-val" style="color:#E1306C">R$ 1.587</div><div class="kpi-label">Receita</div></div>
+<div class="kpi"><div class="kpi-val">7</div><div class="kpi-label">Produtos</div></div>
+<div class="kpi"><div class="kpi-val">38%</div><div class="kpi-label">Conversao</div></div>
+</div>
+<div class="ch-top"><span>Top produtos no canal</span><span>30 dias</span></div>
+<div class="top-prod"><div class="tp-num">1</div><div class="tp-name">Columbia Titanium Jacket</div><div class="tp-qty">2 un. · R$ 2.398</div></div>
+<div class="top-prod"><div class="tp-num">2</div><div class="tp-name">Trail Socks Injinji</div><div class="tp-qty">3 un. · R$ 177</div></div>
+<div class="top-prod"><div class="tp-num">3</div><div class="tp-name">Buff Original</div><div class="tp-qty">2 un. · R$ 156</div></div>
+<div class="cat-grid">
+<div class="cat-cell"><div class="cat-name">Jaquetas</div><div class="cat-val">R$ 1.2k</div><div class="cat-pct">76%</div></div>
+<div class="cat-cell"><div class="cat-name">Acessorios</div><div class="cat-val">R$ 333</div><div class="cat-pct">21%</div></div>
+<div class="cat-cell"><div class="cat-name">Outros</div><div class="cat-val">R$ 47</div><div class="cat-pct">3%</div></div>
+</div>
+<div class="ch-action act-warn"><i class="ti ti-alert-triangle"></i> 4 automacoes Comment-to-DM ainda desativadas. Ativar para crescer.</div>
+</div>
+</div>
+
+<div class="ch-card">
+<div class="ch-head">
+<div class="ch-ico" style="background:#E1F5EE"><i class="ti ti-robot" style="color:#0D9488"></i></div>
+<div><div class="ch-name">Claude (MCP)</div><div class="ch-sub">Via Model Context Protocol</div></div>
+<span class="ch-status cs-new">Inicial</span>
+</div>
+<div class="ch-body">
+<div class="ch-kpis">
+<div class="kpi"><div class="kpi-val" style="color:#0D9488">R$ 805</div><div class="kpi-label">Receita</div></div>
+<div class="kpi"><div class="kpi-val">3</div><div class="kpi-label">Produtos</div></div>
+<div class="kpi"><div class="kpi-val">42%</div><div class="kpi-label">Conversao</div></div>
+</div>
+<div class="ch-top"><span>Top produtos no canal</span><span>30 dias</span></div>
+<div class="top-prod"><div class="tp-num">1</div><div class="tp-name">Salomon Speedcross 6</div><div class="tp-qty">1 un. · R$ 749</div></div>
+<div class="top-prod"><div class="tp-num">2</div><div class="tp-name">Buff Original</div><div class="tp-qty">2 un. · R$ 156</div></div>
+<div class="cat-grid">
+<div class="cat-cell"><div class="cat-name">Calcados</div><div class="cat-val">R$ 749</div><div class="cat-pct">93%</div></div>
+<div class="cat-cell"><div class="cat-name">Acessorios</div><div class="cat-val">R$ 156</div><div class="cat-pct">7%</div></div>
+<div class="cat-cell" style="opacity:.5"><div class="cat-name">-</div><div class="cat-val">-</div></div>
+</div>
+<div class="ch-action act-good"><i class="ti ti-rocket"></i> Canal novo crescendo. MCP em adocao no Claude Desktop.</div>
+</div>
+</div>
+
+<div class="ch-card weak">
+<div class="ch-head">
+<div class="ch-ico" style="background:#F5F7FA"><i class="ti ti-world" style="color:#4B5563"></i></div>
+<div><div class="ch-name">Site proprio</div><div class="ch-sub">Sem plugin Zennio instalado</div></div>
+<span class="ch-status cs-low">Sem atividade</span>
+</div>
+<div class="ch-body">
+<div class="ch-kpis">
+<div class="kpi"><div class="kpi-val" style="color:#9CA3AF">R$ 0</div><div class="kpi-label">Receita</div></div>
+<div class="kpi"><div class="kpi-val" style="color:#9CA3AF">0</div><div class="kpi-label">Produtos</div></div>
+<div class="kpi"><div class="kpi-val" style="color:#9CA3AF">-</div><div class="kpi-label">Conversao</div></div>
+</div>
+<div style="font-size:11px;color:#4B5563;margin:8px 0;line-height:1.5">O Zennio ainda nao esta instalado no site da loja. Ative o widget conversacional para capturar conversoes.</div>
+<div class="ch-action act-bad"><i class="ti ti-alert-circle"></i> Estimativa de receita perdida: R$ 4.800/mes - instale o widget.</div>
+</div>
+</div>
+
+</div>
+
+<div class="insight-card">
+<div class="ins-title"><i class="ti ti-brain"></i> Insights gerados pela IA - analise dos canais nos ultimos 30 dias</div>
+
+<div class="ins-row" style="background:#EAF3DE">
+<div class="ins-ico" style="background:#C0DD97"><i class="ti ti-trending-up" style="color:#27500A"></i></div>
+<div>
+<div class="ins-name" style="color:#27500A">WhatsApp tem ticket medio 28% maior que IAs externas</div>
+<div class="ins-desc" style="color:#27500A">Vendas WhatsApp: R$ 255 medio. ChatGPT/Perplexity: R$ 200 medio. O agente faz upsell melhor que IAs externas. Considere treinar o agente para sugerir mochila ao vender tenis de trilha.</div>
+</div>
+</div>
+
+<div class="ins-row" style="background:#FEF3C7">
+<div class="ins-ico" style="background:#FAC775"><i class="ti ti-alert-triangle" style="color:#633806"></i></div>
+<div>
+<div class="ins-name" style="color:#633806">Instagram esta perdendo oportunidades por automacoes desativadas</div>
+<div class="ins-desc" style="color:#633806">Comment-to-DM nao foi ativado em 4 gatilhos. 312 comentarios com intencao de compra detectada nos ultimos 30 dias, apenas 7 viraram venda. Potencial: R$ 8.400/mes adicionais.</div>
+</div>
+</div>
+
+<div class="ins-row" style="background:#EFF6FF">
+<div class="ins-ico" style="background:#B5D4F4"><i class="ti ti-bulb" style="color:#0C447C"></i></div>
+<div>
+<div class="ins-name" style="color:#0C447C">Mochilas vendem 2.3x mais no Perplexity que no WhatsApp</div>
+<div class="ins-desc" style="color:#0C447C">Usuarios do Perplexity fazem queries mais especificas tipo "mochila 30L para trilha tecnica". O catalogo enriquecido responde bem. Considere criar conteudo educacional sobre mochilas no site.</div>
+</div>
+</div>
+
+<div class="ins-row" style="background:#FCEBEB">
+<div class="ins-ico" style="background:#F09595"><i class="ti ti-world" style="color:#791F1F"></i></div>
+<div>
+<div class="ins-name" style="color:#791F1F">Site proprio com zero vendas - instale o widget do Zennio</div>
+<div class="ins-desc" style="color:#791F1F">100% das visitas saem sem virar conversa ou venda. Estimativa: 800 visitantes/mes x 6% conversao potencial = R$ 4.800/mes recuperaveis ao instalar o widget conversacional.</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zennio · Tela 04 · Pedidos</title>
+
+  <!-- Tabler Icons (CDN) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.5.0/dist/tabler-icons.min.css">
+
+  <!-- Inter font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: #FAFBFC;
+      color: #0F1923;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    body { max-width: 1280px; margin: 0 auto; }
+    .wireframe-header {
+      background: #0F1923;
+      color: #fff;
+      padding: 16px 20px;
+      border-radius: 8px;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .wireframe-header h1 {
+      font-size: 16px;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wireframe-header h1 .num {
+      background: #1A56DB;
+      color: #fff;
+      padding: 3px 10px;
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .wireframe-header .meta {
+      font-size: 12px;
+      color: #94A3B8;
+    }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0,0,0,0);
+      white-space: nowrap;
+      border: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="wireframe-header">
+    <h1>
+      <span class="num">04</span>
+      Zennio · Pedidos
+    </h1>
+    <span class="meta">Wireframe · Para Claude Design ou time</span>
+  </div>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter', system-ui, -apple-system, sans-serif;background:#FAFBFC;color:#0F1923}
+.shell{display:flex;min-height:680px;border:0.5px solid #F3F4F6;border-radius:8px;overflow:hidden}
+.sidebar{width:200px;flex-shrink:0;background:#FFFFFF;border-right:0.5px solid #F3F4F6;display:flex;flex-direction:column}
+.logo{padding:16px;border-bottom:0.5px solid #F3F4F6;font-weight:500;font-size:15px;display:flex;align-items:center;gap:8px}
+.logo-dot{width:24px;height:24px;border-radius:6px;background:#1A56DB;display:flex;align-items:center;justify-content:center}
+.logo-dot i{font-size:13px;color:#fff}
+.nav{padding:8px;flex:1}
+.nav-section{font-size:11px;color:#9CA3AF;padding:12px 8px 4px;letter-spacing:.5px;text-transform:uppercase}
+.nav-item{display:flex;align-items:center;gap:8px;padding:7px 8px;border-radius:6px;font-size:13px;cursor:pointer;color:#4B5563;margin-bottom:2px}
+.nav-item:hover{background:#F5F7FA}
+.nav-item.active{background:#EFF6FF;color:#1A56DB;font-weight:500}
+.nav-item.active i{color:#1A56DB}
+.nav-item i{font-size:16px;width:16px}
+.nav-badge{margin-left:auto;background:#E24B4A;color:#fff;font-size:10px;font-weight:500;padding:1px 6px;border-radius:10px}
+.nav-badge.green{background:#639922}
+.sidebar-bottom{padding:12px;border-top:0.5px solid #F3F4F6}
+.store-pill{display:flex;align-items:center;gap:8px;padding:8px;border-radius:6px;background:#F5F7FA}
+.store-avatar{width:28px;height:28px;border-radius:50%;background:#1A56DB;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:500;color:#fff}
+.store-name{font-size:12px;font-weight:500}
+.store-plan{font-size:11px;color:#9CA3AF}
+.main{flex:1;display:flex;flex-direction:column;overflow:hidden}
+.topbar{padding:14px 20px;background:#FFFFFF;border-bottom:0.5px solid #F3F4F6;display:flex;align-items:center;justify-content:space-between;flex-shrink:0}
+.topbar-title{font-size:16px;font-weight:500}
+.topbar-right{display:flex;align-items:center;gap:8px}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:6px;font-size:13px;border:0.5px solid #E5E7EB;background:transparent;cursor:pointer;color:#0F1923}
+.btn i{font-size:14px}
+.body{flex:1;display:flex;overflow:hidden}
+.list-panel{flex:1;display:flex;flex-direction:column;overflow:hidden}
+.content{flex:1;overflow-y:auto;padding:20px;display:flex;flex-direction:column;gap:14px}
+.summary-row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.metric-card{background:#F5F7FA;border-radius:6px;padding:11px 13px}
+.metric-label{font-size:11px;color:#4B5563;margin-bottom:4px;display:flex;align-items:center;gap:4px}
+.metric-label i{font-size:13px}
+.metric-value{font-size:19px;font-weight:500}
+.metric-sub{font-size:10px;color:#9CA3AF;margin-top:2px}
+.toolbar{display:flex;align-items:center;gap:8px;background:#FFFFFF;border:0.5px solid #F3F4F6;border-radius:8px;padding:10px 14px}
+.toolbar input{flex:1;padding:6px 10px;border-radius:6px;border:0.5px solid #E5E7EB;background:#F5F7FA;font-size:13px;color:#0F1923}
+.filter-tabs{display:flex;gap:4px}
+.tab{font-size:12px;padding:4px 12px;border-radius:10px;border:0.5px solid #E5E7EB;cursor:pointer;color:#4B5563;background:transparent;white-space:nowrap}
+.tab.active{background:#1A56DB;color:#fff;border-color:#1A56DB;font-weight:500}
+.orders-table{background:#FFFFFF;border:0.5px solid #F3F4F6;border-radius:8px;overflow:hidden}
+.table-head{display:grid;grid-template-columns:0.7fr 1.8fr 1.2fr 0.9fr 1fr 1.1fr 0.8fr;background:#F5F7FA;border-bottom:0.5px solid #F3F4F6}
+.th{font-size:11px;color:#4B5563;padding:9px 12px;font-weight:500;text-transform:uppercase;letter-spacing:.4px}
+.order-row{display:grid;grid-template-columns:0.7fr 1.8fr 1.2fr 0.9fr 1fr 1.1fr 0.8fr;border-bottom:0.5px solid #F3F4F6;cursor:pointer;transition:background .1s}
+.order-row:hover{background:#F5F7FA}
+.order-row.active{background:#EFF6FF}
+.order-row:last-child{border-bottom:none}
+.td{padding:10px 12px;font-size:13px;display:flex;align-items:center;gap:6px}
+.order-id{font-weight:500;color:#1A56DB}
+.client-avatar{width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:500;flex-shrink:0}
+.badge{font-size:11px;padding:2px 9px;border-radius:10px;font-weight:500;white-space:nowrap}
+.badge-pend{background:#FEF3C7;color:#854F0B}
+.badge-paid{background:#EFF6FF;color:#185FA5}
+.badge-prep{background:#EDE9FE;color:#3C3489}
+.badge-sent{background:#E6F1FB;color:#0C447C}
+.badge-transit{background:#EAF3DE;color:#27500A}
+.badge-done{background:#D1FAE5;color:#085041}
+.badge-cancel{background:#FCEBEB;color:#791F1F}
+.channel-icon{width:18px;height:18px;border-radius:4px;display:flex;align-items:center;justify-content:center}
+.detail-panel{width:300px;flex-shrink:0;border-left:0.5px solid #F3F4F6;background:#FFFFFF;overflow-y:auto;display:flex;flex-direction:column}
+.detail-top{padding:14px 16px;border-bottom:0.5px solid #F3F4F6}
+.detail-order-id{font-size:18px;font-weight:500;margin-bottom:2px}
+.detail-date{font-size:12px;color:#4B5563}
+.detail-section{padding:14px 16px;border-bottom:0.5px solid #F3F4F6}
+.detail-label{font-size:11px;color:#9CA3AF;text-transform:uppercase;letter-spacing:.4px;margin-bottom:10px;display:flex;align-items:center;gap:5px}
+.detail-label i{font-size:13px}
+.timeline{display:flex;flex-direction:column;gap:0}
+.tl-item{display:flex;gap:10px;position:relative}
+.tl-line{display:flex;flex-direction:column;align-items:center}
+.tl-dot{width:10px;height:10px;border-radius:50%;flex-shrink:0;margin-top:3px}
+.tl-dot-done{background:#059669}
+.tl-dot-active{background:#1A56DB;box-shadow:0 0 0 3px #EFF6FF}
+.tl-dot-pend{background:#E5E7EB}
+.tl-connector{width:1px;background:#F3F4F6;flex:1;margin:3px 0;min-height:18px}
+.tl-connector-done{background:#059669}
+.tl-body{padding-bottom:14px}
+.tl-title{font-size:13px;font-weight:500}
+.tl-title.done{color:#0F1923}
+.tl-title.active{color:#1A56DB}
+.tl-title.pend{color:#9CA3AF}
+.tl-sub{font-size:11px;color:#4B5563;margin-top:2px}
+.tl-time{font-size:10px;color:#9CA3AF;margin-top:1px}
+.product-item{display:flex;align-items:center;gap:10px;padding:6px 0;border-bottom:0.5px solid #F3F4F6}
+.product-item:last-child{border-bottom:none}
+.prod-thumb-sm{width:32px;height:32px;border-radius:6px;background:#F5F7FA;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.prod-thumb-sm i{font-size:16px;color:#4B5563}
+.prod-detail-name{font-size:12px;font-weight:500}
+.prod-detail-sub{font-size:11px;color:#4B5563}
+.price-row{display:flex;justify-content:space-between;font-size:12px;padding:3px 0}
+.price-row.total{font-weight:500;font-size:13px;border-top:0.5px solid #F3F4F6;padding-top:8px;margin-top:4px}
+.payment-chip{display:flex;align-items:center;gap:8px;padding:8px 10px;background:#F5F7FA;border-radius:6px;margin-bottom:8px}
+.payment-chip i{font-size:16px;color:#059669}
+.payment-status{font-size:12px;font-weight:500}
+.payment-time{font-size:11px;color:#4B5563}
+.tracking-box{background:#F5F7FA;border-radius:6px;padding:10px;margin-bottom:8px}
+.tracking-code{font-size:12px;font-family:'JetBrains Mono', 'Courier New', monospace;color:#1A56DB;font-weight:500}
+.tracking-carrier{font-size:11px;color:#4B5563;margin-top:2px}
+.wa-notif{display:flex;align-items:center;gap:6px;font-size:11px;color:#059669;margin-top:4px}
+.wa-notif i{font-size:13px}
+.action-row{display:flex;gap:6px;padding:14px 16px}
+.action-btn{flex:1;padding:7px;border-radius:6px;border:0.5px solid #E5E7EB;background:transparent;font-size:12px;font-weight:500;cursor:pointer;color:#0F1923;display:flex;align-items:center;justify-content:center;gap:5px}
+.action-btn i{font-size:14px}
+.action-btn.danger{border-color:#F09595;color:#A32D2D}
+</style>
+
+<h2 class="sr-only">Tela de pedidos — gestão completa com pagamento, entrega e rastreamento</h2>
+
+<div class="shell">
+  <div class="sidebar">
+    <div class="logo">
+      <div class="logo-dot"><i class="ti ti-bolt" aria-hidden="true"></i></div>
+      <span>Zennio</span>
+    </div>
+    <div class="nav">
+      <div class="nav-section">Principal</div>
+      <div class="nav-item"><i class="ti ti-layout-dashboard" aria-hidden="true"></i> Painel</div>
+      <div class="nav-item"><i class="ti ti-brand-whatsapp" aria-hidden="true"></i> WhatsApp <span class="nav-badge">12</span></div>
+      <div class="nav-item active"><i class="ti ti-shopping-cart" aria-hidden="true"></i> Pedidos <span class="nav-badge">3</span></div>
+      <div class="nav-item"><i class="ti ti-package" aria-hidden="true"></i> Catálogo</div>
+      <div class="nav-section">Canais</div>
+      <div class="nav-item"><i class="ti ti-robot" aria-hidden="true"></i> Agente IA</div>
+      <div class="nav-item"><i class="ti ti-search" aria-hidden="true"></i> IAs externas</div>
+      <div class="nav-item"><i class="ti ti-refresh" aria-hidden="true"></i> Recorrência <span class="nav-badge green">5</span></div>
+      <div class="nav-section">Gestão</div>
+      <div class="nav-item"><i class="ti ti-credit-card" aria-hidden="true"></i> Pagamentos</div>
+      <div class="nav-item"><i class="ti ti-truck" aria-hidden="true"></i> Entregas</div>
+      <div class="nav-item"><i class="ti ti-chart-bar" aria-hidden="true"></i> Relatórios</div>
+      <div class="nav-item"><i class="ti ti-settings" aria-hidden="true"></i> Configurações</div>
+    </div>
+    <div class="sidebar-bottom">
+      <div class="store-pill">
+        <div class="store-avatar">DJ</div>
+        <div><div class="store-name">Dalia Varejo</div><div class="store-plan">Plano Growth</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="topbar-title">Pedidos</div>
+      <div class="topbar-right">
+        <button class="btn"><i class="ti ti-download" aria-hidden="true"></i> Exportar</button>
+        <button class="btn"><i class="ti ti-printer" aria-hidden="true"></i> Etiquetas</button>
+      </div>
+    </div>
+
+    <div class="body">
+      <div class="list-panel">
+        <div class="content">
+
+          <div class="summary-row">
+            <div class="metric-card">
+              <div class="metric-label"><i class="ti ti-clock" aria-hidden="true"></i> Aguardando pagamento</div>
+              <div class="metric-value" style="color:#D97706">3</div>
+              <div class="metric-sub">PIX gerado</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-label"><i class="ti ti-package" aria-hidden="true"></i> Preparando envio</div>
+              <div class="metric-value" style="color:#7C3AED">5</div>
+              <div class="metric-sub">Etiqueta pronta</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-label"><i class="ti ti-truck" aria-hidden="true"></i> Em trânsito</div>
+              <div class="metric-value" style="color:#1A56DB">12</div>
+              <div class="metric-sub">Rastreio ativo</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-label"><i class="ti ti-check" aria-hidden="true"></i> Entregues hoje</div>
+              <div class="metric-value" style="color:#059669">8</div>
+              <div class="metric-sub">Notif. WhatsApp enviada</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-label"><i class="ti ti-currency-real" aria-hidden="true"></i> Faturado hoje</div>
+              <div class="metric-value">R$ 4.280</div>
+              <div class="metric-sub">28 pedidos no mês</div>
+            </div>
+          </div>
+
+          <div class="toolbar">
+            <input type="text" placeholder="Buscar por pedido, cliente ou produto..." aria-label="Buscar pedido">
+            <div class="filter-tabs">
+              <div class="tab active">Todos</div>
+              <div class="tab">Aguardando</div>
+              <div class="tab">Preparando</div>
+              <div class="tab">Em trânsito</div>
+              <div class="tab">Entregues</div>
+            </div>
+          </div>
+
+          <div class="orders-table">
+            <div class="table-head">
+              <div class="th">Pedido</div>
+              <div class="th">Cliente</div>
+              <div class="th">Produto</div>
+              <div class="th">Total</div>
+              <div class="th">Pagamento</div>
+              <div class="th">Status</div>
+              <div class="th">Canal</div>
+            </div>
+
+            <div class="order-row active" onclick="">
+              <div class="td"><span class="order-id">#1085</span></div>
+              <div class="td">
+                <div class="client-avatar" style="background:#9FE1CB;color:#085041">MS</div>
+                Maria Silva
+              </div>
+              <div class="td" style="font-size:12px">Salomon Speedcross 6 · nº38</div>
+              <div class="td">R$ 749</div>
+              <div class="td"><span class="badge badge-pend">PIX pendente</span></div>
+              <div class="td"><span class="badge badge-pend">Aguardando pgto</span></div>
+              <div class="td">
+                <div class="channel-icon" style="background:#DCFCE7" title="WhatsApp"><i class="ti ti-brand-whatsapp" aria-hidden="true" style="font-size:12px;color:#059669"></i></div>
+              </div>
+            </div>
+
+            <div class="order-row" onclick="">
+              <div class="td"><span class="order-id">#1084</span></div>
+              <div class="td">
+                <div class="client-avatar" style="background:#B5D4F4;color:#0C447C">CM</div>
+                Carlos Mendes
+              </div>
+              <div class="td" style="font-size:12px">Ração Golden 15kg</div>
+              <div class="td">R$ 189</div>
+              <div class="td"><span class="badge badge-paid">PIX confirmado</span></div>
+              <div class="td"><span class="badge badge-prep">Preparando</span></div>
+              <div class="td">
+                <div class="channel-icon" style="background:#DCFCE7" title="WhatsApp"><i class="ti ti-brand-whatsapp" aria-hidden="true" style="font-size:12px;color:#059669"></i></div>
+              </div>
+            </div>
+
+            <div class="order-row" onclick="">
+              <div class="td"><span class="order-id">#1083</span></div>
+              <div class="td">
+                <div class="client-avatar" style="background:#F5C4B3;color:#712B13">AP</div>
+                Ana Paula
+              </div>
+              <div class="td" style="font-size:12px">Deuter Trail 30L</div>
+              <div class="td">R$ 899</div>
+              <div class="td"><span class="badge badge-paid">Cartão aprovado</span></div>
+              <div class="td"><span class="badge badge-sent">Enviado</span></div>
+              <div class="td">
+                <div class="channel-icon" style="background:#EDE9FE" title="MCP/IA"><i class="ti ti-robot" aria-hidden="true" style="font-size:12px;color:#7C3AED"></i></div>
+              </div>
+            </div>
+
+            <div class="order-row" onclick="">
+              <div class="td"><span class="order-id">#1082</span></div>
+              <div class="td">
+                <div class="client-avatar" style="background:#EDE9FE;color:#3C3489">PL</div>
+                Pedro Lima
+              </div>
+              <div class="td" style="font-size:12px">Columbia Jacket · M</div>
+              <div class="td">R$ 1.199</div>
+              <div class="td"><span class="badge badge-paid">PIX confirmado</span></div>
+              <div class="td"><span class="badge badge-transit">Em trânsito</span></div>
+              <div class="td">
+                <div class="channel-icon" style="background:#DCFCE7" title="WhatsApp"><i class="ti ti-brand-whatsapp" aria-hidden="true" style="font-size:12px;color:#059669"></i></div>
+              </div>
+            </div>
+
+            <div class="order-row" onclick="">
+              <div class="td"><span class="order-id">#1081</span></div>
+              <div class="td">
+                <div class="client-avatar" style="background:#C0DD97;color:#27500A">JR</div>
+                Julia Ramos
+              </div>
+              <div class="td" style="font-size:12px">Trail Socks x3 pares</div>
+              <div class="td">R$ 89</div>
+              <div class="td"><span class="badge badge-paid">PIX confirmado</span></div>
+              <div class="td"><span class="badge badge-done">Entregue</span></div>
+              <div class="td">
+                <div class="channel-icon" style="background:#DCFCE7" title="WhatsApp"><i class="ti ti-brand-whatsapp" aria-hidden="true" style="font-size:12px;color:#059669"></i></div>
+              </div>
+            </div>
+
+            <div class="order-row" onclick="">
+              <div class="td"><span class="order-id">#1080</span></div>
+              <div class="td">
+                <div class="client-avatar" style="background:#FAC775;color:#633806">RS</div>
+                Roberto Santos
+              </div>
+              <div class="td" style="font-size:12px">Salomon Speedcross 6 · nº42</div>
+              <div class="td">R$ 749</div>
+              <div class="td"><span class="badge badge-paid">Cartão aprovado</span></div>
+              <div class="td"><span class="badge badge-transit">Em trânsito</span></div>
+              <div class="td">
+                <div class="channel-icon" style="background:#EFF6FF" title="ChatGPT"><i class="ti ti-robot" aria-hidden="true" style="font-size:12px;color:#1A56DB"></i></div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="detail-panel">
+        <div class="detail-top">
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:6px">
+            <div class="detail-order-id">Pedido #1085</div>
+            <span class="badge badge-pend">Aguardando pagamento</span>
+          </div>
+          <div class="detail-date">24 mai 2026 · 14:09 · via WhatsApp</div>
+        </div>
+
+        <div class="detail-section">
+          <div class="detail-label"><i class="ti ti-user" aria-hidden="true"></i> Cliente</div>
+          <div style="display:flex;align-items:center;gap:10px">
+            <div class="client-avatar" style="background:#9FE1CB;color:#085041;width:32px;height:32px;font-size:11px;border-radius:50%">MS</div>
+            <div>
+              <div style="font-size:13px;font-weight:500">Maria Silva</div>
+              <div style="font-size:11px;color:#4B5563">(11) 99812-3456</div>
+            </div>
+            <div style="margin-left:auto">
+              <button style="width:28px;height:28px;border-radius:6px;border:0.5px solid #9FE1CB;background:#DCFCE7;cursor:pointer;display:flex;align-items:center;justify-content:center">
+                <i class="ti ti-brand-whatsapp" aria-hidden="true" style="font-size:14px;color:#059669"></i>
+              </button>
+            </div>
+          </div>
+          <div style="font-size:11px;color:#4B5563;margin-top:8px;display:flex;align-items:flex-start;gap:5px">
+            <i class="ti ti-map-pin" aria-hidden="true" style="font-size:13px;margin-top:1px"></i>
+            Rua das Flores, 123 · Pinheiros · São Paulo · SP · 05422-000
+          </div>
+        </div>
+
+        <div class="detail-section">
+          <div class="detail-label"><i class="ti ti-package" aria-hidden="true"></i> Produto</div>
+          <div class="product-item">
+            <div class="prod-thumb-sm"><i class="ti ti-shoe" aria-hidden="true"></i></div>
+            <div style="flex:1">
+              <div class="prod-detail-name">Salomon Speedcross 6</div>
+              <div class="prod-detail-sub">Feminino · Nº 38 · Preto</div>
+            </div>
+            <div style="font-size:13px;font-weight:500">R$ 749</div>
+          </div>
+          <div style="margin-top:10px">
+            <div class="price-row"><span style="color:#4B5563">Subtotal</span><span>R$ 749,00</span></div>
+            <div class="price-row"><span style="color:#4B5563">Frete (Correios PAC)</span><span style="color:#059669">Grátis</span></div>
+            <div class="price-row total"><span>Total</span><span>R$ 749,00</span></div>
+          </div>
+        </div>
+
+        <div class="detail-section">
+          <div class="detail-label"><i class="ti ti-credit-card" aria-hidden="true"></i> Pagamento</div>
+          <div class="payment-chip">
+            <i class="ti ti-qrcode" aria-hidden="true"></i>
+            <div>
+              <div class="payment-status" style="color:#D97706">PIX gerado — aguardando confirmação</div>
+              <div class="payment-time">Gerado há 3 min · Expira em 27 min</div>
+            </div>
+          </div>
+          <div style="font-size:11px;color:#4B5563;display:flex;align-items:center;gap:5px">
+            <i class="ti ti-info-circle" aria-hidden="true" style="font-size:13px"></i>
+            Pedido confirmado automaticamente ao receber o PIX
+          </div>
+        </div>
+
+        <div class="detail-section">
+          <div class="detail-label"><i class="ti ti-truck" aria-hidden="true"></i> Rastreamento</div>
+          <div class="timeline">
+            <div class="tl-item">
+              <div class="tl-line"><div class="tl-dot tl-dot-done"></div><div class="tl-connector tl-connector-done"></div></div>
+              <div class="tl-body">
+                <div class="tl-title done">Pedido criado</div>
+                <div class="tl-time">14:09 · Gerado pelo agente IA</div>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-line"><div class="tl-dot tl-dot-active"></div><div class="tl-connector"></div></div>
+              <div class="tl-body">
+                <div class="tl-title active">Aguardando pagamento</div>
+                <div class="tl-sub">PIX enviado no WhatsApp</div>
+                <div class="tl-time">Agora</div>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-line"><div class="tl-dot tl-dot-pend"></div><div class="tl-connector"></div></div>
+              <div class="tl-body">
+                <div class="tl-title pend">Preparando para envio</div>
+                <div class="tl-sub">Etiqueta será gerada automaticamente</div>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-line"><div class="tl-dot tl-dot-pend"></div><div class="tl-connector"></div></div>
+              <div class="tl-body">
+                <div class="tl-title pend">Enviado pelos Correios</div>
+                <div class="tl-sub">Notificação automática no WhatsApp</div>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-line"><div class="tl-dot tl-dot-pend"></div><div class="tl-connector"></div></div>
+              <div class="tl-body">
+                <div class="tl-title pend">Em trânsito</div>
+                <div class="tl-sub">Updates automáticos no WhatsApp</div>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-line"><div class="tl-dot tl-dot-pend"></div></div>
+              <div class="tl-body">
+                <div class="tl-title pend">Entregue</div>
+                <div class="tl-sub">Agente pede avaliação automaticamente</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="action-row">
+          <button class="action-btn"><i class="ti ti-brand-whatsapp" aria-hidden="true"></i> Mensagem</button>
+          <button class="action-btn"><i class="ti ti-printer" aria-hidden="true"></i> Etiqueta</button>
+          <button class="action-btn danger"><i class="ti ti-x" aria-hidden="true"></i> Cancelar</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+</body>
+</html>

@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Zennio · Tela 09 · Motor de Automacao</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.5.0/dist/tabler-icons.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{font-family:'Inter',system-ui,sans-serif;background:#FAFBFC;color:#0F1923;min-height:100vh;padding:20px}
+body{max-width:1280px;margin:0 auto}
+.wireframe-header{background:#0F1923;color:#fff;padding:16px 20px;border-radius:8px;margin-bottom:16px;display:flex;align-items:center;justify-content:space-between}
+.wireframe-header h1{font-size:16px;font-weight:500;display:flex;align-items:center;gap:8px}
+.wireframe-header .num{background:#1A56DB;color:#fff;padding:3px 10px;border-radius:12px;font-size:12px;font-weight:600}
+.wireframe-header .meta{font-size:12px;color:#94A3B8}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+</style>
+</head>
+<body>
+<div class="wireframe-header">
+<h1><span class="num">09</span>Zennio · Motor de Automacao</h1>
+<span class="meta">Wireframe · Para Claude Design ou time</span>
+</div>
+<style>
+.shell{display:flex;min-height:720px;border:0.5px solid #F3F4F6;border-radius:8px;overflow:hidden}
+.sidebar{width:200px;flex-shrink:0;background:#FFFFFF;border-right:0.5px solid #F3F4F6;display:flex;flex-direction:column}
+.logo{padding:16px;border-bottom:0.5px solid #F3F4F6;font-weight:500;font-size:15px;display:flex;align-items:center;gap:8px}
+.logo-dot{width:24px;height:24px;border-radius:6px;background:#1A56DB;display:flex;align-items:center;justify-content:center}
+.logo-dot i{font-size:13px;color:#fff}
+.nav{padding:8px;flex:1}
+.nav-section{font-size:11px;color:#9CA3AF;padding:12px 8px 4px;letter-spacing:.5px;text-transform:uppercase}
+.nav-item{display:flex;align-items:center;gap:8px;padding:7px 8px;border-radius:6px;font-size:13px;cursor:pointer;color:#4B5563;margin-bottom:2px}
+.nav-item.active{background:#EDE9FE;color:#7C3AED;font-weight:500}
+.nav-item.active i{color:#7C3AED}
+.nav-item i{font-size:16px;width:16px}
+.nav-badge{margin-left:auto;font-size:10px;font-weight:500;padding:1px 6px;border-radius:10px}
+.nb-red{background:#E24B4A;color:#fff}
+.nb-orange{background:#D97706;color:#fff}
+.nb-green{background:#639922;color:#fff}
+.sidebar-bottom{padding:12px;border-top:0.5px solid #F3F4F6}
+.store-pill{display:flex;align-items:center;gap:8px;padding:8px;border-radius:6px;background:#F5F7FA}
+.store-avatar{width:28px;height:28px;border-radius:50%;background:#1A56DB;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:500;color:#fff}
+.store-name{font-size:12px;font-weight:500}
+.store-plan{font-size:11px;color:#9CA3AF}
+.main{flex:1;display:flex;flex-direction:column;overflow:hidden}
+.topbar{padding:14px 20px;background:#FFFFFF;border-bottom:0.5px solid #F3F4F6;display:flex;align-items:center;justify-content:space-between;flex-shrink:0}
+.topbar-title{font-size:16px;font-weight:500;display:flex;align-items:center;gap:10px}
+.topbar-badge{display:inline-flex;align-items:center;gap:5px;background:#EDE9FE;color:#3C3489;font-size:12px;font-weight:500;padding:3px 10px;border-radius:10px}
+.topbar-right{display:flex;align-items:center;gap:8px}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:6px;font-size:13px;border:0.5px solid #E5E7EB;background:transparent;cursor:pointer;color:#0F1923}
+.btn-primary{background:#7C3AED;color:#fff;border-color:#7C3AED}
+.content{flex:1;overflow-y:auto;padding:20px;display:flex;flex-direction:column;gap:16px}
+.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.mc{background:#F5F7FA;border-radius:6px;padding:12px 14px}
+.mc-label{font-size:11px;color:#4B5563;margin-bottom:4px;display:flex;align-items:center;gap:4px}
+.mc-val{font-size:20px;font-weight:500}
+.mc-sub{font-size:10px;color:#9CA3AF;margin-top:2px}
+.flow-diagram{background:#FFFFFF;border:0.5px solid #F3F4F6;border-radius:8px;padding:16px}
+.flow-title{font-size:14px;font-weight:500;display:flex;align-items:center;gap:7px;margin-bottom:14px;color:#7C3AED}
+.flow-row{display:flex;align-items:center;gap:8px;overflow-x:auto;padding-bottom:4px}
+.fnode{border-radius:6px;padding:10px 14px;font-size:12px;font-weight:500;text-align:center;min-width:120px;border:0.5px solid transparent}
+.fnode-trigger{background:#EDE9FE;color:#3C3489;border-color:#C4B5FD}
+.fnode-action{background:#EFF6FF;color:#0C447C;border-color:#B5D4F4}
+.fnode-check{background:#FEF3C7;color:#633806;border-color:#FAC775}
+.fnode-success{background:#EAF3DE;color:#27500A;border-color:#C0DD97}
+.fnode-manual{background:#FCEBEB;color:#791F1F;border-color:#F09595}
+.fnode-lost{background:#F5F7FA;color:#4B5563;border-color:#E5E7EB}
+.fnode-sub{font-size:10px;opacity:.8;margin-top:2px;font-weight:400}
+.flow-arrow{font-size:18px;color:#9CA3AF;flex-shrink:0}
+.rules-list{display:flex;flex-direction:column;gap:10px}
+.rule-card{background:#FFFFFF;border:0.5px solid #F3F4F6;border-radius:8px;overflow:hidden}
+.rule-header{display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:0.5px solid #F3F4F6}
+.rule-toggle{width:36px;height:20px;border-radius:10px;display:flex;align-items:center;flex-shrink:0;padding:2px}
+.rule-toggle.on{background:#7C3AED;justify-content:flex-end}
+.rule-toggle.off{background:#E5E7EB;justify-content:flex-start}
+.toggle-dot{width:16px;height:16px;border-radius:50%;background:#fff}
+.rule-name{font-size:13px;font-weight:500}
+.rule-desc{font-size:11px;color:#4B5563;margin-top:2px}
+.rule-stats{display:flex;gap:12px;margin-left:auto}
+.rstat{text-align:center}
+.rstat-val{font-size:14px;font-weight:500}
+.rstat-label{font-size:10px;color:#9CA3AF}
+.rule-body{padding:12px 16px;background:#F5F7FA;display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.rule-step-label{font-size:10px;color:#9CA3AF;text-transform:uppercase;letter-spacing:.4px;font-weight:500;margin-bottom:4px}
+.rule-step-val{font-size:12px;display:flex;align-items:center;gap:5px}
+.rule-escalation{padding:10px 16px;border-top:0.5px solid #F3F4F6;display:flex;align-items:center;gap:10px;font-size:12px}
+.esc-badge{display:inline-flex;align-items:center;gap:4px;padding:2px 10px;border-radius:10px;font-size:11px;font-weight:500}
+.esc-manual{background:#FCEBEB;color:#791F1F}
+.esc-auto{background:#EDE9FE;color:#3C3489}
+.esc-lost{background:#F5F7FA;color:#4B5563}
+</style>
+
+<div class="shell">
+<div class="sidebar">
+<div class="logo"><div class="logo-dot"><i class="ti ti-bolt"></i></div><span>Zennio</span></div>
+<div class="nav">
+<div class="nav-section">Principal</div>
+<div class="nav-item"><i class="ti ti-layout-dashboard"></i> Painel</div>
+<div class="nav-item"><i class="ti ti-brand-whatsapp"></i> WhatsApp <span class="nav-badge nb-red">12</span></div>
+<div class="nav-item"><i class="ti ti-shopping-cart"></i> Pedidos</div>
+<div class="nav-item"><i class="ti ti-package"></i> Catalogo</div>
+<div class="nav-section">Automacao</div>
+<div class="nav-item active"><i class="ti ti-robot"></i> Motor IA <span class="nav-badge nb-green">14 ativas</span></div>
+<div class="nav-item"><i class="ti ti-list-check"></i> Fila Manual <span class="nav-badge nb-red">8</span></div>
+<div class="nav-section">Oportunidades</div>
+<div class="nav-item"><i class="ti ti-target-arrow"></i> Recuperacao <span class="nav-badge nb-red">47</span></div>
+<div class="nav-item"><i class="ti ti-refresh"></i> Recorrencia <span class="nav-badge nb-orange">5</span></div>
+<div class="nav-section">Gestao</div>
+<div class="nav-item"><i class="ti ti-trending-up"></i> Ranking Produtos</div>
+<div class="nav-item"><i class="ti ti-chart-bar"></i> Relatorios</div>
+<div class="nav-item"><i class="ti ti-users"></i> Gestores</div>
+<div class="nav-item"><i class="ti ti-settings"></i> Configuracoes</div>
+</div>
+<div class="sidebar-bottom"><div class="store-pill"><div class="store-avatar">DJ</div><div><div class="store-name">Dalia Varejo</div><div class="store-plan">Plano Growth</div></div></div></div>
+</div>
+
+<div class="main">
+<div class="topbar">
+<div class="topbar-title">
+Motor de Automacao IA
+<span class="topbar-badge"><i class="ti ti-robot"></i> 14 regras ativas</span>
+</div>
+<div class="topbar-right">
+<button class="btn"><i class="ti ti-history"></i> Log de execucoes</button>
+<button class="btn btn-primary"><i class="ti ti-plus"></i> Nova regra</button>
+</div>
+</div>
+
+<div class="content">
+
+<div class="metrics">
+<div class="mc"><div class="mc-label"><i class="ti ti-player-play"></i> Execucoes hoje</div><div class="mc-val" style="color:#7C3AED">284</div><div class="mc-sub">Totalmente automaticas</div></div>
+<div class="mc"><div class="mc-label"><i class="ti ti-check"></i> Sucesso automatico</div><div class="mc-val" style="color:#059669">91%</div><div class="mc-sub">276 de 284 resolvidas</div></div>
+<div class="mc"><div class="mc-label"><i class="ti ti-list-check"></i> Escaladas para humano</div><div class="mc-val" style="color:#D97706">8</div><div class="mc-sub">Aguardando decisao</div></div>
+<div class="mc"><div class="mc-label"><i class="ti ti-currency-real"></i> Receita gerada pela IA</div><div class="mc-val" style="color:#059669">R$ 6.840</div><div class="mc-sub">So hoje, sem intervencao</div></div>
+</div>
+
+<div class="flow-diagram">
+<div class="flow-title"><i class="ti ti-git-branch"></i> Fluxo de automacao - como cada evento e processado</div>
+<div class="flow-row">
+<div class="fnode fnode-trigger">Gatilho<div class="fnode-sub">Evento detectado</div></div>
+<div class="flow-arrow">→</div>
+<div class="fnode fnode-action">Acao 1<div class="fnode-sub">IA executa</div></div>
+<div class="flow-arrow">→</div>
+<div class="fnode fnode-check">Resultado?</div>
+<div class="flow-arrow">→</div>
+<div class="fnode fnode-success">Sucesso<div class="fnode-sub">Registra e encerra</div></div>
+<div class="flow-arrow">↓</div>
+<div class="fnode fnode-action">Acao 2<div class="fnode-sub">Tentativa 2</div></div>
+<div class="flow-arrow">→</div>
+<div class="fnode fnode-manual">Fila Manual<div class="fnode-sub">Humano decide</div></div>
+<div class="flow-arrow">→</div>
+<div class="fnode fnode-lost">Perdido<div class="fnode-sub">Relatorio</div></div>
+</div>
+</div>
+
+<div class="rules-list">
+
+<div class="rule-card">
+<div class="rule-header">
+<div class="rule-toggle on"><div class="toggle-dot"></div></div>
+<div style="flex:1"><div class="rule-name">PIX expirado - recuperacao automatica</div><div class="rule-desc">Quando PIX expira, agente regenera e reenvia automaticamente ate 2x</div></div>
+<div class="rule-stats">
+<div class="rstat"><div class="rstat-val" style="color:#7C3AED">67</div><div class="rstat-label">Execucoes/mes</div></div>
+<div class="rstat"><div class="rstat-val" style="color:#059669">58%</div><div class="rstat-label">Taxa sucesso</div></div>
+</div>
+</div>
+<div class="rule-body">
+<div><div class="rule-step-label">Gatilho</div><div class="rule-step-val"><i class="ti ti-qrcode" style="color:#D97706"></i> PIX expirado sem pagamento</div></div>
+<div><div class="rule-step-label">Sequencia de acoes</div><div class="rule-step-val"><i class="ti ti-player-play" style="color:#7C3AED"></i> 30min, regenera PIX, envia WhatsApp</div></div>
+<div><div class="rule-step-label">Se nao pagar em 2h</div><div class="rule-step-val"><i class="ti ti-player-play" style="color:#7C3AED"></i> Cupom 5% desconto + novo PIX</div></div>
+</div>
+<div class="rule-escalation">
+<span style="color:#4B5563">Apos 2 tentativas sem sucesso:</span>
+<span class="esc-badge esc-manual"><i class="ti ti-user"></i> Escala para fila manual</span>
+<span style="margin-left:auto;font-size:11px;color:#9CA3AF">Tempo total: 3h30min</span>
+</div>
+</div>
+
+<div class="rule-card">
+<div class="rule-header">
+<div class="rule-toggle on"><div class="toggle-dot"></div></div>
+<div style="flex:1"><div class="rule-name">Carrinho abandonado - reengajamento progressivo</div><div class="rule-desc">Sequencia de 3 mensagens com intervalo crescente e escalonamento inteligente</div></div>
+<div class="rule-stats">
+<div class="rstat"><div class="rstat-val" style="color:#7C3AED">124</div><div class="rstat-label">Execucoes/mes</div></div>
+<div class="rstat"><div class="rstat-val" style="color:#059669">31%</div><div class="rstat-label">Taxa sucesso</div></div>
+</div>
+</div>
+<div class="rule-body">
+<div><div class="rule-step-label">Gatilho</div><div class="rule-step-val"><i class="ti ti-shopping-cart" style="color:#E24B4A"></i> Carrinho sem finalizacao por 1h</div></div>
+<div><div class="rule-step-label">Mensagem 1 (1h)</div><div class="rule-step-val"><i class="ti ti-brand-whatsapp" style="color:#059669"></i> Lembrete amigavel</div></div>
+<div><div class="rule-step-label">Mensagem 2 (6h)</div><div class="rule-step-val"><i class="ti ti-brand-whatsapp" style="color:#059669"></i> Urgencia: restam X unidades</div></div>
+</div>
+<div class="rule-escalation">
+<span style="color:#4B5563">Se ignorar 3 mensagens:</span>
+<span class="esc-badge esc-manual"><i class="ti ti-user"></i> Escala para fila manual</span>
+</div>
+</div>
+
+<div class="rule-card">
+<div class="rule-header">
+<div class="rule-toggle on"><div class="toggle-dot"></div></div>
+<div style="flex:1"><div class="rule-name">WhatsApp sem resposta - retomada inteligente</div><div class="rule-desc">Agente retoma a conversa com contexto do produto em horario ideal</div></div>
+<div class="rule-stats">
+<div class="rstat"><div class="rstat-val" style="color:#7C3AED">89</div><div class="rstat-label">Execucoes/mes</div></div>
+<div class="rstat"><div class="rstat-val" style="color:#D97706">42%</div><div class="rstat-label">Taxa sucesso</div></div>
+</div>
+</div>
+<div class="rule-body">
+<div><div class="rule-step-label">Gatilho</div><div class="rule-step-val"><i class="ti ti-message-circle" style="color:#D97706"></i> Sem resposta por 2h</div></div>
+<div><div class="rule-step-label">Tentativa 1</div><div class="rule-step-val"><i class="ti ti-brand-whatsapp" style="color:#059669"></i> Retomada melhor horario</div></div>
+<div><div class="rule-step-label">Tentativa 2 (24h)</div><div class="rule-step-val"><i class="ti ti-brand-whatsapp" style="color:#059669"></i> Produto alternativo</div></div>
+</div>
+<div class="rule-escalation">
+<span style="color:#4B5563">Apos 2 tentativas sem leitura:</span>
+<span class="esc-badge esc-lost"><i class="ti ti-x"></i> Marca como perdido automaticamente</span>
+</div>
+</div>
+
+<div class="rule-card">
+<div class="rule-header">
+<div class="rule-toggle on"><div class="toggle-dot"></div></div>
+<div style="flex:1"><div class="rule-name">Produto sem estoque - lista de espera automatica</div><div class="rule-desc">Quando produto volta ao estoque, notifica quem estava aguardando</div></div>
+<div class="rule-stats">
+<div class="rstat"><div class="rstat-val" style="color:#7C3AED">23</div><div class="rstat-label">Execucoes/mes</div></div>
+<div class="rstat"><div class="rstat-val" style="color:#059669">71%</div><div class="rstat-label">Taxa sucesso</div></div>
+</div>
+</div>
+<div class="rule-body">
+<div><div class="rule-step-label">Gatilho</div><div class="rule-step-val"><i class="ti ti-package" style="color:#7C3AED"></i> Estoque zerado</div></div>
+<div><div class="rule-step-label">Acao imediata</div><div class="rule-step-val"><i class="ti ti-bell" style="color:#7C3AED"></i> Pergunta sobre lista de espera</div></div>
+<div><div class="rule-step-label">Quando chegar estoque</div><div class="rule-step-val"><i class="ti ti-brand-whatsapp" style="color:#059669"></i> Notifica com prioridade</div></div>
+</div>
+<div class="rule-escalation">
+<span style="color:#4B5563">Se demorar mais de 30 dias:</span>
+<span class="esc-badge esc-auto"><i class="ti ti-refresh"></i> Sugere produto alternativo</span>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

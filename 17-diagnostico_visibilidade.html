@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zennio · Tela 17 · Diagnostico de Visibilidade</title>
+
+  <!-- Tabler Icons (CDN) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.5.0/dist/tabler-icons.min.css">
+
+  <!-- Inter font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: #FAFBFC;
+      color: #0F1923;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    body { max-width: 1280px; margin: 0 auto; }
+    .wireframe-header {
+      background: #0F1923; color: #fff; padding: 16px 20px; border-radius: 8px;
+      margin-bottom: 16px; display: flex; align-items: center; justify-content: space-between;
+    }
+    .wireframe-header h1 { font-size: 16px; font-weight: 500; display: flex; align-items: center; gap: 8px; }
+    .wireframe-header h1 .num { background: #1A56DB; color: #fff; padding: 3px 10px; border-radius: 12px; font-size: 12px; font-weight: 600; }
+    .wireframe-header .meta { font-size: 12px; color: #94A3B8; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+  </style>
+</head>
+<body>
+  <div class="wireframe-header">
+    <h1>
+      <span class="num">17</span>
+      Zennio · Diagnostico de Visibilidade
+    </h1>
+    <span class="meta">Wireframe · Para Claude Design ou time · doc 11</span>
+  </div>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter', system-ui, -apple-system, sans-serif;background:#FAFBFC;color:#0F1923}
+.shell{display:flex;min-height:600px;border:0.5px solid #F3F4F6;border-radius:8px;overflow:hidden;background:#FAFBFC}
+.sidebar{width:200px;flex-shrink:0;background:#FFFFFF;border-right:0.5px solid #F3F4F6;display:flex;flex-direction:column}
+.logo{padding:16px;border-bottom:0.5px solid #F3F4F6;font-weight:500;font-size:15px;display:flex;align-items:center;gap:8px}
+.logo-dot{width:24px;height:24px;border-radius:6px;background:#1A56DB;display:flex;align-items:center;justify-content:center}
+.logo-dot i{font-size:13px;color:#fff}
+.nav{padding:8px;flex:1}
+.nav-section{font-size:11px;color:#9CA3AF;padding:12px 8px 4px;letter-spacing:.5px;text-transform:uppercase}
+.nav-item{display:flex;align-items:center;gap:8px;padding:7px 8px;border-radius:6px;font-size:13px;cursor:pointer;color:#4B5563;margin-bottom:2px}
+.nav-item:hover{background:#F5F7FA}
+.nav-item.active{background:#EFF6FF;color:#1A56DB;font-weight:500}
+.nav-item.active i{color:#1A56DB}
+.nav-item i{font-size:16px;width:16px}
+.nav-badge{margin-left:auto;background:#E24B4A;color:#fff;font-size:10px;font-weight:500;padding:1px 6px;border-radius:10px}
+.nav-badge.green{background:#639922}
+.nav-badge.amber{background:#D97706}
+.sidebar-bottom{padding:12px;border-top:0.5px solid #F3F4F6}
+.store-pill{display:flex;align-items:center;gap:8px;padding:8px;border-radius:6px;background:#F5F7FA}
+.store-avatar{width:28px;height:28px;border-radius:50%;background:#1A56DB;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:500;color:#fff}
+.store-name{font-size:12px;font-weight:500}
+.store-plan{font-size:11px;color:#9CA3AF}
+.main{flex:1;overflow:auto}
+.topbar{padding:14px 20px;background:#FFFFFF;border-bottom:0.5px solid #F3F4F6;display:flex;align-items:center;justify-content:space-between}
+.topbar-title{font-size:16px;font-weight:500;display:flex;align-items:center;gap:8px}
+.topbar-title i{font-size:18px;color:#1A56DB}
+.topbar-right{display:flex;align-items:center;gap:8px}
+.topbar-date{font-size:12px;color:#4B5563}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:6px;font-size:13px;border:0.5px solid #E5E7EB;background:transparent;cursor:pointer;color:#0F1923}
+.btn-primary{background:#1A56DB;color:#fff;border-color:#1A56DB}
+.btn i{font-size:14px}
+.content{padding:20px}
+.alert-bar{background:#EFF6FF;border:0.5px solid #B5D4F4;border-radius:6px;padding:10px 14px;display:flex;align-items:center;gap:10px;margin-bottom:18px;font-size:13px;color:#185FA5}
+.alert-bar i{font-size:16px;color:#1A56DB;flex-shrink:0}
+.alert-bar b{font-weight:600}
+.card{background:#FFFFFF;border:0.5px solid #F3F4F6;border-radius:8px;padding:16px}
+.card-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.card-title{font-size:14px;font-weight:600;display:flex;align-items:center;gap:7px}
+.card-title i{font-size:16px;color:#4B5563}
+.card-link{font-size:12px;color:#1A56DB;cursor:pointer}
+.section-head{font-size:14px;font-weight:600;margin:2px 0 12px;display:flex;align-items:center;gap:8px}
+.section-head .sub{font-size:12px;color:#9CA3AF;font-weight:400}
+.dests-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-bottom:22px}
+.dest-card{background:#fff;border:0.5px solid #F3F4F6;border-top-width:3px;border-top-style:solid;border-radius:8px;padding:13px;display:flex;flex-direction:column;gap:8px}
+.dest-card.g{border-top-color:#1A56DB}.dest-card.s{border-top-color:#0D9488}.dest-card.a{border-top-color:#7C3AED}.dest-card.m{border-top-color:#D97706}.dest-card.o{border-top-color:#94A3B8}
+.dest-name{font-size:12.5px;font-weight:600;display:flex;align-items:center;gap:7px}
+.dest-name i{font-size:17px}
+.dest-card.g .dest-name i{color:#1A56DB}.dest-card.s .dest-name i{color:#0D9488}.dest-card.a .dest-name i{color:#7C3AED}.dest-card.m .dest-name i{color:#D97706}.dest-card.o .dest-name i{color:#94A3B8}
+.pill{font-size:11px;padding:2px 9px;border-radius:10px;font-weight:600;align-self:flex-start}
+.pill-ok{background:#EAF3DE;color:#3B6D11}
+.pill-warn{background:#FEF3C7;color:#854F0B}
+.pill-fail{background:#FDECEC;color:#B42318}
+.dest-sub{font-size:11px;color:#9CA3AF}
+.two-col{display:grid;grid-template-columns:1.6fr 1fr;gap:16px}
+.issue-row{display:flex;align-items:center;gap:10px;padding:11px 0;border-bottom:0.5px solid #F3F4F6}
+.issue-row:last-of-type{border-bottom:none}
+.sev{font-size:9.5px;font-weight:700;padding:3px 8px;border-radius:6px;width:66px;text-align:center;flex-shrink:0}
+.sev-crit{background:#FDECEC;color:#B42318}
+.sev-warn{background:#FEF3C7;color:#854F0B}
+.sev-sugg{background:#EAF3DE;color:#3B6D11}
+.issue-text{flex:1;font-size:13px}
+.issue-text .who{display:block;font-size:11px;color:#9CA3AF;margin-top:1px}
+.btn-fix{font-size:11.5px;font-weight:600;padding:5px 11px;border-radius:6px;background:#1A56DB;color:#fff;border:none;cursor:pointer;white-space:nowrap;flex-shrink:0}
+.btn-fix.ghost{background:#EFF6FF;color:#1A56DB}
+.note-line{font-size:11.5px;color:#9CA3AF;margin-top:13px;display:flex;align-items:flex-start;gap:7px;line-height:1.45}
+.note-line i{font-size:14px;margin-top:1px;flex-shrink:0;color:#9CA3AF}
+.asig{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:0.5px solid #F3F4F6}
+.asig:last-of-type{border-bottom:none}
+.asig>i{font-size:15px;color:#4B5563;width:16px}
+.asig .an{font-size:12.5px;font-weight:600;flex:1}
+.mat{font-size:9px;font-weight:700;padding:2px 7px;border-radius:6px;white-space:nowrap}
+.mat-real{background:#EAF3DE;color:#3B6D11}
+.mat-emerg{background:#FEF3C7;color:#854F0B}
+.mat-early{background:#FFEAD6;color:#9A4910}
+.mat-nasc{background:#F1F3F5;color:#6B7280}
+.afill{font-size:10px;font-weight:600;color:#0F6E56;white-space:nowrap;min-width:92px;text-align:right}
+.afill.soon{color:#1A56DB}.afill.watch{color:#9CA3AF}
+.link-card{background:#EFF6FF;border:0.5px solid #B5D4F4;border-radius:8px;padding:14px;margin-top:16px}
+.link-card .lc-t{font-size:13px;font-weight:600;color:#185FA5;display:flex;align-items:center;gap:7px;margin-bottom:5px}
+.link-card p{font-size:12px;color:#185FA5;line-height:1.45;margin-bottom:8px}
+.link-card a{font-size:12px;font-weight:600;color:#1A56DB;cursor:pointer}
+@media(max-width:880px){.dests-grid{grid-template-columns:repeat(2,1fr)}.two-col{grid-template-columns:1fr}}
+</style>
+
+<h2 class="sr-only">Tela de diagnostico de visibilidade — prontidao da loja no circuito completo (Google, Shopping, IAs, Meta) com correcao automatica</h2>
+
+<div class="shell">
+  <div class="sidebar">
+    <div class="logo">
+      <div class="logo-dot"><i class="ti ti-bolt" aria-hidden="true"></i></div>
+      <span>Zennio</span>
+    </div>
+    <div class="nav">
+      <div class="nav-section">Principal</div>
+      <div class="nav-item"><i class="ti ti-layout-dashboard" aria-hidden="true"></i> Painel</div>
+      <div class="nav-item"><i class="ti ti-message-circle" aria-hidden="true"></i> WhatsApp <span class="nav-badge">12</span></div>
+      <div class="nav-item"><i class="ti ti-shopping-cart" aria-hidden="true"></i> Pedidos <span class="nav-badge">3</span></div>
+      <div class="nav-item"><i class="ti ti-package" aria-hidden="true"></i> Catalogo</div>
+      <div class="nav-section">Visibilidade</div>
+      <div class="nav-item active"><i class="ti ti-radar-2" aria-hidden="true"></i> Diagnostico <span class="nav-badge amber">4</span></div>
+      <div class="nav-item"><i class="ti ti-robot" aria-hidden="true"></i> IAs externas</div>
+      <div class="nav-item"><i class="ti ti-broadcast" aria-hidden="true"></i> Controlador</div>
+      <div class="nav-section">Gestao</div>
+      <div class="nav-item"><i class="ti ti-refresh" aria-hidden="true"></i> Recorrencia <span class="nav-badge green">5</span></div>
+      <div class="nav-item"><i class="ti ti-chart-bar" aria-hidden="true"></i> Relatorios</div>
+      <div class="nav-item"><i class="ti ti-settings" aria-hidden="true"></i> Configuracoes</div>
+    </div>
+    <div class="sidebar-bottom">
+      <div class="store-pill">
+        <div class="store-avatar">DJ</div>
+        <div>
+          <div class="store-name">Dalia Varejo</div>
+          <div class="store-plan">Plano Growth</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="topbar-title"><i class="ti ti-radar-2" aria-hidden="true"></i> Diagnostico de Visibilidade</div>
+      <div class="topbar-right">
+        <span class="topbar-date">Ultima verificacao: ha 2 dias</span>
+        <button class="btn btn-primary"><i class="ti ti-refresh" aria-hidden="true"></i> Reavaliar agora</button>
+      </div>
+    </div>
+
+    <div class="content">
+
+      <div class="alert-bar">
+        <i class="ti ti-alert-circle" aria-hidden="true"></i>
+        <span><b>4 pontos precisam de atencao.</b> A reavaliacao roda sozinha toda semana e o antes/depois fica no Controlador. Hoje a loja esta elegivel em 3 de 5 destinos.</span>
+      </div>
+
+      <div class="section-head">
+        Prontidao por destino <span class="sub">— o circuito completo, da mesma fundacao (hoje + amanha)</span>
+      </div>
+
+      <div class="dests-grid">
+        <div class="dest-card g">
+          <div class="dest-name"><i class="ti ti-brand-google" aria-hidden="true"></i> Google Busca</div>
+          <span class="pill pill-warn">Atencao</span>
+          <div class="dest-sub">1 falha tecnica · organico e resultado rico</div>
+        </div>
+        <div class="dest-card s">
+          <div class="dest-name"><i class="ti ti-shopping-bag" aria-hidden="true"></i> Google Shopping</div>
+          <span class="pill pill-fail">Falha</span>
+          <div class="dest-sub">feed incompleto · 12 produtos sem GTIN</div>
+        </div>
+        <div class="dest-card a">
+          <div class="dest-name"><i class="ti ti-sparkles" aria-hidden="true"></i> IAs / agentico</div>
+          <span class="pill pill-ok">Pronto</span>
+          <div class="dest-sub">SSR + schema ok · MCP ativo</div>
+        </div>
+        <div class="dest-card m">
+          <div class="dest-name"><i class="ti ti-brand-meta" aria-hidden="true"></i> Meta &amp; WhatsApp</div>
+          <span class="pill pill-ok">Pronto</span>
+          <div class="dest-sub">catalogo sincronizado (doc 04)</div>
+        </div>
+        <div class="dest-card o">
+          <div class="dest-name"><i class="ti ti-world-search" aria-hidden="true"></i> Outros (Bing)</div>
+          <span class="pill pill-warn">Atencao</span>
+          <div class="dest-sub">IndexNow nao configurado</div>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title"><i class="ti ti-clipboard-list" aria-hidden="true"></i> O que esta travando (priorizado)</div>
+            <span class="card-link">por severidade x esforco</span>
+          </div>
+
+          <div class="issue-row">
+            <span class="sev sev-crit">CRITICO</span>
+            <span class="issue-text">Google Shopping: feed sem GTIN em 12 produtos<span class="who">Zennio monta e reenvia o feed</span></span>
+            <button class="btn-fix">Corrigir</button>
+          </div>
+          <div class="issue-row">
+            <span class="sev sev-crit">CRITICO</span>
+            <span class="issue-text">Schema sem o campo "preco" em 3 produtos<span class="who">Zennio republica via app</span></span>
+            <button class="btn-fix">Corrigir</button>
+          </div>
+          <div class="issue-row">
+            <span class="sev sev-warn">AVISO</span>
+            <span class="issue-text">robots.txt bloqueando GPTBot e ClaudeBot<span class="who">Zennio ajusta pela plataforma</span></span>
+            <button class="btn-fix">Corrigir</button>
+          </div>
+          <div class="issue-row">
+            <span class="sev sev-warn">AVISO</span>
+            <span class="issue-text">Bing: IndexNow nao configurado<span class="who">Zennio configura o ping automatico</span></span>
+            <button class="btn-fix ghost">Configurar</button>
+          </div>
+          <div class="issue-row">
+            <span class="sev sev-sugg">SUGESTAO</span>
+            <span class="issue-text">llms.txt ausente (opcional, prioridade baixa)<span class="who">Zennio gera</span></span>
+            <button class="btn-fix ghost">Gerar</button>
+          </div>
+
+          <div class="note-line">
+            <i class="ti ti-shield-check" aria-hidden="true"></i>
+            <span>Ordenado por severidade e esforco real — nada de percentual inventado. Consertamos a fundacao tecnica e deixamos elegivel; nao prometemos posicao no Google nem aparicao nas IAs.</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title"><i class="ti ti-radar" aria-hidden="true"></i> Prontidao agentica</div>
+            </div>
+            <div class="asig">
+              <i class="ti ti-plug-connected" aria-hidden="true"></i>
+              <span class="an">MCP servidor</span>
+              <span class="mat mat-real">REAL</span>
+              <span class="afill">ativo</span>
+            </div>
+            <div class="asig">
+              <i class="ti ti-rss" aria-hidden="true"></i>
+              <span class="an">Feed RSS/Atom</span>
+              <span class="mat mat-real">REAL</span>
+              <span class="afill">ativo</span>
+            </div>
+            <div class="asig">
+              <i class="ti ti-message-chatbot" aria-hidden="true"></i>
+              <span class="an">NLWeb</span>
+              <span class="mat mat-emerg">EMERGENTE</span>
+              <span class="afill soon">conforme amadurece</span>
+            </div>
+            <div class="asig">
+              <i class="ti ti-id-badge-2" aria-hidden="true"></i>
+              <span class="an">Agent Card</span>
+              <span class="mat mat-emerg">EMERGENTE</span>
+              <span class="afill soon">conforme amadurece</span>
+            </div>
+            <div class="asig">
+              <i class="ti ti-browser" aria-hidden="true"></i>
+              <span class="an">WebMCP</span>
+              <span class="mat mat-early">MUITO CEDO</span>
+              <span class="afill soon">conforme amadurece</span>
+            </div>
+            <div class="asig">
+              <i class="ti ti-file-code" aria-hidden="true"></i>
+              <span class="an">agents.json</span>
+              <span class="mat mat-nasc">NASCENTE</span>
+              <span class="afill watch">acompanhar</span>
+            </div>
+          </div>
+
+          <div class="link-card">
+            <div class="lc-t"><i class="ti ti-broadcast" aria-hidden="true"></i> Acompanhar ao longo do tempo</div>
+            <p>O antes/depois e a presenca nas IAs por categoria ficam no Controlador (Tela 16).</p>
+            <a>Abrir Controlador →</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

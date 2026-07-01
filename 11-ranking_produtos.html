@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Zennio · Tela 11 · Ranking de Produtos</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.5.0/dist/tabler-icons.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{font-family:'Inter',system-ui,sans-serif;background:#FAFBFC;color:#0F1923;min-height:100vh;padding:20px}
+body{max-width:1280px;margin:0 auto}
+.wireframe-header{background:#0F1923;color:#fff;padding:16px 20px;border-radius:8px;margin-bottom:16px;display:flex;align-items:center;justify-content:space-between}
+.wireframe-header h1{font-size:16px;font-weight:500;display:flex;align-items:center;gap:8px}
+.wireframe-header .num{background:#1A56DB;color:#fff;padding:3px 10px;border-radius:12px;font-size:12px;font-weight:600}
+.wireframe-header .meta{font-size:12px;color:#94A3B8}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+</style>
+</head>
+<body>
+<div class="wireframe-header">
+<h1><span class="num">11</span>Zennio · Ranking de Produtos</h1>
+<span class="meta">Wireframe · Para Claude Design ou time</span>
+</div>
+<style>
+.shell{display:flex;min-height:700px;border:0.5px solid #F3F4F6;border-radius:8px;overflow:hidden}
+.sidebar{width:200px;flex-shrink:0;background:#FFFFFF;border-right:0.5px solid #F3F4F6;display:flex;flex-direction:column}
+.logo{padding:16px;border-bottom:0.5px solid #F3F4F6;font-weight:500;font-size:15px;display:flex;align-items:center;gap:8px}
+.logo-dot{width:24px;height:24px;border-radius:6px;background:#1A56DB;display:flex;align-items:center;justify-content:center}
+.logo-dot i{font-size:13px;color:#fff}
+.nav{padding:8px;flex:1}
+.nav-section{font-size:11px;color:#9CA3AF;padding:12px 8px 4px;letter-spacing:.5px;text-transform:uppercase}
+.nav-item{display:flex;align-items:center;gap:8px;padding:7px 8px;border-radius:6px;font-size:13px;cursor:pointer;color:#4B5563;margin-bottom:2px}
+.nav-item.active{background:#EAF3DE;color:#27500A;font-weight:500}
+.nav-item.active i{color:#3B6D11}
+.nav-item i{font-size:16px;width:16px}
+.nb{margin-left:auto;font-size:10px;font-weight:500;padding:1px 6px;border-radius:10px}
+.nb-red{background:#E24B4A;color:#fff}.nb-orange{background:#D97706;color:#fff}.nb-green{background:#639922;color:#fff}
+.sidebar-bottom{padding:12px;border-top:0.5px solid #F3F4F6}
+.store-pill{display:flex;align-items:center;gap:8px;padding:8px;border-radius:6px;background:#F5F7FA}
+.store-avatar{width:28px;height:28px;border-radius:50%;background:#1A56DB;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:500;color:#fff}
+.store-name{font-size:12px;font-weight:500}
+.store-plan{font-size:11px;color:#9CA3AF}
+.main{flex:1;display:flex;flex-direction:column;overflow:hidden}
+.topbar{padding:14px 20px;background:#FFFFFF;border-bottom:0.5px solid #F3F4F6;display:flex;align-items:center;justify-content:space-between;flex-shrink:0}
+.topbar-title{font-size:16px;font-weight:500}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:6px;font-size:13px;border:0.5px solid #E5E7EB;background:transparent;cursor:pointer;color:#0F1923}
+.content{flex:1;overflow-y:auto;padding:20px;display:flex;flex-direction:column;gap:14px}
+.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.mc{background:#F5F7FA;border-radius:6px;padding:11px 13px}
+.mc-label{font-size:11px;color:#4B5563;margin-bottom:4px;display:flex;align-items:center;gap:4px}
+.mc-val{font-size:19px;font-weight:500}
+.mc-sub{font-size:10px;color:#9CA3AF;margin-top:2px}
+.rank-table{background:#FFFFFF;border:0.5px solid #F3F4F6;border-radius:8px;overflow:hidden}
+.rt-header{display:grid;grid-template-columns:40px 2.2fr 0.9fr 1fr 1fr 1.1fr 1fr;background:#F5F7FA;border-bottom:0.5px solid #F3F4F6}
+.th{font-size:11px;color:#4B5563;padding:9px 10px;font-weight:500;text-transform:uppercase;letter-spacing:.4px}
+.rt-row{display:grid;grid-template-columns:40px 2.2fr 0.9fr 1fr 1fr 1.1fr 1fr;border-bottom:0.5px solid #F3F4F6}
+.rt-row:last-child{border-bottom:none}
+.td{padding:9px 10px;font-size:12px;display:flex;align-items:center;gap:6px}
+.rank-num{font-weight:500;font-size:13px;text-align:center;width:100%}
+.prod-thumb{width:28px;height:28px;border-radius:6px;background:#F5F7FA;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.prod-thumb i{font-size:14px;color:#4B5563}
+.prod-name{font-weight:500;font-size:12px}
+.prod-cat{font-size:10px;color:#9CA3AF}
+.status-badge{font-size:10px;padding:2px 8px;border-radius:10px;font-weight:500;white-space:nowrap}
+.s-hot{background:#EAF3DE;color:#27500A}
+.s-ok{background:#EFF6FF;color:#0C447C}
+.s-slow{background:#FEF3C7;color:#633806}
+.s-risk{background:#FCEBEB;color:#791F1F}
+.s-dead{background:#F5F7FA;color:#4B5563}
+.vel-bar{width:60px;height:5px;border-radius:3px;background:#F5F7FA;overflow:hidden}
+.vel-fill{height:100%;border-radius:3px}
+.section-divider{display:flex;align-items:center;gap:10px;margin:4px 0}
+.sd-line{flex:1;height:0.5px;background:#F3F4F6}
+.sd-label{font-size:11px;color:#9CA3AF;white-space:nowrap}
+</style>
+
+<div class="shell">
+<div class="sidebar">
+<div class="logo"><div class="logo-dot"><i class="ti ti-bolt"></i></div><span>Zennio</span></div>
+<div class="nav">
+<div class="nav-section">Principal</div>
+<div class="nav-item"><i class="ti ti-layout-dashboard"></i> Painel</div>
+<div class="nav-item"><i class="ti ti-brand-whatsapp"></i> WhatsApp <span class="nb nb-red">12</span></div>
+<div class="nav-item"><i class="ti ti-shopping-cart"></i> Pedidos</div>
+<div class="nav-item"><i class="ti ti-package"></i> Catalogo</div>
+<div class="nav-section">Automacao</div>
+<div class="nav-item"><i class="ti ti-robot"></i> Motor IA <span class="nb nb-green">14</span></div>
+<div class="nav-item"><i class="ti ti-list-check"></i> Fila Manual <span class="nb nb-red">8</span></div>
+<div class="nav-section">Oportunidades</div>
+<div class="nav-item"><i class="ti ti-target-arrow"></i> Recuperacao <span class="nb nb-red">47</span></div>
+<div class="nav-item"><i class="ti ti-refresh"></i> Recorrencia <span class="nb nb-orange">5</span></div>
+<div class="nav-section">Gestao</div>
+<div class="nav-item active"><i class="ti ti-trending-up"></i> Ranking Produtos</div>
+<div class="nav-item"><i class="ti ti-chart-bar"></i> Relatorios</div>
+<div class="nav-item"><i class="ti ti-users"></i> Gestores</div>
+<div class="nav-item"><i class="ti ti-settings"></i> Configuracoes</div>
+</div>
+<div class="sidebar-bottom"><div class="store-pill"><div class="store-avatar">DJ</div><div><div class="store-name">Dalia Varejo</div><div class="store-plan">Plano Growth</div></div></div></div>
+</div>
+<div class="main">
+<div class="topbar">
+<div class="topbar-title">Ranking de Produtos</div>
+<div style="display:flex;gap:8px"><button class="btn"><i class="ti ti-calendar"></i> Ultimos 30 dias</button><button class="btn"><i class="ti ti-download"></i> Exportar</button></div>
+</div>
+<div class="content">
+<div class="metrics">
+<div class="mc"><div class="mc-label"><i class="ti ti-flame"></i> Campeoes de venda</div><div class="mc-val" style="color:#059669">28</div><div class="mc-sub">Acima da media</div></div>
+<div class="mc"><div class="mc-label"><i class="ti ti-trending-down"></i> Baixo giro</div><div class="mc-val" style="color:#D97706">47</div><div class="mc-sub">Menos de 1 venda/mes</div></div>
+<div class="mc"><div class="mc-label"><i class="ti ti-alert-triangle"></i> Sem venda ha 60+ dias</div><div class="mc-val" style="color:#E24B4A">18</div><div class="mc-sub">Risco de encalhe</div></div>
+<div class="mc"><div class="mc-label"><i class="ti ti-currency-real"></i> Top 10 geram</div><div class="mc-val">68%</div><div class="mc-sub">Da receita total</div></div>
+</div>
+
+<div class="rank-table">
+<div class="rt-header">
+<div class="th">#</div><div class="th">Produto</div><div class="th">Status</div><div class="th">Vendas/mes</div><div class="th">Receita/mes</div><div class="th">Velocidade</div><div class="th">IA sugere</div>
+</div>
+
+<div class="rt-row">
+<div class="td"><span class="rank-num" style="color:#D97706">1</span></div>
+<div class="td"><div class="prod-thumb"><i class="ti ti-shoe"></i></div><div><div class="prod-name">Salomon Speedcross 6</div><div class="prod-cat">Tenis · Trilha</div></div></div>
+<div class="td"><span class="status-badge s-hot">Campea</span></div>
+<div class="td" style="font-weight:500;color:#059669">34 un.</div>
+<div class="td" style="font-weight:500;color:#059669">R$ 25.466</div>
+<div class="td"><div class="vel-bar"><div class="vel-fill" style="width:100%;background:#059669"></div></div></div>
+<div class="td" style="font-size:11px;color:#059669">Aumentar estoque</div>
+</div>
+
+<div class="rt-row">
+<div class="td"><span class="rank-num" style="color:#4B5563">2</span></div>
+<div class="td"><div class="prod-thumb"><i class="ti ti-shoe"></i></div><div><div class="prod-name">Columbia Montrail Trinity</div><div class="prod-cat">Tenis · Trilha</div></div></div>
+<div class="td"><span class="status-badge s-hot">Campea</span></div>
+<div class="td" style="font-weight:500;color:#059669">22 un.</div>
+<div class="td" style="font-weight:500;color:#059669">R$ 13.178</div>
+<div class="td"><div class="vel-bar"><div class="vel-fill" style="width:75%;background:#059669"></div></div></div>
+<div class="td" style="font-size:11px;color:#059669">Estoque adequado</div>
+</div>
+
+<div class="rt-row">
+<div class="td"><span class="rank-num" style="color:#A32D2D">3</span></div>
+<div class="td"><div class="prod-thumb"><i class="ti ti-backpack"></i></div><div><div class="prod-name">Deuter Trail 30L</div><div class="prod-cat">Mochila · Hiking</div></div></div>
+<div class="td"><span class="status-badge s-ok">Bom ritmo</span></div>
+<div class="td" style="font-weight:500">14 un.</div>
+<div class="td" style="font-weight:500">R$ 12.586</div>
+<div class="td"><div class="vel-bar"><div class="vel-fill" style="width:60%;background:#1A56DB"></div></div></div>
+<div class="td" style="font-size:11px;color:#4B5563">Manter estoque</div>
+</div>
+
+<div class="rt-row">
+<div class="td"><span class="rank-num" style="color:#4B5563">4</span></div>
+<div class="td"><div class="prod-thumb"><i class="ti ti-coat"></i></div><div><div class="prod-name">Columbia Titanium Jacket</div><div class="prod-cat">Jaqueta · Masculino</div></div></div>
+<div class="td"><span class="status-badge s-ok">Bom ritmo</span></div>
+<div class="td">8 un.</div>
+<div class="td">R$ 9.592</div>
+<div class="td"><div class="vel-bar"><div class="vel-fill" style="width:40%;background:#1A56DB"></div></div></div>
+<div class="td" style="font-size:11px;color:#4B5563">Manter estoque</div>
+</div>
+
+<div class="section-divider"><div class="sd-line"></div><span class="sd-label">Abaixo da media — monitorar</span><div class="sd-line"></div></div>
+
+<div class="rt-row">
+<div class="td"><span class="rank-num" style="color:#4B5563">...</span></div>
+<div class="td"><div class="prod-thumb"><i class="ti ti-droplet"></i></div><div><div class="prod-name">Camelbak Hydrobak</div><div class="prod-cat">Hidratacao · Trail</div></div></div>
+<div class="td"><span class="status-badge s-slow">Lento</span></div>
+<div class="td" style="color:#D97706">3 un.</div>
+<div class="td" style="color:#D97706">R$ 867</div>
+<div class="td"><div class="vel-bar"><div class="vel-fill" style="width:15%;background:#D97706"></div></div></div>
+<div class="td" style="font-size:11px;color:#D97706">Promover nas IAs</div>
+</div>
+
+<div class="rt-row">
+<div class="td"><span class="rank-num" style="color:#E24B4A">⚠</span></div>
+<div class="td"><div class="prod-thumb"><i class="ti ti-shoe"></i></div><div><div class="prod-name">Nautika Boot Waterproof</div><div class="prod-cat">Bota · Masculino</div></div></div>
+<div class="td"><span class="status-badge s-risk">Risco encalhe</span></div>
+<div class="td" style="color:#E24B4A">0 un.</div>
+<div class="td" style="color:#E24B4A">R$ 0</div>
+<div class="td"><div class="vel-bar"><div class="vel-fill" style="width:3%;background:#E24B4A"></div></div></div>
+<div class="td" style="font-size:11px;color:#E24B4A">Liquidar ou remover</div>
+</div>
+
+<div class="rt-row">
+<div class="td"><span class="rank-num" style="color:#9CA3AF">...</span></div>
+<div class="td"><div class="prod-thumb"><i class="ti ti-socks"></i></div><div><div class="prod-name">Trail Socks Injinji (18 itens)</div><div class="prod-cat">Acessorios · varios</div></div></div>
+<div class="td"><span class="status-badge s-dead">Parado</span></div>
+<div class="td" style="color:#9CA3AF">0 un.</div>
+<div class="td" style="color:#9CA3AF">R$ 0</div>
+<div class="td"><div class="vel-bar"></div></div>
+<div class="td" style="font-size:11px;color:#9CA3AF">Sem venda ha 90+ dias</div>
+</div>
+
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

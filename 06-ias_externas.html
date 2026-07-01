@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zennio · Tela 06 · Ias Externas</title>
+
+  <!-- Tabler Icons (CDN) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.5.0/dist/tabler-icons.min.css">
+
+  <!-- Inter font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: #FAFBFC;
+      color: #0F1923;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    body { max-width: 1280px; margin: 0 auto; }
+    .wireframe-header {
+      background: #0F1923;
+      color: #fff;
+      padding: 16px 20px;
+      border-radius: 8px;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .wireframe-header h1 {
+      font-size: 16px;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wireframe-header h1 .num {
+      background: #1A56DB;
+      color: #fff;
+      padding: 3px 10px;
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .wireframe-header .meta {
+      font-size: 12px;
+      color: #94A3B8;
+    }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0,0,0,0);
+      white-space: nowrap;
+      border: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="wireframe-header">
+    <h1>
+      <span class="num">06</span>
+      Zennio · Ias Externas
+    </h1>
+    <span class="meta">Wireframe · Para Claude Design ou time</span>
+  </div>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter', system-ui, -apple-system, sans-serif;background:#FAFBFC;color:#0F1923}
+.shell{display:flex;min-height:680px;border:0.5px solid #F3F4F6;border-radius:8px;overflow:hidden}
+.sidebar{width:200px;flex-shrink:0;background:#FFFFFF;border-right:0.5px solid #F3F4F6;display:flex;flex-direction:column}
+.logo{padding:16px;border-bottom:0.5px solid #F3F4F6;font-weight:500;font-size:15px;display:flex;align-items:center;gap:8px}
+.logo-dot{width:24px;height:24px;border-radius:6px;background:#1A56DB;display:flex;align-items:center;justify-content:center}
+.logo-dot i{font-size:13px;color:#fff}
+.nav{padding:8px;flex:1}
+.nav-section{font-size:11px;color:#9CA3AF;padding:12px 8px 4px;letter-spacing:.5px;text-transform:uppercase}
+.nav-item{display:flex;align-items:center;gap:8px;padding:7px 8px;border-radius:6px;font-size:13px;cursor:pointer;color:#4B5563;margin-bottom:2px}
+.nav-item:hover{background:#F5F7FA}
+.nav-item.active{background:#EDE9FE;color:#7C3AED;font-weight:500}
+.nav-item.active i{color:#7C3AED}
+.nav-item i{font-size:16px;width:16px}
+.nav-badge{margin-left:auto;background:#E24B4A;color:#fff;font-size:10px;font-weight:500;padding:1px 6px;border-radius:10px}
+.nav-badge.green{background:#639922}
+.nav-badge.orange{background:#D97706}
+.sidebar-bottom{padding:12px;border-top:0.5px solid #F3F4F6}
+.store-pill{display:flex;align-items:center;gap:8px;padding:8px;border-radius:6px;background:#F5F7FA}
+.store-avatar{width:28px;height:28px;border-radius:50%;background:#1A56DB;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:500;color:#fff}
+.store-name{font-size:12px;font-weight:500}
+.store-plan{font-size:11px;color:#9CA3AF}
+.main{flex:1;display:flex;flex-direction:column;overflow:hidden}
+.topbar{padding:14px 20px;background:#FFFFFF;border-bottom:0.5px solid #F3F4F6;display:flex;align-items:center;justify-content:space-between;flex-shrink:0}
+.topbar-title{font-size:16px;font-weight:500}
+.topbar-right{display:flex;align-items:center;gap:8px}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:6px;font-size:13px;border:0.5px solid #E5E7EB;background:transparent;cursor:pointer;color:#0F1923}
+.btn-primary{background:#7C3AED;color:#fff;border-color:#7C3AED}
+.btn i{font-size:14px}
+.content{flex:1;overflow-y:auto;padding:20px;display:flex;flex-direction:column;gap:16px}
+.summary-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.metric-card{background:#F5F7FA;border-radius:6px;padding:12px 14px}
+.metric-label{font-size:11px;color:#4B5563;margin-bottom:4px;display:flex;align-items:center;gap:5px}
+.metric-label i{font-size:13px}
+.metric-value{font-size:20px;font-weight:500}
+.metric-sub{font-size:10px;color:#9CA3AF;margin-top:2px}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{background:#FFFFFF;border:0.5px solid #F3F4F6;border-radius:8px;padding:16px}
+.card-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.card-title{font-size:14px;font-weight:500;display:flex;align-items:center;gap:7px}
+.card-title i{font-size:16px;color:#7C3AED}
+.card-link{font-size:12px;color:#7C3AED;cursor:pointer}
+.channel-card{background:#FFFFFF;border:0.5px solid #F3F4F6;border-radius:8px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.channel-top{display:flex;align-items:center;gap:10px}
+.channel-icon{width:36px;height:36px;border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.channel-icon i{font-size:18px}
+.channel-name{font-size:14px;font-weight:500}
+.channel-desc{font-size:11px;color:#4B5563;margin-top:1px}
+.status-pill{font-size:11px;padding:3px 10px;border-radius:10px;font-weight:500;margin-left:auto}
+.pill-on{background:#EAF3DE;color:#3B6D11}
+.pill-pend{background:#FEF3C7;color:#854F0B}
+.pill-soon{background:#EDE9FE;color:#3C3489}
+.pill-off{background:#F5F7FA;color:#4B5563}
+.channel-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.ch-metric{background:#F5F7FA;border-radius:6px;padding:8px 10px;text-align:center}
+.ch-metric-val{font-size:16px;font-weight:500}
+.ch-metric-label{font-size:10px;color:#9CA3AF;margin-top:2px}
+.channel-bar{height:5px;border-radius:3px;background:#F5F7FA;overflow:hidden;margin-top:2px}
+.channel-fill{height:100%;border-radius:3px}
+.channel-footer{display:flex;align-items:center;justify-content:space-between;border-top:0.5px solid #F3F4F6;padding-top:10px}
+.ch-action{font-size:12px;color:#7C3AED;cursor:pointer;display:flex;align-items:center;gap:4px}
+.ch-action i{font-size:13px}
+.ch-time{font-size:11px;color:#9CA3AF}
+.channels-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.query-item{display:flex;align-items:flex-start;gap:10px;padding:8px 0;border-bottom:0.5px solid #F3F4F6}
+.query-item:last-child{border-bottom:none}
+.query-icon{width:28px;height:28px;border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.query-icon i{font-size:14px}
+.query-text{flex:1}
+.query-q{font-size:12px;font-style:italic;color:#4B5563}
+.query-prod{font-size:12px;font-weight:500;margin-top:2px}
+.query-meta{font-size:11px;color:#9CA3AF;margin-top:1px}
+.query-result{font-size:11px;font-weight:500;padding:2px 8px;border-radius:10px}
+.result-sale{background:#EAF3DE;color:#3B6D11}
+.result-click{background:#EFF6FF;color:#185FA5}
+.result-view{background:#F5F7FA;color:#4B5563}
+.tips-list{display:flex;flex-direction:column;gap:8px}
+.tip-item{display:flex;align-items:flex-start;gap:10px;padding:10px;border-radius:6px;background:#F5F7FA}
+.tip-icon{width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.tip-icon i{font-size:14px}
+.tip-title{font-size:12px;font-weight:500;margin-bottom:2px}
+.tip-desc{font-size:11px;color:#4B5563}
+.score-global{background:#FFFFFF;border:0.5px solid #F3F4F6;border-radius:8px;padding:16px;display:flex;align-items:center;gap:20px}
+.score-circle{width:80px;height:80px;border-radius:50%;background:conic-gradient(#7C3AED 0% 78%,#F5F7FA 78% 100%);display:flex;align-items:center;justify-content:center;flex-shrink:0;position:relative}
+.score-inner{width:60px;height:60px;border-radius:50%;background:#FFFFFF;display:flex;align-items:center;justify-content:center;flex-direction:column}
+.score-num{font-size:18px;font-weight:500;color:#7C3AED;line-height:1}
+.score-label{font-size:9px;color:#9CA3AF}
+.score-details{flex:1}
+.score-title{font-size:14px;font-weight:500;margin-bottom:4px}
+.score-sub{font-size:12px;color:#4B5563;margin-bottom:10px}
+.score-bars{display:flex;flex-direction:column;gap:5px}
+.score-bar-row{display:flex;align-items:center;gap:8px;font-size:11px}
+.score-bar-label{width:90px;color:#4B5563}
+.score-bar-bg{flex:1;height:4px;border-radius:2px;background:#F5F7FA;overflow:hidden}
+.score-bar-fill{height:100%;border-radius:2px;background:#7C3AED}
+.score-bar-val{width:28px;text-align:right;font-weight:500;font-size:11px;color:#7C3AED}
+</style>
+
+<h2 class="sr-only">Tela de IAs externas — visibilidade dos produtos nas plataformas de inteligência artificial</h2>
+
+<div class="shell">
+  <div class="sidebar">
+    <div class="logo">
+      <div class="logo-dot"><i class="ti ti-bolt" aria-hidden="true"></i></div>
+      <span>Zennio</span>
+    </div>
+    <div class="nav">
+      <div class="nav-section">Principal</div>
+      <div class="nav-item"><i class="ti ti-layout-dashboard" aria-hidden="true"></i> Painel</div>
+      <div class="nav-item"><i class="ti ti-brand-whatsapp" aria-hidden="true"></i> WhatsApp <span class="nav-badge">12</span></div>
+      <div class="nav-item"><i class="ti ti-shopping-cart" aria-hidden="true"></i> Pedidos <span class="nav-badge">3</span></div>
+      <div class="nav-item"><i class="ti ti-package" aria-hidden="true"></i> Catálogo</div>
+      <div class="nav-section">Canais</div>
+      <div class="nav-item"><i class="ti ti-robot" aria-hidden="true"></i> Agente IA</div>
+      <div class="nav-item active"><i class="ti ti-search" aria-hidden="true"></i> IAs externas</div>
+      <div class="nav-item"><i class="ti ti-refresh" aria-hidden="true"></i> Recorrência <span class="nav-badge orange">5</span></div>
+      <div class="nav-section">Gestão</div>
+      <div class="nav-item"><i class="ti ti-credit-card" aria-hidden="true"></i> Pagamentos</div>
+      <div class="nav-item"><i class="ti ti-truck" aria-hidden="true"></i> Entregas</div>
+      <div class="nav-item"><i class="ti ti-chart-bar" aria-hidden="true"></i> Relatórios</div>
+      <div class="nav-item"><i class="ti ti-settings" aria-hidden="true"></i> Configurações</div>
+    </div>
+    <div class="sidebar-bottom">
+      <div class="store-pill">
+        <div class="store-avatar">DJ</div>
+        <div><div class="store-name">Dalia Varejo</div><div class="store-plan">Plano Growth</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="topbar-title">IAs externas</div>
+      <div class="topbar-right">
+        <button class="btn"><i class="ti ti-refresh" aria-hidden="true"></i> Atualizar dados</button>
+        <button class="btn btn-primary"><i class="ti ti-sparkles" aria-hidden="true"></i> Melhorar visibilidade</button>
+      </div>
+    </div>
+
+    <div class="content">
+
+      <div class="summary-row">
+        <div class="metric-card">
+          <div class="metric-label"><i class="ti ti-eye" aria-hidden="true"></i> Impressões esta semana</div>
+          <div class="metric-value" style="color:#7C3AED">1.847</div>
+          <div class="metric-sub">+43% vs semana passada</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-label"><i class="ti ti-external-link" aria-hidden="true"></i> Cliques gerados</div>
+          <div class="metric-value">312</div>
+          <div class="metric-sub">Taxa de clique: 17%</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-label"><i class="ti ti-shopping-cart" aria-hidden="true"></i> Vendas via IA</div>
+          <div class="metric-value" style="color:#059669">28</div>
+          <div class="metric-sub">R$ 14.820 no mês</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-label"><i class="ti ti-trophy" aria-hidden="true"></i> Score global de visibilidade</div>
+          <div class="metric-value" style="color:#7C3AED">78%</div>
+          <div class="metric-sub">Acima da média (61%)</div>
+        </div>
+      </div>
+
+      <div class="score-global">
+        <div class="score-circle">
+          <div class="score-inner">
+            <div class="score-num">78%</div>
+            <div class="score-label">visível</div>
+          </div>
+        </div>
+        <div class="score-details">
+          <div class="score-title">Score global de elegibilidade nas IAs</div>
+          <div class="score-sub">Baseado em 289 produtos enriquecidos — 53 ainda aguardando processamento</div>
+          <div class="score-bars">
+            <div class="score-bar-row">
+              <span class="score-bar-label">Dados estruturados</span>
+              <div class="score-bar-bg"><div class="score-bar-fill" style="width:94%"></div></div>
+              <span class="score-bar-val">94%</span>
+            </div>
+            <div class="score-bar-row">
+              <span class="score-bar-label">Descrição semântica</span>
+              <div class="score-bar-bg"><div class="score-bar-fill" style="width:84%"></div></div>
+              <span class="score-bar-val">84%</span>
+            </div>
+            <div class="score-bar-row">
+              <span class="score-bar-label">Estoque em tempo real</span>
+              <div class="score-bar-bg"><div class="score-bar-fill" style="width:100%"></div></div>
+              <span class="score-bar-val">100%</span>
+            </div>
+            <div class="score-bar-row">
+              <span class="score-bar-label">Fotos otimizadas</span>
+              <div class="score-bar-bg"><div class="score-bar-fill" style="width:72%"></div></div>
+              <span class="score-bar-val">72%</span>
+            </div>
+            <div class="score-bar-row">
+              <span class="score-bar-label">llms.txt ativo</span>
+              <div class="score-bar-bg"><div class="score-bar-fill" style="width:100%"></div></div>
+              <span class="score-bar-val">100%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="channels-grid">
+
+        <div class="channel-card">
+          <div class="channel-top">
+            <div class="channel-icon" style="background:#EFF6FF"><i class="ti ti-message-circle" aria-hidden="true" style="color:#1A56DB"></i></div>
+            <div>
+              <div class="channel-name">ChatGPT</div>
+              <div class="channel-desc">GPT Actions · MCP Server</div>
+            </div>
+            <span class="status-pill pill-on">Ativo</span>
+          </div>
+          <div class="channel-metrics">
+            <div class="ch-metric">
+              <div class="ch-metric-val" style="color:#7C3AED">743</div>
+              <div class="ch-metric-label">Impressões</div>
+            </div>
+            <div class="ch-metric">
+              <div class="ch-metric-val">128</div>
+              <div class="ch-metric-label">Cliques</div>
+            </div>
+            <div class="ch-metric">
+              <div class="ch-metric-val" style="color:#059669">12</div>
+              <div class="ch-metric-label">Vendas</div>
+            </div>
+          </div>
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:11px;color:#4B5563;margin-bottom:4px">
+              <span>Visibilidade</span><span style="font-weight:500;color:#7C3AED">86%</span>
+            </div>
+            <div class="channel-bar"><div class="channel-fill" style="width:86%;background:#7C3AED"></div></div>
+          </div>
+          <div class="channel-footer">
+            <span class="ch-action"><i class="ti ti-external-link" aria-hidden="true"></i> Ver no ChatGPT</span>
+            <span class="ch-time">Sync há 12min</span>
+          </div>
+        </div>
+
+        <div class="channel-card">
+          <div class="channel-top">
+            <div class="channel-icon" style="background:#EDE9FE"><i class="ti ti-search" aria-hidden="true" style="color:#7C3AED"></i></div>
+            <div>
+              <div class="channel-name">Perplexity</div>
+              <div class="channel-desc">Shopping feed · Busca semântica</div>
+            </div>
+            <span class="status-pill pill-on">Ativo</span>
+          </div>
+          <div class="channel-metrics">
+            <div class="ch-metric">
+              <div class="ch-metric-val" style="color:#7C3AED">612</div>
+              <div class="ch-metric-label">Impressões</div>
+            </div>
+            <div class="ch-metric">
+              <div class="ch-metric-val">98</div>
+              <div class="ch-metric-label">Cliques</div>
+            </div>
+            <div class="ch-metric">
+              <div class="ch-metric-val" style="color:#059669">9</div>
+              <div class="ch-metric-label">Vendas</div>
+            </div>
+          </div>
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:11px;color:#4B5563;margin-bottom:4px">
+              <span>Visibilidade</span><span style="font-weight:500;color:#7C3AED">79%</span>
+            </div>
+            <div class="channel-bar"><div class="channel-fill" style="width:79%;background:#7C3AED"></div></div>
+          </div>
+          <div class="channel-footer">
+            <span class="ch-action"><i class="ti ti-external-link" aria-hidden="true"></i> Ver no Perplexity</span>
+            <span class="ch-time">Sync há 8min</span>
+          </div>
+        </div>
+
+        <div class="channel-card">
+          <div class="channel-top">
+            <div class="channel-icon" style="background:#E1F5EE"><i class="ti ti-robot" aria-hidden="true" style="color:#0F6E56"></i></div>
+            <div>
+              <div class="channel-name">Claude (MCP)</div>
+              <div class="channel-desc">MCP Server · Consulta em tempo real</div>
+            </div>
+            <span class="status-pill pill-on">Ativo</span>
+          </div>
+          <div class="channel-metrics">
+            <div class="ch-metric">
+              <div class="ch-metric-val" style="color:#7C3AED">312</div>
+              <div class="ch-metric-label">Consultas</div>
+            </div>
+            <div class="ch-metric">
+              <div class="ch-metric-val">67</div>
+              <div class="ch-metric-label">Cliques</div>
+            </div>
+            <div class="ch-metric">
+              <div class="ch-metric-val" style="color:#059669">6</div>
+              <div class="ch-metric-label">Vendas</div>
+            </div>
+          </div>
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:11px;color:#4B5563;margin-bottom:4px">
+              <span>Visibilidade</span><span style="font-weight:500;color:#7C3AED">91%</span>
+            </div>
+            <div class="channel-bar"><div class="channel-fill" style="width:91%;background:#7C3AED"></div></div>
+          </div>
+          <div class="channel-footer">
+            <span class="ch-action"><i class="ti ti-settings" aria-hidden="true"></i> Configurar MCP</span>
+            <span class="ch-time">Sync há 2min</span>
+          </div>
+        </div>
+
+        <div class="channel-card">
+          <div class="channel-top">
+            <div class="channel-icon" style="background:#FEF3C7"><i class="ti ti-brand-meta" aria-hidden="true" style="color:#D97706"></i></div>
+            <div>
+              <div class="channel-name">Meta AI</div>
+              <div class="channel-desc">Commerce Manager · Em breve</div>
+            </div>
+            <span class="status-pill pill-pend">Pendente</span>
+          </div>
+          <div style="background:#FEF3C7;border-radius:6px;padding:10px 12px;font-size:12px;color:#854F0B;display:flex;align-items:flex-start;gap:8px">
+            <i class="ti ti-alert-circle" aria-hidden="true" style="font-size:15px;flex-shrink:0;margin-top:1px;color:#D97706"></i>
+            <span>Verificação Meta Business pendente. Conclua a verificação para ativar o catálogo no Instagram, Facebook e Meta AI — quando a API de produtos abrir, você já estará na fila.</span>
+          </div>
+          <div class="channel-footer">
+            <span class="ch-action" style="color:#D97706"><i class="ti ti-external-link" aria-hidden="true"></i> Verificar agora</span>
+            <span class="ch-time">Estimativa: 5–10 dias</span>
+          </div>
+        </div>
+
+        <div class="channel-card">
+          <div class="channel-top">
+            <div class="channel-icon" style="background:#EAF3DE"><i class="ti ti-brand-google" aria-hidden="true" style="color:#3B6D11"></i></div>
+            <div>
+              <div class="channel-name">Google Gemini</div>
+              <div class="channel-desc">Merchant Center · Fase 2</div>
+            </div>
+            <span class="status-pill pill-soon">Fase 2</span>
+          </div>
+          <div style="background:#F5F7FA;border-radius:6px;padding:10px 12px;font-size:12px;color:#4B5563;display:flex;align-items:flex-start;gap:8px">
+            <i class="ti ti-info-circle" aria-hidden="true" style="font-size:15px;flex-shrink:0;margin-top:1px"></i>
+            <span>Integração com Google Merchant Center disponível no plano Pro ou na Fase 2 do seu plano atual. Seus dados já estão preparados — a ativação leva menos de 5 minutos.</span>
+          </div>
+          <div class="channel-footer">
+            <span class="ch-action"><i class="ti ti-arrow-up-right" aria-hidden="true"></i> Fazer upgrade</span>
+            <span class="ch-time">Disponível agora</span>
+          </div>
+        </div>
+
+        <div class="channel-card">
+          <div class="channel-top">
+            <div class="channel-icon" style="background:#F5F7FA"><i class="ti ti-world" aria-hidden="true" style="color:#4B5563"></i></div>
+            <div>
+              <div class="channel-name">Site do lojista</div>
+              <div class="channel-desc">Schema.org · llms.txt · Widget</div>
+            </div>
+            <span class="status-pill pill-on">Ativo</span>
+          </div>
+          <div class="channel-metrics">
+            <div class="ch-metric">
+              <div class="ch-metric-val" style="color:#7C3AED">180</div>
+              <div class="ch-metric-label">Crawls IA</div>
+            </div>
+            <div class="ch-metric">
+              <div class="ch-metric-val">19</div>
+              <div class="ch-metric-label">Cliques</div>
+            </div>
+            <div class="ch-metric">
+              <div class="ch-metric-val" style="color:#059669">1</div>
+              <div class="ch-metric-label">Vendas</div>
+            </div>
+          </div>
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:11px;color:#4B5563;margin-bottom:4px">
+              <span>Cobertura Schema.org</span><span style="font-weight:500;color:#7C3AED">94%</span>
+            </div>
+            <div class="channel-bar"><div class="channel-fill" style="width:94%;background:#7C3AED"></div></div>
+          </div>
+          <div class="channel-footer">
+            <span class="ch-action"><i class="ti ti-external-link" aria-hidden="true"></i> Ver llms.txt</span>
+            <span class="ch-time">Atualizado hoje</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="two-col">
+        <div class="card">
+          <div class="card-header">
+            <span class="card-title"><i class="ti ti-messages" aria-hidden="true"></i> Perguntas reais nas IAs esta semana</span>
+            <span class="card-link">Ver todas →</span>
+          </div>
+          <div class="query-item">
+            <div class="query-icon" style="background:#EFF6FF"><i class="ti ti-message-circle" aria-hidden="true" style="color:#1A56DB"></i></div>
+            <div class="query-text">
+              <div class="query-q">"tênis para trilha UTMB número 38 feminino"</div>
+              <div class="query-prod">→ Salomon Speedcross 6 · nº 38</div>
+              <div class="query-meta">ChatGPT · há 8 min</div>
+            </div>
+            <span class="query-result result-sale">Venda</span>
+          </div>
+          <div class="query-item">
+            <div class="query-icon" style="background:#EDE9FE"><i class="ti ti-search" aria-hidden="true" style="color:#7C3AED"></i></div>
+            <div class="query-text">
+              <div class="query-q">"mochila trilha 30 litros custo-benefício"</div>
+              <div class="query-prod">→ Deuter Trail 30L</div>
+              <div class="query-meta">Perplexity · há 1h</div>
+            </div>
+            <span class="query-result result-click">Clique</span>
+          </div>
+          <div class="query-item">
+            <div class="query-icon" style="background:#E1F5EE"><i class="ti ti-robot" aria-hidden="true" style="color:#0F6E56"></i></div>
+            <div class="query-text">
+              <div class="query-q">"jaqueta impermeável para camping SP"</div>
+              <div class="query-prod">→ Columbia Titanium Jacket</div>
+              <div class="query-meta">Claude · há 2h</div>
+            </div>
+            <span class="query-result result-click">Clique</span>
+          </div>
+          <div class="query-item">
+            <div class="query-icon" style="background:#EFF6FF"><i class="ti ti-message-circle" aria-hidden="true" style="color:#1A56DB"></i></div>
+            <div class="query-text">
+              <div class="query-q">"hidratação para corrida de 50km"</div>
+              <div class="query-prod">→ Camelbak Hydrobak 1.5L</div>
+              <div class="query-meta">ChatGPT · há 3h</div>
+            </div>
+            <span class="query-result result-view">Visualização</span>
+          </div>
+          <div class="query-item">
+            <div class="query-icon" style="background:#EDE9FE"><i class="ti ti-search" aria-hidden="true" style="color:#7C3AED"></i></div>
+            <div class="query-text">
+              <div class="query-q">"bota impermeável trilha masculino 42"</div>
+              <div class="query-prod">→ Nautika Boot · sem estoque nº42</div>
+              <div class="query-meta">Perplexity · há 4h</div>
+            </div>
+            <span class="query-result" style="background:#FCEBEB;color:#791F1F">Sem estoque</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <span class="card-title"><i class="ti ti-bulb" aria-hidden="true"></i> Como melhorar sua visibilidade</span>
+          </div>
+          <div class="tips-list">
+            <div class="tip-item">
+              <div class="tip-icon" style="background:#FCEBEB"><i class="ti ti-alert-circle" aria-hidden="true" style="color:#A32D2D;font-size:15px"></i></div>
+              <div>
+                <div class="tip-title">Repor estoque da Nautika Boot nº 42</div>
+                <div class="tip-desc">Esse produto apareceu em 4 buscas esta semana mas perdeu todas as vendas por falta de estoque no tamanho mais pedido.</div>
+              </div>
+            </div>
+            <div class="tip-item">
+              <div class="tip-icon" style="background:#FEF3C7"><i class="ti ti-photo" aria-hidden="true" style="color:#854F0B;font-size:15px"></i></div>
+              <div>
+                <div class="tip-title">Melhorar fotos do Camelbak</div>
+                <div class="tip-desc">Foto atual abaixo de 800px reduz o score em 15%. Substituir por foto em alta resolução pode dobrar a taxa de clique.</div>
+              </div>
+            </div>
+            <div class="tip-item">
+              <div class="tip-icon" style="background:#FEF3C7"><i class="ti ti-brand-meta" aria-hidden="true" style="color:#854F0B;font-size:15px"></i></div>
+              <div>
+                <div class="tip-title">Concluir verificação Meta Business</div>
+                <div class="tip-desc">Quando ativa, adiciona Instagram Shopping e Facebook Marketplace como canais — estimativa de +200 impressões/semana.</div>
+              </div>
+            </div>
+            <div class="tip-item">
+              <div class="tip-icon" style="background:#EAF3DE"><i class="ti ti-check" aria-hidden="true" style="color:#3B6D11;font-size:15px"></i></div>
+              <div>
+                <div class="tip-title">Enriquecer os 53 produtos pendentes</div>
+                <div class="tip-desc">Clique em "Enriquecer tudo" no catálogo para processar todos de uma vez com IA — leva cerca de 10 minutos.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+</body>
+</html>

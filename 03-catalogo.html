@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zennio · Tela 03 · Catalogo</title>
+
+  <!-- Tabler Icons (CDN) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.5.0/dist/tabler-icons.min.css">
+
+  <!-- Inter font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: #FAFBFC;
+      color: #0F1923;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    body { max-width: 1280px; margin: 0 auto; }
+    .wireframe-header {
+      background: #0F1923;
+      color: #fff;
+      padding: 16px 20px;
+      border-radius: 8px;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .wireframe-header h1 {
+      font-size: 16px;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wireframe-header h1 .num {
+      background: #1A56DB;
+      color: #fff;
+      padding: 3px 10px;
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .wireframe-header .meta {
+      font-size: 12px;
+      color: #94A3B8;
+    }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0,0,0,0);
+      white-space: nowrap;
+      border: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="wireframe-header">
+    <h1>
+      <span class="num">03</span>
+      Zennio · Catalogo
+    </h1>
+    <span class="meta">Wireframe · Para Claude Design ou time</span>
+  </div>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter', system-ui, -apple-system, sans-serif;background:#FAFBFC;color:#0F1923}
+.shell{display:flex;min-height:660px;border:0.5px solid #F3F4F6;border-radius:8px;overflow:hidden;background:#FAFBFC}
+.sidebar{width:200px;flex-shrink:0;background:#FFFFFF;border-right:0.5px solid #F3F4F6;display:flex;flex-direction:column}
+.logo{padding:16px;border-bottom:0.5px solid #F3F4F6;font-weight:500;font-size:15px;display:flex;align-items:center;gap:8px}
+.logo-dot{width:24px;height:24px;border-radius:6px;background:#1A56DB;display:flex;align-items:center;justify-content:center}
+.logo-dot i{font-size:13px;color:#fff}
+.nav{padding:8px;flex:1}
+.nav-section{font-size:11px;color:#9CA3AF;padding:12px 8px 4px;letter-spacing:.5px;text-transform:uppercase}
+.nav-item{display:flex;align-items:center;gap:8px;padding:7px 8px;border-radius:6px;font-size:13px;cursor:pointer;color:#4B5563;margin-bottom:2px}
+.nav-item:hover{background:#F5F7FA}
+.nav-item.active{background:#EFF6FF;color:#1A56DB;font-weight:500}
+.nav-item.active i{color:#1A56DB}
+.nav-item i{font-size:16px;width:16px}
+.nav-badge{margin-left:auto;background:#E24B4A;color:#fff;font-size:10px;font-weight:500;padding:1px 6px;border-radius:10px}
+.nav-badge.green{background:#639922}
+.sidebar-bottom{padding:12px;border-top:0.5px solid #F3F4F6}
+.store-pill{display:flex;align-items:center;gap:8px;padding:8px;border-radius:6px;background:#F5F7FA}
+.store-avatar{width:28px;height:28px;border-radius:50%;background:#1A56DB;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:500;color:#fff}
+.store-name{font-size:12px;font-weight:500}
+.store-plan{font-size:11px;color:#9CA3AF}
+.main{flex:1;display:flex;flex-direction:column;overflow:hidden}
+.topbar{padding:14px 20px;background:#FFFFFF;border-bottom:0.5px solid #F3F4F6;display:flex;align-items:center;justify-content:space-between;flex-shrink:0}
+.topbar-title{font-size:16px;font-weight:500}
+.topbar-right{display:flex;align-items:center;gap:8px}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:6px;font-size:13px;border:0.5px solid #E5E7EB;background:transparent;cursor:pointer;color:#0F1923}
+.btn-primary{background:#1A56DB;color:#fff;border-color:#1A56DB}
+.btn i{font-size:14px}
+.content{flex:1;overflow:auto;padding:20px;display:flex;flex-direction:column;gap:16px}
+.summary-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.metric-card{background:#F5F7FA;border-radius:6px;padding:12px 14px}
+.metric-label{font-size:12px;color:#4B5563;margin-bottom:4px;display:flex;align-items:center;gap:5px}
+.metric-label i{font-size:14px}
+.metric-value{font-size:20px;font-weight:500}
+.metric-sub{font-size:11px;color:#9CA3AF;margin-top:3px}
+.toolbar{display:flex;align-items:center;gap:10px;background:#FFFFFF;border:0.5px solid #F3F4F6;border-radius:8px;padding:12px 16px}
+.toolbar input{flex:1;padding:7px 10px;border-radius:6px;border:0.5px solid #E5E7EB;background:#F5F7FA;font-size:13px;color:#0F1923}
+.toolbar select{padding:7px 10px;border-radius:6px;border:0.5px solid #E5E7EB;background:#F5F7FA;font-size:13px;color:#0F1923;cursor:pointer}
+.divider-v{width:0.5px;height:24px;background:#F3F4F6}
+.table-wrap{background:#FFFFFF;border:0.5px solid #F3F4F6;border-radius:8px;overflow:hidden}
+.table-header{display:grid;grid-template-columns:2.4fr 1fr 0.8fr 0.8fr 1.1fr 0.9fr 80px;gap:0;border-bottom:0.5px solid #F3F4F6;background:#F5F7FA}
+.th{font-size:11px;color:#4B5563;padding:10px 14px;font-weight:500;text-transform:uppercase;letter-spacing:.4px;display:flex;align-items:center;gap:4px;cursor:pointer}
+.th i{font-size:12px}
+.prod-row{display:grid;grid-template-columns:2.4fr 1fr 0.8fr 0.8fr 1.1fr 0.9fr 80px;border-bottom:0.5px solid #F3F4F6;cursor:pointer;transition:background .1s}
+.prod-row:hover{background:#F5F7FA}
+.prod-row.selected{background:#EFF6FF}
+.prod-row:last-child{border-bottom:none}
+.td{padding:10px 14px;font-size:13px;display:flex;align-items:center;gap:8px}
+.prod-thumb{width:36px;height:36px;border-radius:6px;background:#F5F7FA;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.prod-thumb i{font-size:18px;color:#4B5563}
+.prod-name{font-weight:500;font-size:13px;line-height:1.3}
+.prod-sku{font-size:11px;color:#9CA3AF}
+.stock-ok{color:#059669;font-weight:500}
+.stock-low{color:#D97706;font-weight:500}
+.stock-out{color:#DC2626;font-weight:500}
+.score-wrap{display:flex;align-items:center;gap:8px;width:100%}
+.score-bar-bg{flex:1;height:6px;border-radius:3px;background:#F5F7FA;overflow:hidden}
+.score-bar{height:100%;border-radius:3px}
+.score-num{font-size:12px;font-weight:500;min-width:28px;text-align:right}
+.score-high{color:#059669}
+.score-mid{color:#D97706}
+.score-low{color:#E24B4A}
+.channel-dots{display:flex;gap:4px;align-items:center}
+.dot{width:8px;height:8px;border-radius:50%}
+.dot-on{background:#059669}
+.dot-pend{background:#D97706}
+.dot-off{background:#E5E7EB}
+.dot-label{font-size:10px;color:#9CA3AF}
+.row-actions{display:flex;gap:4px}
+.icon-btn{width:28px;height:28px;border-radius:6px;border:0.5px solid #E5E7EB;background:transparent;cursor:pointer;display:flex;align-items:center;justify-content:center;color:#4B5563}
+.icon-btn i{font-size:14px}
+.alert-strip{display:flex;align-items:center;gap:10px;padding:10px 14px;background:#FEF3C7;border-radius:6px;font-size:13px;color:#854F0B;border:0.5px solid #FAC775}
+.alert-strip i{font-size:16px;color:#D97706;flex-shrink:0}
+.alert-link{color:#D97706;font-weight:500;cursor:pointer;margin-left:4px}
+.detail-drawer{background:#FFFFFF;border:0.5px solid #F3F4F6;border-radius:8px;padding:16px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
+.drawer-section{}
+.drawer-title{font-size:12px;font-weight:500;color:#4B5563;text-transform:uppercase;letter-spacing:.4px;margin-bottom:10px;display:flex;align-items:center;gap:6px}
+.drawer-title i{font-size:14px}
+.issue-item{display:flex;align-items:flex-start;gap:8px;padding:6px 0;border-bottom:0.5px solid #F3F4F6;font-size:12px}
+.issue-item:last-child{border-bottom:none}
+.issue-dot{width:6px;height:6px;border-radius:50%;flex-shrink:0;margin-top:4px}
+.issue-red{background:#E24B4A}
+.issue-yellow{background:#D97706}
+.issue-green{background:#059669}
+.channel-row{display:flex;align-items:center;justify-content:space-between;padding:5px 0;font-size:12px;border-bottom:0.5px solid #F3F4F6}
+.channel-row:last-child{border-bottom:none}
+.status-pill{font-size:11px;padding:2px 8px;border-radius:10px;font-weight:500}
+.pill-on{background:#EAF3DE;color:#3B6D11}
+.pill-pend{background:#FEF3C7;color:#854F0B}
+.pill-off{background:#F5F7FA;color:#4B5563}
+.enrich-btn{width:100%;margin-top:8px;padding:7px;border-radius:6px;border:0.5px solid #1A56DB;background:#EFF6FF;color:#1A56DB;font-size:12px;font-weight:500;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px}
+.enrich-btn i{font-size:14px}
+.score-detail-row{display:flex;align-items:center;gap:8px;padding:4px 0;font-size:12px}
+.score-mini-bar{flex:1;height:4px;border-radius:2px;background:#F5F7FA;overflow:hidden}
+.score-mini-fill{height:100%;border-radius:2px;background:#1A56DB}
+</style>
+
+<h2 class="sr-only">Tela de catálogo — produtos com score de elegibilidade nas IAs e status de distribuição</h2>
+
+<div class="shell">
+  <div class="sidebar">
+    <div class="logo">
+      <div class="logo-dot"><i class="ti ti-bolt" aria-hidden="true"></i></div>
+      <span>Zennio</span>
+    </div>
+    <div class="nav">
+      <div class="nav-section">Principal</div>
+      <div class="nav-item"><i class="ti ti-layout-dashboard" aria-hidden="true"></i> Painel</div>
+      <div class="nav-item"><i class="ti ti-brand-whatsapp" aria-hidden="true"></i> WhatsApp <span class="nav-badge">12</span></div>
+      <div class="nav-item"><i class="ti ti-shopping-cart" aria-hidden="true"></i> Pedidos <span class="nav-badge">3</span></div>
+      <div class="nav-item active"><i class="ti ti-package" aria-hidden="true"></i> Catálogo</div>
+      <div class="nav-section">Canais</div>
+      <div class="nav-item"><i class="ti ti-robot" aria-hidden="true"></i> Agente IA</div>
+      <div class="nav-item"><i class="ti ti-search" aria-hidden="true"></i> IAs externas</div>
+      <div class="nav-item"><i class="ti ti-refresh" aria-hidden="true"></i> Recorrência <span class="nav-badge green">5</span></div>
+      <div class="nav-section">Gestão</div>
+      <div class="nav-item"><i class="ti ti-credit-card" aria-hidden="true"></i> Pagamentos</div>
+      <div class="nav-item"><i class="ti ti-truck" aria-hidden="true"></i> Entregas</div>
+      <div class="nav-item"><i class="ti ti-chart-bar" aria-hidden="true"></i> Relatórios</div>
+      <div class="nav-item"><i class="ti ti-settings" aria-hidden="true"></i> Configurações</div>
+    </div>
+    <div class="sidebar-bottom">
+      <div class="store-pill">
+        <div class="store-avatar">DJ</div>
+        <div><div class="store-name">Dalia Varejo</div><div class="store-plan">Plano Growth</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="topbar-title">Catálogo</div>
+      <div class="topbar-right">
+        <button class="btn"><i class="ti ti-refresh" aria-hidden="true"></i> Sincronizar Bling</button>
+        <button class="btn"><i class="ti ti-sparkles" aria-hidden="true"></i> Enriquecer tudo</button>
+        <button class="btn btn-primary"><i class="ti ti-plus" aria-hidden="true"></i> Novo produto</button>
+      </div>
+    </div>
+
+    <div class="content">
+
+      <div class="summary-row">
+        <div class="metric-card">
+          <div class="metric-label"><i class="ti ti-package" aria-hidden="true"></i> Total de produtos</div>
+          <div class="metric-value">342</div>
+          <div class="metric-sub">Sincronizados do Bling</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-label"><i class="ti ti-sparkles" aria-hidden="true"></i> Enriquecidos</div>
+          <div class="metric-value">289</div>
+          <div class="metric-sub">53 aguardando</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-label"><i class="ti ti-robot" aria-hidden="true"></i> Score médio nas IAs</div>
+          <div class="metric-value" style="color:#059669">78%</div>
+          <div class="metric-sub">+12% vs mês passado</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-label"><i class="ti ti-alert-circle" aria-hidden="true"></i> Precisam atenção</div>
+          <div class="metric-value" style="color:#E24B4A">18</div>
+          <div class="metric-sub">Sem foto ou estoque</div>
+        </div>
+      </div>
+
+      <div class="alert-strip">
+        <i class="ti ti-alert-triangle" aria-hidden="true"></i>
+        <span>18 produtos sem foto de qualidade ou com descrição muito curta — isso reduz o score de elegibilidade nas IAs.</span>
+        <span class="alert-link">Corrigir agora →</span>
+      </div>
+
+      <div class="toolbar">
+        <input type="text" placeholder="Buscar por nome, SKU ou categoria..." aria-label="Buscar produto">
+        <div class="divider-v"></div>
+        <select aria-label="Filtrar por categoria">
+          <option>Todas as categorias</option>
+          <option>Tênis</option>
+          <option>Botas</option>
+          <option>Vestuário</option>
+          <option>Acessórios</option>
+        </select>
+        <select aria-label="Filtrar por score">
+          <option>Todos os scores</option>
+          <option>Alto (acima de 80%)</option>
+          <option>Médio (50–80%)</option>
+          <option>Baixo (abaixo de 50%)</option>
+        </select>
+        <select aria-label="Filtrar por status">
+          <option>Todos os status</option>
+          <option>Em estoque</option>
+          <option>Estoque baixo</option>
+          <option>Sem estoque</option>
+        </select>
+        <div class="divider-v"></div>
+        <button class="btn"><i class="ti ti-adjustments" aria-hidden="true"></i> Mais filtros</button>
+      </div>
+
+      <div class="table-wrap">
+        <div class="table-header">
+          <div class="th">Produto <i class="ti ti-selector" aria-hidden="true"></i></div>
+          <div class="th">Preço <i class="ti ti-selector" aria-hidden="true"></i></div>
+          <div class="th">Estoque <i class="ti ti-selector" aria-hidden="true"></i></div>
+          <div class="th">Variações</div>
+          <div class="th">Score nas IAs <i class="ti ti-selector" aria-hidden="true"></i></div>
+          <div class="th">Canais</div>
+          <div class="th"></div>
+        </div>
+
+        <div class="prod-row selected" id="row-salomon">
+          <div class="td">
+            <div class="prod-thumb"><i class="ti ti-shoe" aria-hidden="true"></i></div>
+            <div>
+              <div class="prod-name">Salomon Speedcross 6</div>
+              <div class="prod-sku">SKU: SAL-SP6-F · Tênis · Trilha</div>
+            </div>
+          </div>
+          <div class="td">R$ 749</div>
+          <div class="td"><span class="stock-ok">47 un.</span></div>
+          <div class="td"><span style="font-size:12px;color:#4B5563">38·39·40·41·42</span></div>
+          <div class="td">
+            <div class="score-wrap">
+              <div class="score-bar-bg"><div class="score-bar" style="width:94%;background:#059669"></div></div>
+              <span class="score-num score-high">94%</span>
+            </div>
+          </div>
+          <div class="td">
+            <div class="channel-dots">
+              <div class="dot dot-on" title="WhatsApp"></div>
+              <div class="dot dot-on" title="MCP"></div>
+              <div class="dot dot-on" title="Perplexity"></div>
+              <div class="dot dot-pend" title="Meta"></div>
+            </div>
+          </div>
+          <div class="td">
+            <div class="row-actions">
+              <button class="icon-btn" title="Editar"><i class="ti ti-edit" aria-hidden="true"></i></button>
+              <button class="icon-btn" title="Ver detalhes"><i class="ti ti-eye" aria-hidden="true"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="prod-row">
+          <div class="td">
+            <div class="prod-thumb"><i class="ti ti-shoe" aria-hidden="true"></i></div>
+            <div>
+              <div class="prod-name">Columbia Montrail Trinity AG</div>
+              <div class="prod-sku">SKU: COL-MT-F · Tênis · Trilha</div>
+            </div>
+          </div>
+          <div class="td">R$ 599</div>
+          <div class="td"><span class="stock-ok">23 un.</span></div>
+          <div class="td"><span style="font-size:12px;color:#4B5563">37·38·39·40·41</span></div>
+          <div class="td">
+            <div class="score-wrap">
+              <div class="score-bar-bg"><div class="score-bar" style="width:86%;background:#059669"></div></div>
+              <span class="score-num score-high">86%</span>
+            </div>
+          </div>
+          <div class="td">
+            <div class="channel-dots">
+              <div class="dot dot-on"></div>
+              <div class="dot dot-on"></div>
+              <div class="dot dot-on"></div>
+              <div class="dot dot-pend"></div>
+            </div>
+          </div>
+          <div class="td">
+            <div class="row-actions">
+              <button class="icon-btn"><i class="ti ti-edit" aria-hidden="true"></i></button>
+              <button class="icon-btn"><i class="ti ti-eye" aria-hidden="true"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="prod-row">
+          <div class="td">
+            <div class="prod-thumb"><i class="ti ti-backpack" aria-hidden="true"></i></div>
+            <div>
+              <div class="prod-name">Deuter Trail 30L</div>
+              <div class="prod-sku">SKU: DEU-TR30 · Mochila · Hiking</div>
+            </div>
+          </div>
+          <div class="td">R$ 899</div>
+          <div class="td"><span class="stock-low">8 un.</span></div>
+          <div class="td"><span style="font-size:12px;color:#4B5563">Único</span></div>
+          <div class="td">
+            <div class="score-wrap">
+              <div class="score-bar-bg"><div class="score-bar" style="width:71%;background:#D97706"></div></div>
+              <span class="score-num score-mid">71%</span>
+            </div>
+          </div>
+          <div class="td">
+            <div class="channel-dots">
+              <div class="dot dot-on"></div>
+              <div class="dot dot-on"></div>
+              <div class="dot dot-off"></div>
+              <div class="dot dot-pend"></div>
+            </div>
+          </div>
+          <div class="td">
+            <div class="row-actions">
+              <button class="icon-btn"><i class="ti ti-edit" aria-hidden="true"></i></button>
+              <button class="icon-btn"><i class="ti ti-eye" aria-hidden="true"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="prod-row">
+          <div class="td">
+            <div class="prod-thumb"><i class="ti ti-coat" aria-hidden="true"></i></div>
+            <div>
+              <div class="prod-name">Columbia Titanium Jacket</div>
+              <div class="prod-sku">SKU: COL-TJ-M · Jaqueta · Masculino</div>
+            </div>
+          </div>
+          <div class="td">R$ 1.199</div>
+          <div class="td"><span class="stock-low">5 un.</span></div>
+          <div class="td"><span style="font-size:12px;color:#4B5563">P·M·G·GG</span></div>
+          <div class="td">
+            <div class="score-wrap">
+              <div class="score-bar-bg"><div class="score-bar" style="width:62%;background:#D97706"></div></div>
+              <span class="score-num score-mid">62%</span>
+            </div>
+          </div>
+          <div class="td">
+            <div class="channel-dots">
+              <div class="dot dot-on"></div>
+              <div class="dot dot-off"></div>
+              <div class="dot dot-off"></div>
+              <div class="dot dot-pend"></div>
+            </div>
+          </div>
+          <div class="td">
+            <div class="row-actions">
+              <button class="icon-btn"><i class="ti ti-edit" aria-hidden="true"></i></button>
+              <button class="icon-btn"><i class="ti ti-eye" aria-hidden="true"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="prod-row">
+          <div class="td">
+            <div class="prod-thumb"><i class="ti ti-shoe" aria-hidden="true"></i></div>
+            <div>
+              <div class="prod-name">Nautika Boot Waterproof</div>
+              <div class="prod-sku">SKU: NAU-BW-M · Bota · Masculino</div>
+            </div>
+          </div>
+          <div class="td">R$ 349</div>
+          <div class="td"><span class="stock-out">Sem estoque</span></div>
+          <div class="td"><span style="font-size:12px;color:#4B5563">40·41·42·43</span></div>
+          <div class="td">
+            <div class="score-wrap">
+              <div class="score-bar-bg"><div class="score-bar" style="width:38%;background:#E24B4A"></div></div>
+              <span class="score-num score-low">38%</span>
+            </div>
+          </div>
+          <div class="td">
+            <div class="channel-dots">
+              <div class="dot dot-off"></div>
+              <div class="dot dot-off"></div>
+              <div class="dot dot-off"></div>
+              <div class="dot dot-off"></div>
+            </div>
+          </div>
+          <div class="td">
+            <div class="row-actions">
+              <button class="icon-btn"><i class="ti ti-edit" aria-hidden="true"></i></button>
+              <button class="icon-btn"><i class="ti ti-eye" aria-hidden="true"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="prod-row">
+          <div class="td">
+            <div class="prod-thumb"><i class="ti ti-droplet" aria-hidden="true"></i></div>
+            <div>
+              <div class="prod-name">Camelbak Hydrobak 1.5L</div>
+              <div class="prod-sku">SKU: CAM-HB15 · Hidratação · Trail</div>
+            </div>
+          </div>
+          <div class="td">R$ 289</div>
+          <div class="td"><span class="stock-ok">31 un.</span></div>
+          <div class="td"><span style="font-size:12px;color:#4B5563">Único</span></div>
+          <div class="td">
+            <div class="score-wrap">
+              <div class="score-bar-bg"><div class="score-bar" style="width:55%;background:#D97706"></div></div>
+              <span class="score-num score-mid">55%</span>
+            </div>
+          </div>
+          <div class="td">
+            <div class="channel-dots">
+              <div class="dot dot-on"></div>
+              <div class="dot dot-off"></div>
+              <div class="dot dot-off"></div>
+              <div class="dot dot-pend"></div>
+            </div>
+          </div>
+          <div class="td">
+            <div class="row-actions">
+              <button class="icon-btn"><i class="ti ti-edit" aria-hidden="true"></i></button>
+              <button class="icon-btn"><i class="ti ti-sparkles" aria-hidden="true"></i></button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="detail-drawer">
+        <div class="drawer-section">
+          <div class="drawer-title"><i class="ti ti-sparkles" aria-hidden="true"></i> Score detalhado — Salomon Speedcross 6</div>
+          <div class="score-detail-row">
+            <span style="font-size:12px;flex:1;color:#4B5563">Nome descritivo</span>
+            <div class="score-mini-bar"><div class="score-mini-fill" style="width:100%;background:#059669"></div></div>
+            <span style="font-size:11px;font-weight:500;color:#059669;min-width:30px;text-align:right">100%</span>
+          </div>
+          <div class="score-detail-row">
+            <span style="font-size:12px;flex:1;color:#4B5563">Descrição semântica</span>
+            <div class="score-mini-bar"><div class="score-mini-fill" style="width:95%;background:#059669"></div></div>
+            <span style="font-size:11px;font-weight:500;color:#059669;min-width:30px;text-align:right">95%</span>
+          </div>
+          <div class="score-detail-row">
+            <span style="font-size:12px;flex:1;color:#4B5563">Preço atualizado</span>
+            <div class="score-mini-bar"><div class="score-mini-fill" style="width:100%;background:#059669"></div></div>
+            <span style="font-size:11px;font-weight:500;color:#059669;min-width:30px;text-align:right">100%</span>
+          </div>
+          <div class="score-detail-row">
+            <span style="font-size:12px;flex:1;color:#4B5563">Fotos (min 800px)</span>
+            <div class="score-mini-bar"><div class="score-mini-fill" style="width:100%;background:#059669"></div></div>
+            <span style="font-size:11px;font-weight:500;color:#059669;min-width:30px;text-align:right">100%</span>
+          </div>
+          <div class="score-detail-row">
+            <span style="font-size:12px;flex:1;color:#4B5563">Atributos (tamanho, cor)</span>
+            <div class="score-mini-bar"><div class="score-mini-fill" style="width:90%;background:#059669"></div></div>
+            <span style="font-size:11px;font-weight:500;color:#059669;min-width:30px;text-align:right">90%</span>
+          </div>
+          <div class="score-detail-row">
+            <span style="font-size:12px;flex:1;color:#4B5563">Estoque em tempo real</span>
+            <div class="score-mini-bar"><div class="score-mini-fill" style="width:100%;background:#059669"></div></div>
+            <span style="font-size:11px;font-weight:500;color:#059669;min-width:30px;text-align:right">100%</span>
+          </div>
+          <div class="score-detail-row">
+            <span style="font-size:12px;flex:1;color:#4B5563">Casos de uso (IA)</span>
+            <div class="score-mini-bar"><div class="score-mini-fill" style="width:80%;background:#D97706"></div></div>
+            <span style="font-size:11px;font-weight:500;color:#D97706;min-width:30px;text-align:right">80%</span>
+          </div>
+        </div>
+
+        <div class="drawer-section">
+          <div class="drawer-title"><i class="ti ti-alert-circle" aria-hidden="true"></i> O que melhorar</div>
+          <div class="issue-item">
+            <div class="issue-dot issue-yellow"></div>
+            <div>
+              <div style="font-size:12px;font-weight:500">Adicionar casos de uso detalhados</div>
+              <div style="font-size:11px;color:#4B5563;margin-top:2px">Ex: "ideal para terrenos com lama, pedras molhadas e declives acentuados"</div>
+            </div>
+          </div>
+          <div class="issue-item">
+            <div class="issue-dot issue-green"></div>
+            <div>
+              <div style="font-size:12px;font-weight:500">Descrição enriquecida ativa</div>
+              <div style="font-size:11px;color:#4B5563;margin-top:2px">IA reescreveu automaticamente — 94% de cobertura semântica</div>
+            </div>
+          </div>
+          <div class="issue-item">
+            <div class="issue-dot issue-green"></div>
+            <div>
+              <div style="font-size:12px;font-weight:500">Estoque sincronizado (tempo real)</div>
+              <div style="font-size:11px;color:#4B5563;margin-top:2px">Última sincronização há 3 min via Bling API</div>
+            </div>
+          </div>
+          <button class="enrich-btn"><i class="ti ti-sparkles" aria-hidden="true"></i> Re-enriquecer com IA agora</button>
+        </div>
+
+        <div class="drawer-section">
+          <div class="drawer-title"><i class="ti ti-broadcast" aria-hidden="true"></i> Distribuição por canal</div>
+          <div class="channel-row">
+            <span>WhatsApp Agente</span>
+            <span class="status-pill pill-on">Ativo</span>
+          </div>
+          <div class="channel-row">
+            <span>MCP Server</span>
+            <span class="status-pill pill-on">Ativo</span>
+          </div>
+          <div class="channel-row">
+            <span>Perplexity Shopping</span>
+            <span class="status-pill pill-on">Ativo</span>
+          </div>
+          <div class="channel-row">
+            <span>Meta Commerce</span>
+            <span class="status-pill pill-pend">Pendente</span>
+          </div>
+          <div class="channel-row">
+            <span>ChatGPT Actions</span>
+            <span class="status-pill pill-off">Fase 2</span>
+          </div>
+          <div class="channel-row">
+            <span>Schema.org site</span>
+            <span class="status-pill pill-on">Ativo</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+</body>
+</html>

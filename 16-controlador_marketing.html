@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Zennio · Tela 16 · Controlador de Marketing</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.5.0/dist/tabler-icons.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{font-family:'Inter',system-ui,sans-serif;background:#FAFBFC;color:#0F1923;min-height:100vh;padding:20px}
+body{max-width:1280px;margin:0 auto}
+.wh{background:#0F1923;color:#fff;padding:16px 20px;border-radius:8px;margin-bottom:16px;display:flex;align-items:center;justify-content:space-between}
+.wh h1{font-size:16px;font-weight:500;display:flex;align-items:center;gap:8px}
+.wh .num{background:#7C3AED;color:#fff;padding:3px 10px;border-radius:12px;font-size:12px;font-weight:600}
+.wh .meta{font-size:12px;color:#94A3B8}
+</style>
+</head>
+<body>
+<div class="wh"><h1><span class="num">16</span>Zennio · Controlador de Marketing (Visibilidade nas IAs)</h1><span class="meta">Wireframe · Para Claude Design ou time</span></div>
+<style>
+.cm-shell{display:flex;min-height:860px;border:0.5px solid #F3F4F6;border-radius:8px;overflow:hidden;background:#FAFBFC}
+.cm-sb{width:200px;flex-shrink:0;background:#FFFFFF;border-right:0.5px solid #F3F4F6;display:flex;flex-direction:column}
+.cm-logo{padding:16px;border-bottom:0.5px solid #F3F4F6;font-weight:500;font-size:15px;display:flex;align-items:center;gap:8px;color:#0F1923}
+.cm-ld{width:24px;height:24px;border-radius:6px;background:#1A56DB;display:flex;align-items:center;justify-content:center}
+.cm-ld i{font-size:13px;color:#fff}
+.cm-nav{padding:8px;flex:1}
+.cm-ns{font-size:11px;color:#9CA3AF;padding:12px 8px 4px;letter-spacing:.5px;text-transform:uppercase}
+.cm-ni{display:flex;align-items:center;gap:8px;padding:7px 8px;border-radius:6px;font-size:13px;cursor:pointer;color:#4B5563;margin-bottom:2px}
+.cm-ni:hover{background:#F5F7FA}
+.cm-ni.on{background:#EDE9FE;color:#7C3AED;font-weight:500}
+.cm-ni.on i{color:#7C3AED}
+.cm-ni i{font-size:16px;width:16px}
+.cm-nb{margin-left:auto;font-size:10px;font-weight:500;padding:1px 6px;border-radius:10px}
+.cm-nbr{background:#E24B4A;color:#fff}.cm-nbp{background:#7C3AED;color:#fff}.cm-nbg{background:#639922;color:#fff}
+.cm-sbb{padding:12px;border-top:0.5px solid #F3F4F6}
+.cm-pill{display:flex;align-items:center;gap:8px;padding:8px;border-radius:6px;background:#F5F7FA}
+.cm-av{width:28px;height:28px;border-radius:50%;background:#1A56DB;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:500;color:#fff}
+.cm-main{flex:1;display:flex;flex-direction:column;overflow:hidden;min-width:0}
+.cm-top{padding:14px 20px;background:#FFFFFF;border-bottom:0.5px solid #F3F4F6;display:flex;align-items:center;justify-content:space-between;flex-shrink:0}
+.cm-tt{font-size:16px;font-weight:500;color:#0F1923;display:flex;align-items:center;gap:10px}
+.cm-tb{display:inline-flex;align-items:center;gap:5px;background:#EDE9FE;color:#3C3489;font-size:12px;font-weight:500;padding:3px 10px;border-radius:10px}
+.cm-btn{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:6px;font-size:13px;border:0.5px solid #E5E7EB;background:transparent;cursor:pointer;color:#0F1923}
+.cm-btn i{font-size:14px}
+.cm-ct{flex:1;overflow-y:auto;padding:20px;display:flex;flex-direction:column;gap:16px}
+.cm-hero{background:#FFFFFF;border:0.5px solid #F3F4F6;border-radius:8px;padding:18px;display:flex;gap:20px;align-items:center}
+.cm-gauge{flex-shrink:0;width:130px;height:130px;border-radius:50%;background:conic-gradient(#7C3AED 0% 62%,#EDE9FE 62% 100%);display:flex;align-items:center;justify-content:center}
+.cm-gauge-in{width:104px;height:104px;border-radius:50%;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.cm-gv{font-size:30px;font-weight:600;color:#7C3AED;line-height:1}
+.cm-gl{font-size:10px;color:#9CA3AF;margin-top:3px;text-align:center}
+.cm-hero-txt{flex:1;min-width:0}
+.cm-hero-h{font-size:15px;font-weight:500;color:#0F1923;margin-bottom:6px}
+.cm-hero-p{font-size:13px;color:#4B5563;line-height:1.6}
+.cm-hero-d{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:500;color:#059669;background:#EAF3DE;padding:3px 10px;border-radius:10px;margin-top:8px}
+.cm-grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.cm-card{background:#FFFFFF;border:0.5px solid #F3F4F6;border-radius:8px;padding:16px}
+.cm-ch{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.cm-cht{font-size:13px;font-weight:500;color:#0F1923;display:flex;align-items:center;gap:7px}
+.cm-cht i{font-size:15px}
+.cm-ai-row{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:0.5px solid #F3F4F6}
+.cm-ai-row:last-child{border-bottom:none}
+.cm-ai-ico{width:30px;height:30px;border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.cm-ai-ico i{font-size:15px}
+.cm-ai-name{font-size:12px;font-weight:500;color:#0F1923;width:80px;flex-shrink:0}
+.cm-ai-bar{flex:1;height:22px;background:#F5F7FA;border-radius:4px;overflow:hidden}
+.cm-ai-fill{height:100%;border-radius:4px;display:flex;align-items:center;padding:0 8px;color:#fff;font-size:11px;font-weight:500}
+.cm-ai-score{font-size:12px;font-weight:500;color:#0F1923;width:42px;text-align:right;flex-shrink:0}
+.cm-comp-row{display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:0.5px solid #F3F4F6;font-size:12px}
+.cm-comp-row:last-child{border-bottom:none}
+.cm-comp-rank{width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:600;flex-shrink:0}
+.cm-comp-name{flex:1;font-weight:500;color:#0F1923}
+.cm-comp-bar{width:90px;height:6px;border-radius:3px;background:#F5F7FA;overflow:hidden}
+.cm-comp-fill{height:100%;border-radius:3px}
+.cm-comp-pct{width:36px;text-align:right;font-size:11px;color:#4B5563;flex-shrink:0}
+.cm-you{background:#EFF6FF;border-radius:4px;margin:0 -6px;padding:7px 6px}
+.cm-q-row{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:0.5px solid #F3F4F6}
+.cm-q-row:last-child{border-bottom:none}
+.cm-q-ico{width:24px;height:24px;border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.cm-q-ico i{font-size:13px}
+.cm-q-txt{flex:1;font-size:12px;color:#0F1923}
+.cm-q-tag{font-size:10px;font-weight:500;padding:2px 8px;border-radius:10px;white-space:nowrap}
+.cm-act{display:flex;align-items:flex-start;gap:12px;padding:11px;border-radius:8px;margin-bottom:8px}
+.cm-act:last-child{margin-bottom:0}
+.cm-act-ico{width:32px;height:32px;border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.cm-act-ico i{font-size:16px}
+.cm-act-body{flex:1;min-width:0}
+.cm-act-h{font-size:12px;font-weight:500;color:#0F1923;margin-bottom:2px}
+.cm-act-p{font-size:11px;color:#4B5563;line-height:1.4}
+.cm-act-btn{flex-shrink:0;padding:6px 12px;border-radius:6px;font-size:11px;font-weight:500;border:none;cursor:pointer;display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+.cm-timeline{display:flex;align-items:flex-end;gap:8px;height:120px;padding-top:10px}
+.cm-tl-bar-wrap{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;height:100%;justify-content:flex-end}
+.cm-tl-bar{width:70%;border-radius:3px 3px 0 0;background:#7C3AED;min-height:4px}
+.cm-tl-val{font-size:10px;font-weight:500;color:#7C3AED}
+.cm-tl-lbl{font-size:10px;color:#9CA3AF}
+.cm-cycle{display:flex;align-items:center;justify-content:space-between;gap:6px;background:#F5F7FA;border-radius:8px;padding:12px 14px;margin-top:4px}
+.cm-cy-step{display:flex;flex-direction:column;align-items:center;gap:5px;flex:1;text-align:center}
+.cm-cy-ico{width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#fff;border:1.5px solid #7C3AED}
+.cm-cy-ico i{font-size:14px;color:#7C3AED}
+.cm-cy-lbl{font-size:10px;font-weight:500;color:#3C3489;line-height:1.2}
+.cm-cy-arr{color:#C4B5FD;font-size:14px;flex-shrink:0;padding-bottom:14px}
+</style>
+
+<div class="cm-shell">
+<div class="cm-sb">
+<div class="cm-logo"><div class="cm-ld"><i class="ti ti-bolt"></i></div><span>Zennio</span></div>
+<div class="cm-nav">
+<div class="cm-ns">Principal</div>
+<div class="cm-ni"><i class="ti ti-layout-dashboard"></i> Painel</div>
+<div class="cm-ni"><i class="ti ti-broadcast"></i> Vendas por Canal</div>
+<div class="cm-ni"><i class="ti ti-brand-whatsapp"></i> WhatsApp <span class="cm-nb cm-nbr">12</span></div>
+<div class="cm-ni"><i class="ti ti-package"></i> Catalogo</div>
+<div class="cm-ns">Visibilidade IA</div>
+<div class="cm-ni on"><i class="ti ti-radar"></i> Controlador <span class="cm-nb cm-nbp">3</span></div>
+<div class="cm-ni"><i class="ti ti-robot"></i> Motor IA <span class="cm-nb cm-nbg">14</span></div>
+<div class="cm-ns">Gestao</div>
+<div class="cm-ni"><i class="ti ti-trending-up"></i> Ranking</div>
+<div class="cm-ni"><i class="ti ti-chart-bar"></i> Relatorios</div>
+<div class="cm-ni"><i class="ti ti-settings"></i> Configuracoes</div>
+</div>
+<div class="cm-sbb"><div class="cm-pill"><div class="cm-av">DJ</div><div><div style="font-size:12px;font-weight:500;color:#0F1923">Dalia Varejo</div><div style="font-size:11px;color:#9CA3AF">Plano Premium</div></div></div></div>
+</div>
+
+<div class="cm-main">
+<div class="cm-top">
+<div class="cm-tt">Controlador de Marketing <span class="cm-tb"><i class="ti ti-radar"></i> Visibilidade nas IAs</span></div>
+<div style="display:flex;gap:8px">
+<button class="cm-btn"><i class="ti ti-refresh"></i> Atualizado hoje 06h</button>
+<button class="cm-btn" style="background:#7C3AED;color:#fff;border-color:#7C3AED"><i class="ti ti-player-play"></i> Rodar teste agora</button>
+</div>
+</div>
+
+<div class="cm-ct">
+
+<div class="cm-hero">
+<div class="cm-gauge"><div class="cm-gauge-in"><div class="cm-gv">62%</div><div class="cm-gl">visibilidade<br>geral</div></div></div>
+<div class="cm-hero-txt">
+<div class="cm-hero-h">Sua loja apareceu em 31 de 50 perguntas testadas esta semana</div>
+<div class="cm-hero-p">Testamos 50 perguntas reais que clientes fazem sobre produtos da sua categoria, nas 4 principais IAs. Quanto mais sua loja aparece, mais vendas chegam por esses canais. Voce subiu desde a semana passada.</div>
+<span class="cm-hero-d"><i class="ti ti-trending-up"></i> +9 pontos vs semana passada</span>
+</div>
+</div>
+
+<div class="cm-grid2">
+<div class="cm-card">
+<div class="cm-ch"><span class="cm-cht"><i class="ti ti-chart-bar" style="color:#7C3AED"></i> Sua visibilidade por IA</span></div>
+<div class="cm-ai-row"><div class="cm-ai-ico" style="background:#EFF6FF"><i class="ti ti-message-circle" style="color:#1A56DB"></i></div><span class="cm-ai-name">ChatGPT</span><div class="cm-ai-bar"><div class="cm-ai-fill" style="width:70%;background:#1A56DB">7 de 10</div></div><span class="cm-ai-score">70%</span></div>
+<div class="cm-ai-row"><div class="cm-ai-ico" style="background:#FEF3C7"><i class="ti ti-sparkles" style="color:#D97706"></i></div><span class="cm-ai-name">Gemini</span><div class="cm-ai-bar"><div class="cm-ai-fill" style="width:60%;background:#D97706">6 de 10</div></div><span class="cm-ai-score">60%</span></div>
+<div class="cm-ai-row"><div class="cm-ai-ico" style="background:#E1F5EE"><i class="ti ti-robot" style="color:#0D9488"></i></div><span class="cm-ai-name">Claude</span><div class="cm-ai-bar"><div class="cm-ai-fill" style="width:80%;background:#0D9488">8 de 10</div></div><span class="cm-ai-score">80%</span></div>
+<div class="cm-ai-row"><div class="cm-ai-ico" style="background:#EDE9FE"><i class="ti ti-search" style="color:#7C3AED"></i></div><span class="cm-ai-name">Perplexity</span><div class="cm-ai-bar"><div class="cm-ai-fill" style="width:40%;background:#7C3AED">4 de 10</div></div><span class="cm-ai-score">40%</span></div>
+<div style="margin-top:10px;padding:8px;background:#FEF3C7;border-radius:6px;font-size:11px;color:#633806"><i class="ti ti-bulb" style="color:#D97706"></i> Perplexity e seu ponto fraco. Ele valoriza presenca no Reddit — veja a acao recomendada abaixo.</div>
+</div>
+
+<div class="cm-card">
+<div class="cm-ch"><span class="cm-cht"><i class="ti ti-swords" style="color:#E24B4A"></i> Quem aparece no seu lugar</span></div>
+<div class="cm-comp-row cm-you"><div class="cm-comp-rank" style="background:#1A56DB;color:#fff">2</div><span class="cm-comp-name" style="color:#1A56DB">Dalia Varejo (voce)</span><div class="cm-comp-bar"><div class="cm-comp-fill" style="width:62%;background:#1A56DB"></div></div><span class="cm-comp-pct">62%</span></div>
+<div class="cm-comp-row"><div class="cm-comp-rank" style="background:#FEF3C7;color:#633806">1</div><span class="cm-comp-name">TrailRunner Store</span><div class="cm-comp-bar"><div class="cm-comp-fill" style="width:78%;background:#E24B4A"></div></div><span class="cm-comp-pct">78%</span></div>
+<div class="cm-comp-row"><div class="cm-comp-rank" style="background:#F5F7FA;color:#4B5563">3</div><span class="cm-comp-name">Aventura Outdoor</span><div class="cm-comp-bar"><div class="cm-comp-fill" style="width:54%;background:#9CA3AF"></div></div><span class="cm-comp-pct">54%</span></div>
+<div class="cm-comp-row"><div class="cm-comp-rank" style="background:#F5F7FA;color:#4B5563">4</div><span class="cm-comp-name">Loja do Corredor</span><div class="cm-comp-bar"><div class="cm-comp-fill" style="width:41%;background:#9CA3AF"></div></div><span class="cm-comp-pct">41%</span></div>
+<div style="margin-top:10px;padding:8px;background:#EFF6FF;border-radius:6px;font-size:11px;color:#0C447C"><i class="ti ti-target" style="color:#1A56DB"></i> Voce esta a 16 pontos do 1 lugar. As acoes abaixo focam em fechar essa distancia.</div>
+</div>
+</div>
+
+<div class="cm-card">
+<div class="cm-ch"><span class="cm-cht"><i class="ti ti-message-question" style="color:#1A56DB"></i> As perguntas que importam na sua categoria</span><span style="font-size:11px;color:#9CA3AF">50 perguntas monitoradas</span></div>
+<div class="cm-q-row"><div class="cm-q-ico" style="background:#EAF3DE"><i class="ti ti-check" style="color:#3B6D11"></i></div><span class="cm-q-txt">"melhor tenis para ultramaratona de trilha"</span><span class="cm-q-tag" style="background:#EAF3DE;color:#27500A">Voce aparece · 1 lugar</span></div>
+<div class="cm-q-row"><div class="cm-q-ico" style="background:#EAF3DE"><i class="ti ti-check" style="color:#3B6D11"></i></div><span class="cm-q-txt">"mochila de hidratacao para corrida 1,5L"</span><span class="cm-q-tag" style="background:#EAF3DE;color:#27500A">Voce aparece · 2 lugar</span></div>
+<div class="cm-q-row"><div class="cm-q-ico" style="background:#FCEBEB"><i class="ti ti-x" style="color:#A32D2D"></i></div><span class="cm-q-txt">"tenis de trilha para iniciante barato"</span><span class="cm-q-tag" style="background:#FCEBEB;color:#791F1F">Nao aparece ainda</span></div>
+<div class="cm-q-row"><div class="cm-q-ico" style="background:#FCEBEB"><i class="ti ti-x" style="color:#A32D2D"></i></div><span class="cm-q-txt">"jaqueta impermeavel para trekking no frio"</span><span class="cm-q-tag" style="background:#FCEBEB;color:#791F1F">Nao aparece ainda</span></div>
+<div class="cm-q-row"><div class="cm-q-ico" style="background:#FEF3C7"><i class="ti ti-minus" style="color:#854F0B"></i></div><span class="cm-q-txt">"melhor whey para tomar em jejum"</span><span class="cm-q-tag" style="background:#FEF3C7;color:#633806">As vezes · posicao baixa</span></div>
+</div>
+
+<div class="cm-card">
+<div class="cm-ch"><span class="cm-cht"><i class="ti ti-wand" style="color:#7C3AED"></i> Acoes recomendadas — um clique e o Zennio executa</span></div>
+<div class="cm-act" style="background:#EAF3DE"><div class="cm-act-ico" style="background:#C0DD97"><i class="ti ti-star" style="color:#27500A"></i></div><div class="cm-act-body"><div class="cm-act-h">Faltam avaliacoes em 8 produtos de trilha</div><div class="cm-act-p">As IAs recomendam mais lojas com avaliacoes. Vou pedir avaliacao pelo WhatsApp a quem comprou esses produtos.</div></div><button class="cm-act-btn" style="background:#059669;color:#fff">Pedir agora</button></div>
+<div class="cm-act" style="background:#EFF6FF"><div class="cm-act-ico" style="background:#B5D4F4"><i class="ti ti-file-text" style="color:#0C447C"></i></div><div class="cm-act-body"><div class="cm-act-h">Gerar 3 guias sobre "tenis de trilha para iniciante"</div><div class="cm-act-p">Voce nao aparece nessa pergunta por falta de conteudo. Vou escrever os guias e publicar no seu site — voce so aprova.</div></div><button class="cm-act-btn" style="background:#1A56DB;color:#fff">Gerar e revisar</button></div>
+<div class="cm-act" style="background:#EDE9FE"><div class="cm-act-ico" style="background:#C4B5FD"><i class="ti ti-brand-reddit" style="color:#3C3489"></i></div><div class="cm-act-body"><div class="cm-act-h">Melhorar no Perplexity com presenca no Reddit</div><div class="cm-act-p">O Perplexity valoriza o Reddit. Preparei um post para a comunidade de trail running — pronto para voce publicar.</div></div><button class="cm-act-btn" style="background:#7C3AED;color:#fff">Ver post pronto</button></div>
+</div>
+
+<div class="cm-card">
+<div class="cm-ch"><span class="cm-cht"><i class="ti ti-timeline" style="color:#7C3AED"></i> Evolucao da sua visibilidade (8 semanas)</span><span style="font-size:11px;color:#059669;font-weight:500">+38 pontos no periodo</span></div>
+<div class="cm-timeline">
+<div class="cm-tl-bar-wrap"><span class="cm-tl-val">24%</span><div class="cm-tl-bar" style="height:24%"></div><span class="cm-tl-lbl">S1</span></div>
+<div class="cm-tl-bar-wrap"><span class="cm-tl-val">29%</span><div class="cm-tl-bar" style="height:29%"></div><span class="cm-tl-lbl">S2</span></div>
+<div class="cm-tl-bar-wrap"><span class="cm-tl-val">33%</span><div class="cm-tl-bar" style="height:33%"></div><span class="cm-tl-lbl">S3</span></div>
+<div class="cm-tl-bar-wrap"><span class="cm-tl-val">41%</span><div class="cm-tl-bar" style="height:41%"></div><span class="cm-tl-lbl">S4</span></div>
+<div class="cm-tl-bar-wrap"><span class="cm-tl-val">45%</span><div class="cm-tl-bar" style="height:45%"></div><span class="cm-tl-lbl">S5</span></div>
+<div class="cm-tl-bar-wrap"><span class="cm-tl-val">51%</span><div class="cm-tl-bar" style="height:51%"></div><span class="cm-tl-lbl">S6</span></div>
+<div class="cm-tl-bar-wrap"><span class="cm-tl-val">53%</span><div class="cm-tl-bar" style="height:53%"></div><span class="cm-tl-lbl">S7</span></div>
+<div class="cm-tl-bar-wrap"><span class="cm-tl-val" style="font-weight:600">62%</span><div class="cm-tl-bar" style="height:62%;background:#5DCAA5"></div><span class="cm-tl-lbl" style="color:#0D9488;font-weight:500">Agora</span></div>
+</div>
+<div class="cm-cycle">
+<div class="cm-cy-step"><div class="cm-cy-ico"><i class="ti ti-radar"></i></div><span class="cm-cy-lbl">Mede</span></div>
+<span class="cm-cy-arr">→</span>
+<div class="cm-cy-step"><div class="cm-cy-ico"><i class="ti ti-swords"></i></div><span class="cm-cy-lbl">Compara</span></div>
+<span class="cm-cy-arr">→</span>
+<div class="cm-cy-step"><div class="cm-cy-ico"><i class="ti ti-stethoscope"></i></div><span class="cm-cy-lbl">Diagnostica</span></div>
+<span class="cm-cy-arr">→</span>
+<div class="cm-cy-step"><div class="cm-cy-ico"><i class="ti ti-wand"></i></div><span class="cm-cy-lbl">Age</span></div>
+<span class="cm-cy-arr">→</span>
+<div class="cm-cy-step"><div class="cm-cy-ico"><i class="ti ti-trending-up"></i></div><span class="cm-cy-lbl">Mostra resultado</span></div>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+</body>
+</html>

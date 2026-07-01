@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zennio · Tela 07 · Central De Recuperacao</title>
+
+  <!-- Tabler Icons (CDN) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.5.0/dist/tabler-icons.min.css">
+
+  <!-- Inter font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: #FAFBFC;
+      color: #0F1923;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    body { max-width: 1280px; margin: 0 auto; }
+    .wireframe-header {
+      background: #0F1923;
+      color: #fff;
+      padding: 16px 20px;
+      border-radius: 8px;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .wireframe-header h1 {
+      font-size: 16px;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wireframe-header h1 .num {
+      background: #1A56DB;
+      color: #fff;
+      padding: 3px 10px;
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .wireframe-header .meta {
+      font-size: 12px;
+      color: #94A3B8;
+    }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0,0,0,0);
+      white-space: nowrap;
+      border: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="wireframe-header">
+    <h1>
+      <span class="num">07</span>
+      Zennio · Central De Recuperacao
+    </h1>
+    <span class="meta">Wireframe · Para Claude Design ou time</span>
+  </div>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter', system-ui, -apple-system, sans-serif;background:#FAFBFC;color:#0F1923}
+.shell{display:flex;min-height:700px;border:0.5px solid #F3F4F6;border-radius:8px;overflow:hidden}
+.sidebar{width:200px;flex-shrink:0;background:#FFFFFF;border-right:0.5px solid #F3F4F6;display:flex;flex-direction:column}
+.logo{padding:16px;border-bottom:0.5px solid #F3F4F6;font-weight:500;font-size:15px;display:flex;align-items:center;gap:8px}
+.logo-dot{width:24px;height:24px;border-radius:6px;background:#1A56DB;display:flex;align-items:center;justify-content:center}
+.logo-dot i{font-size:13px;color:#fff}
+.nav{padding:8px;flex:1}
+.nav-section{font-size:11px;color:#9CA3AF;padding:12px 8px 4px;letter-spacing:.5px;text-transform:uppercase}
+.nav-item{display:flex;align-items:center;gap:8px;padding:7px 8px;border-radius:6px;font-size:13px;cursor:pointer;color:#4B5563;margin-bottom:2px}
+.nav-item:hover{background:#F5F7FA}
+.nav-item.active{background:#FCEBEB;color:#A32D2D;font-weight:500}
+.nav-item.active i{color:#E24B4A}
+.nav-item i{font-size:16px;width:16px}
+.nav-badge{margin-left:auto;background:#E24B4A;color:#fff;font-size:10px;font-weight:500;padding:1px 6px;border-radius:10px}
+.nav-badge.green{background:#639922}
+.nav-badge.orange{background:#D97706}
+.sidebar-bottom{padding:12px;border-top:0.5px solid #F3F4F6}
+.store-pill{display:flex;align-items:center;gap:8px;padding:8px;border-radius:6px;background:#F5F7FA}
+.store-avatar{width:28px;height:28px;border-radius:50%;background:#1A56DB;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:500;color:#fff}
+.store-name{font-size:12px;font-weight:500}
+.store-plan{font-size:11px;color:#9CA3AF}
+.main{flex:1;display:flex;flex-direction:column;overflow:hidden}
+.topbar{padding:14px 20px;background:#FFFFFF;border-bottom:0.5px solid #F3F4F6;display:flex;align-items:center;justify-content:space-between;flex-shrink:0}
+.topbar-left{display:flex;align-items:center;gap:10px}
+.topbar-title{font-size:16px;font-weight:500}
+.topbar-badge{display:inline-flex;align-items:center;gap:5px;background:#FCEBEB;color:#A32D2D;font-size:12px;font-weight:500;padding:3px 10px;border-radius:10px}
+.topbar-right{display:flex;align-items:center;gap:8px}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:6px;font-size:13px;border:0.5px solid #E5E7EB;background:transparent;cursor:pointer;color:#0F1923}
+.btn-primary{background:#E24B4A;color:#fff;border-color:#E24B4A}
+.btn i{font-size:14px}
+.content{flex:1;overflow-y:auto;padding:20px;display:flex;flex-direction:column;gap:16px}
+.opportunity-banner{background:#FCEBEB;border:0.5px solid #F09595;border-radius:8px;padding:14px 18px;display:flex;align-items:center;gap:16px}
+.opp-icon{width:40px;height:40px;border-radius:50%;background:#F09595;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.opp-icon i{font-size:20px;color:#791F1F}
+.opp-text{flex:1}
+.opp-title{font-size:14px;font-weight:500;color:#791F1F;margin-bottom:3px}
+.opp-sub{font-size:12px;color:#A32D2D}
+.opp-value{text-align:right}
+.opp-amount{font-size:22px;font-weight:500;color:#E24B4A}
+.opp-label{font-size:11px;color:#A32D2D}
+.opp-btn{padding:8px 16px;border-radius:6px;background:#E24B4A;border:none;color:#fff;font-size:13px;font-weight:500;cursor:pointer;white-space:nowrap}
+.summary-row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.metric-card{background:#F5F7FA;border-radius:6px;padding:11px 13px;position:relative}
+.metric-card.alert{border-left:3px solid #E24B4A;border-radius:0 6px 6px 0}
+.metric-card.warn{border-left:3px solid #D97706;border-radius:0 6px 6px 0}
+.metric-card.ok{border-left:3px solid #059669;border-radius:0 6px 6px 0}
+.metric-label{font-size:11px;color:#4B5563;margin-bottom:4px;display:flex;align-items:center;gap:4px}
+.metric-label i{font-size:13px}
+.metric-value{font-size:19px;font-weight:500}
+.metric-sub{font-size:10px;color:#9CA3AF;margin-top:2px}
+.tabs{display:flex;gap:6px;border-bottom:0.5px solid #F3F4F6;padding-bottom:0}
+.tab{font-size:13px;padding:8px 14px;cursor:pointer;color:#4B5563;border-bottom:2px solid transparent;margin-bottom:-0.5px;display:flex;align-items:center;gap:6px}
+.tab.active{color:#E24B4A;border-bottom-color:#E24B4A;font-weight:500}
+.tab-count{font-size:11px;padding:1px 7px;border-radius:10px;background:#FCEBEB;color:#A32D2D;font-weight:500}
+.table-wrap{background:#FFFFFF;border:0.5px solid #F3F4F6;border-radius:8px;overflow:hidden}
+.table-toolbar{padding:10px 14px;border-bottom:0.5px solid #F3F4F6;display:flex;align-items:center;gap:10px}
+.table-toolbar input{flex:1;padding:6px 10px;border-radius:6px;border:0.5px solid #E5E7EB;background:#F5F7FA;font-size:13px;color:#0F1923}
+.select-all{display:flex;align-items:center;gap:6px;font-size:12px;color:#4B5563;cursor:pointer}
+.bulk-actions{display:flex;gap:6px;margin-left:auto}
+.bulk-btn{display:inline-flex;align-items:center;gap:5px;padding:5px 12px;border-radius:6px;border:0.5px solid #E5E7EB;background:transparent;font-size:12px;cursor:pointer;color:#0F1923}
+.bulk-btn.primary{background:#E24B4A;color:#fff;border-color:#E24B4A}
+.bulk-btn i{font-size:13px}
+.table-head{display:grid;grid-template-columns:32px 1.8fr 1.2fr 0.9fr 0.9fr 1fr 1.1fr 100px;background:#F5F7FA;border-bottom:0.5px solid #F3F4F6}
+.th{font-size:11px;color:#4B5563;padding:9px 10px;font-weight:500;text-transform:uppercase;letter-spacing:.4px}
+.item-row{display:grid;grid-template-columns:32px 1.8fr 1.2fr 0.9fr 0.9fr 1fr 1.1fr 100px;border-bottom:0.5px solid #F3F4F6;cursor:pointer;transition:background .1s}
+.item-row:hover{background:#F5F7FA}
+.item-row.selected{background:#FCEBEB}
+.item-row:last-child{border-bottom:none}
+.td{padding:9px 10px;font-size:12px;display:flex;align-items:center;gap:6px}
+.cb{width:14px;height:14px;border-radius:3px;border:0.5px solid #E5E7EB;cursor:pointer}
+.cb.checked{background:#E24B4A;border-color:#E24B4A}
+.client-avatar{width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:500;flex-shrink:0}
+.badge{font-size:10px;padding:2px 8px;border-radius:10px;font-weight:500;white-space:nowrap}
+.b-cart{background:#FCEBEB;color:#791F1F}
+.b-pix{background:#FEF3C7;color:#633806}
+.b-wa{background:#DCFCE7;color:#085041}
+.b-chat{background:#EFF6FF;color:#0C447C}
+.b-cold{background:#F1EFE8;color:#444441}
+.timer{display:flex;align-items:center;gap:4px;font-size:11px;color:#9CA3AF}
+.timer.urgent{color:#E24B4A;font-weight:500}
+.timer i{font-size:13px}
+.action-btns{display:flex;gap:4px}
+.mini-btn{width:28px;height:28px;border-radius:6px;border:0.5px solid #E5E7EB;background:transparent;cursor:pointer;display:flex;align-items:center;justify-content:center;color:#4B5563}
+.mini-btn i{font-size:14px}
+.mini-btn.green{border-color:#9FE1CB;color:#059669}
+.mini-btn.red{border-color:#F09595;color:#A32D2D}
+.footer-bar{padding:10px 14px;border-top:0.5px solid #F3F4F6;display:flex;align-items:center;justify-content:space-between;font-size:12px;color:#4B5563}
+.score-pill{display:inline-flex;align-items:center;gap:4px;font-size:11px;padding:2px 8px;border-radius:10px;font-weight:500}
+.score-hot{background:#FCEBEB;color:#791F1F}
+.score-warm{background:#FEF3C7;color:#633806}
+.score-cold{background:#F1EFE8;color:#444441}
+</style>
+
+<h2 class="sr-only">Central de Recuperacao — oportunidades perdidas, abandono de carrinho, PIX expirado e conversas nao respondidas</h2>
+
+<div class="shell">
+  <div class="sidebar">
+    <div class="logo">
+      <div class="logo-dot"><i class="ti ti-bolt" aria-hidden="true"></i></div>
+      <span>Zennio</span>
+    </div>
+    <div class="nav">
+      <div class="nav-section">Principal</div>
+      <div class="nav-item"><i class="ti ti-layout-dashboard" aria-hidden="true"></i> Painel</div>
+      <div class="nav-item"><i class="ti ti-brand-whatsapp" aria-hidden="true"></i> WhatsApp <span class="nav-badge">12</span></div>
+      <div class="nav-item"><i class="ti ti-shopping-cart" aria-hidden="true"></i> Pedidos</div>
+      <div class="nav-item"><i class="ti ti-package" aria-hidden="true"></i> Catalogo</div>
+      <div class="nav-section">Oportunidades</div>
+      <div class="nav-item active"><i class="ti ti-target-arrow" aria-hidden="true"></i> Recuperacao <span class="nav-badge">47</span></div>
+      <div class="nav-item"><i class="ti ti-robot" aria-hidden="true"></i> Agente IA</div>
+      <div class="nav-item"><i class="ti ti-refresh" aria-hidden="true"></i> Recorrencia <span class="nav-badge orange">5</span></div>
+      <div class="nav-section">Gestao</div>
+      <div class="nav-item"><i class="ti ti-credit-card" aria-hidden="true"></i> Pagamentos</div>
+      <div class="nav-item"><i class="ti ti-truck" aria-hidden="true"></i> Entregas</div>
+      <div class="nav-item"><i class="ti ti-chart-bar" aria-hidden="true"></i> Relatorios</div>
+      <div class="nav-item"><i class="ti ti-settings" aria-hidden="true"></i> Configuracoes</div>
+    </div>
+    <div class="sidebar-bottom">
+      <div class="store-pill">
+        <div class="store-avatar">DJ</div>
+        <div><div class="store-name">Dalia Varejo</div><div class="store-plan">Plano Growth</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="topbar-left">
+        <span class="topbar-title">Central de Recuperacao</span>
+        <span class="topbar-badge"><i class="ti ti-alert-circle" aria-hidden="true" style="font-size:13px"></i> 47 oportunidades abertas</span>
+      </div>
+      <div class="topbar-right">
+        <button class="btn"><i class="ti ti-calendar" aria-hidden="true"></i> Esta semana</button>
+        <button class="btn"><i class="ti ti-download" aria-hidden="true"></i> Exportar</button>
+        <button class="btn btn-primary"><i class="ti ti-player-play" aria-hidden="true"></i> Recuperar selecionados</button>
+      </div>
+    </div>
+
+    <div class="content">
+
+      <div class="opportunity-banner">
+        <div class="opp-icon"><i class="ti ti-currency-real" aria-hidden="true"></i></div>
+        <div class="opp-text">
+          <div class="opp-title">Receita recuperavel esta semana</div>
+          <div class="opp-sub">47 oportunidades abertas — carrinho abandonado, PIX expirado, WhatsApp sem resposta e conversas frias</div>
+        </div>
+        <div class="opp-value">
+          <div class="opp-amount">R$ 18.420</div>
+          <div class="opp-label">potencial de recuperacao</div>
+        </div>
+        <button class="opp-btn">Recuperar tudo com IA</button>
+      </div>
+
+      <div class="summary-row">
+        <div class="metric-card alert">
+          <div class="metric-label"><i class="ti ti-shopping-cart" aria-hidden="true"></i> Carrinho abandonado</div>
+          <div class="metric-value" style="color:#E24B4A">18</div>
+          <div class="metric-sub">R$ 8.940 em risco</div>
+        </div>
+        <div class="metric-card alert">
+          <div class="metric-label"><i class="ti ti-qrcode" aria-hidden="true"></i> PIX expirado</div>
+          <div class="metric-value" style="color:#E24B4A">9</div>
+          <div class="metric-sub">R$ 4.280 nao recebido</div>
+        </div>
+        <div class="metric-card warn">
+          <div class="metric-label"><i class="ti ti-message-circle" aria-hidden="true"></i> WhatsApp sem resposta</div>
+          <div class="metric-value" style="color:#D97706">12</div>
+          <div class="metric-sub">Acima de 2h sem reply</div>
+        </div>
+        <div class="metric-card warn">
+          <div class="metric-label"><i class="ti ti-flame-off" aria-hidden="true"></i> Conversas frias</div>
+          <div class="metric-value" style="color:#D97706">8</div>
+          <div class="metric-sub">Interesse mas nao comprou</div>
+        </div>
+        <div class="metric-card ok">
+          <div class="metric-label"><i class="ti ti-chart-bar" aria-hidden="true"></i> Taxa de recuperacao</div>
+          <div class="metric-value" style="color:#059669">34%</div>
+          <div class="metric-sub">+8% vs semana passada</div>
+        </div>
+      </div>
+
+      <div class="tabs">
+        <div class="tab active">Todos <span class="tab-count">47</span></div>
+        <div class="tab">Carrinho abandonado <span class="tab-count">18</span></div>
+        <div class="tab">PIX expirado <span class="tab-count">9</span></div>
+        <div class="tab">WhatsApp sem resposta <span class="tab-count">12</span></div>
+        <div class="tab">Conversas frias <span class="tab-count">8</span></div>
+      </div>
+
+      <div class="table-wrap">
+        <div class="table-toolbar">
+          <input type="text" placeholder="Buscar por cliente, produto ou valor..." aria-label="Buscar oportunidade">
+          <label class="select-all"><div class="cb checked" aria-hidden="true"></div> Selecionar todos</label>
+          <div class="bulk-actions">
+            <button class="bulk-btn"><i class="ti ti-brand-whatsapp" aria-hidden="true"></i> Enviar WhatsApp em lote</button>
+            <button class="bulk-btn"><i class="ti ti-qrcode" aria-hidden="true"></i> Regerar PIX em lote</button>
+            <button class="bulk-btn primary"><i class="ti ti-player-play" aria-hidden="true"></i> Recuperar com IA (47)</button>
+          </div>
+        </div>
+
+        <div class="table-head">
+          <div class="th"></div>
+          <div class="th">Cliente / Produto</div>
+          <div class="th">Tipo</div>
+          <div class="th">Valor</div>
+          <div class="th">Score</div>
+          <div class="th">Tempo parado</div>
+          <div class="th">Ultimo contato</div>
+          <div class="th">Acao</div>
+        </div>
+
+        <div class="item-row selected">
+          <div class="td"><div class="cb checked" aria-hidden="true"></div></div>
+          <div class="td">
+            <div class="client-avatar" style="background:#B5D4F4;color:#0C447C">CM</div>
+            <div>
+              <div style="font-weight:500;font-size:12px">Carlos Mendes</div>
+              <div style="font-size:11px;color:#4B5563">Salomon Speedcross 6 · nº40</div>
+            </div>
+          </div>
+          <div class="td"><span class="badge b-cart">Carrinho</span></div>
+          <div class="td" style="font-weight:500">R$ 749</div>
+          <div class="td"><span class="score-pill score-hot"><i class="ti ti-flame" aria-hidden="true" style="font-size:11px"></i> Quente</span></div>
+          <div class="td"><span class="timer urgent"><i class="ti ti-clock" aria-hidden="true"></i> 1h 23min</span></div>
+          <div class="td" style="font-size:11px;color:#4B5563">Visitou 3x hoje</div>
+          <div class="td">
+            <div class="action-btns">
+              <button class="mini-btn green" title="Enviar oferta no WhatsApp"><i class="ti ti-brand-whatsapp" aria-hidden="true"></i></button>
+              <button class="mini-btn" title="Ver conversa"><i class="ti ti-eye" aria-hidden="true"></i></button>
+              <button class="mini-btn red" title="Descartar"><i class="ti ti-x" aria-hidden="true"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="item-row selected">
+          <div class="td"><div class="cb checked" aria-hidden="true"></div></div>
+          <div class="td">
+            <div class="client-avatar" style="background:#F5C4B3;color:#712B13">AP</div>
+            <div>
+              <div style="font-weight:500;font-size:12px">Ana Paula</div>
+              <div style="font-size:11px;color:#4B5563">Columbia Titanium Jacket · M</div>
+            </div>
+          </div>
+          <div class="td"><span class="badge b-pix">PIX expirado</span></div>
+          <div class="td" style="font-weight:500">R$ 1.199</div>
+          <div class="td"><span class="score-pill score-hot"><i class="ti ti-flame" aria-hidden="true" style="font-size:11px"></i> Quente</span></div>
+          <div class="td"><span class="timer urgent"><i class="ti ti-clock" aria-hidden="true"></i> 47min</span></div>
+          <div class="td" style="font-size:11px;color:#4B5563">PIX gerado, nao pago</div>
+          <div class="td">
+            <div class="action-btns">
+              <button class="mini-btn green" title="Regerar PIX e enviar"><i class="ti ti-qrcode" aria-hidden="true"></i></button>
+              <button class="mini-btn" title="Ver pedido"><i class="ti ti-eye" aria-hidden="true"></i></button>
+              <button class="mini-btn red" title="Descartar"><i class="ti ti-x" aria-hidden="true"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="item-row">
+          <div class="td"><div class="cb" aria-hidden="true"></div></div>
+          <div class="td">
+            <div class="client-avatar" style="background:#EDE9FE;color:#3C3489">PL</div>
+            <div>
+              <div style="font-weight:500;font-size:12px">Pedro Lima</div>
+              <div style="font-size:11px;color:#4B5563">Deuter Trail 30L · perguntou preco</div>
+            </div>
+          </div>
+          <div class="td"><span class="badge b-wa">WhatsApp</span></div>
+          <div class="td" style="font-weight:500">R$ 899</div>
+          <div class="td"><span class="score-pill score-warm"><i class="ti ti-flame" aria-hidden="true" style="font-size:11px"></i> Morno</span></div>
+          <div class="td"><span class="timer"><i class="ti ti-clock" aria-hidden="true"></i> 2h 10min</span></div>
+          <div class="td" style="font-size:11px;color:#4B5563">Perguntou preco, sumiu</div>
+          <div class="td">
+            <div class="action-btns">
+              <button class="mini-btn green" title="Responder no WhatsApp"><i class="ti ti-brand-whatsapp" aria-hidden="true"></i></button>
+              <button class="mini-btn" title="Ver conversa"><i class="ti ti-eye" aria-hidden="true"></i></button>
+              <button class="mini-btn red" title="Descartar"><i class="ti ti-x" aria-hidden="true"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="item-row">
+          <div class="td"><div class="cb" aria-hidden="true"></div></div>
+          <div class="td">
+            <div class="client-avatar" style="background:#C0DD97;color:#27500A">JR</div>
+            <div>
+              <div style="font-weight:500;font-size:12px">Julia Ramos</div>
+              <div style="font-size:11px;color:#4B5563">Camelbak Hydrobak — adicionou ao carrinho</div>
+            </div>
+          </div>
+          <div class="td"><span class="badge b-cart">Carrinho</span></div>
+          <div class="td" style="font-weight:500">R$ 289</div>
+          <div class="td"><span class="score-pill score-warm"><i class="ti ti-flame" aria-hidden="true" style="font-size:11px"></i> Morno</span></div>
+          <div class="td"><span class="timer"><i class="ti ti-clock" aria-hidden="true"></i> 3h 45min</span></div>
+          <div class="td" style="font-size:11px;color:#4B5563">Adicionou, nao finalizou</div>
+          <div class="td">
+            <div class="action-btns">
+              <button class="mini-btn green" title="Enviar lembrete"><i class="ti ti-brand-whatsapp" aria-hidden="true"></i></button>
+              <button class="mini-btn" title="Ver carrinho"><i class="ti ti-eye" aria-hidden="true"></i></button>
+              <button class="mini-btn red" title="Descartar"><i class="ti ti-x" aria-hidden="true"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="item-row">
+          <div class="td"><div class="cb" aria-hidden="true"></div></div>
+          <div class="td">
+            <div class="client-avatar" style="background:#FAC775;color:#633806">RS</div>
+            <div>
+              <div style="font-weight:500;font-size:12px">Roberto Santos</div>
+              <div style="font-size:11px;color:#4B5563">Nautika Boot — visitou 2x, nao comprou</div>
+            </div>
+          </div>
+          <div class="td"><span class="badge b-chat">Conversa fria</span></div>
+          <div class="td" style="font-weight:500">R$ 349</div>
+          <div class="td"><span class="score-pill score-cold"><i class="ti ti-snowflake" aria-hidden="true" style="font-size:11px"></i> Frio</span></div>
+          <div class="td"><span class="timer"><i class="ti ti-clock" aria-hidden="true"></i> 1 dia</span></div>
+          <div class="td" style="font-size:11px;color:#4B5563">Sem estoque no momento</div>
+          <div class="td">
+            <div class="action-btns">
+              <button class="mini-btn green" title="Avisar quando chegar"><i class="ti ti-bell" aria-hidden="true"></i></button>
+              <button class="mini-btn" title="Ver historico"><i class="ti ti-eye" aria-hidden="true"></i></button>
+              <button class="mini-btn red" title="Descartar"><i class="ti ti-x" aria-hidden="true"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="item-row">
+          <div class="td"><div class="cb" aria-hidden="true"></div></div>
+          <div class="td">
+            <div class="client-avatar" style="background:#FBEAF0;color:#72243E">LF</div>
+            <div>
+              <div style="font-weight:500;font-size:12px">Luana Ferreira</div>
+              <div style="font-size:11px;color:#4B5563">Salomon Speedcross 6 — PIX gerado ontem</div>
+            </div>
+          </div>
+          <div class="td"><span class="badge b-pix">PIX expirado</span></div>
+          <div class="td" style="font-weight:500">R$ 749</div>
+          <div class="td"><span class="score-pill score-warm"><i class="ti ti-flame" aria-hidden="true" style="font-size:11px"></i> Morno</span></div>
+          <div class="td"><span class="timer"><i class="ti ti-clock" aria-hidden="true"></i> 22h</span></div>
+          <div class="td" style="font-size:11px;color:#4B5563">Gerou PIX, nao pagou</div>
+          <div class="td">
+            <div class="action-btns">
+              <button class="mini-btn green" title="Regerar PIX"><i class="ti ti-qrcode" aria-hidden="true"></i></button>
+              <button class="mini-btn" title="Ver pedido"><i class="ti ti-eye" aria-hidden="true"></i></button>
+              <button class="mini-btn red" title="Descartar"><i class="ti ti-x" aria-hidden="true"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bar">
+          <span>Mostrando 6 de 47 oportunidades</span>
+          <span style="color:#E24B4A;font-weight:500">2 selecionadas · R$ 1.948 em recuperacao</span>
+          <span style="color:#4B5563">Ordenado por urgencia</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+</body>
+</html>

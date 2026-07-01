@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Zennio · Tela 13 · Canais Meta Onboarding</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.5.0/dist/tabler-icons.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{font-family:'Inter',system-ui,sans-serif;background:#FAFBFC;color:#0F1923;min-height:100vh;padding:20px}
+body{max-width:1280px;margin:0 auto}
+.wireframe-header{background:#0F1923;color:#fff;padding:16px 20px;border-radius:8px;margin-bottom:16px;display:flex;align-items:center;justify-content:space-between}
+.wireframe-header h1{font-size:16px;font-weight:500;display:flex;align-items:center;gap:8px}
+.wireframe-header .num{background:#1A56DB;color:#fff;padding:3px 10px;border-radius:12px;font-size:12px;font-weight:600}
+.wireframe-header .meta{font-size:12px;color:#94A3B8}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+</style>
+</head>
+<body>
+<div class="wireframe-header">
+<h1><span class="num">13</span>Zennio · Canais Meta Onboarding</h1>
+<span class="meta">Wireframe · Para Claude Design ou time</span>
+</div>
+<style>
+.shell{display:flex;min-height:720px;border:0.5px solid #F3F4F6;border-radius:8px;overflow:hidden}
+.sidebar{width:200px;flex-shrink:0;background:#FFFFFF;border-right:0.5px solid #F3F4F6;display:flex;flex-direction:column}
+.logo{padding:16px;border-bottom:0.5px solid #F3F4F6;font-weight:500;font-size:15px;display:flex;align-items:center;gap:8px}
+.logo-dot{width:24px;height:24px;border-radius:6px;background:#1A56DB;display:flex;align-items:center;justify-content:center}
+.logo-dot i{font-size:13px;color:#fff}
+.nav{padding:8px;flex:1}
+.nav-section{font-size:11px;color:#9CA3AF;padding:12px 8px 4px;letter-spacing:.5px;text-transform:uppercase}
+.nav-item{display:flex;align-items:center;gap:8px;padding:7px 8px;border-radius:6px;font-size:13px;cursor:pointer;color:#4B5563;margin-bottom:2px}
+.nav-item.active{background:#EFF6FF;color:#0866FF;font-weight:500}
+.nav-item.active i{color:#0866FF}
+.nav-item i{font-size:16px;width:16px}
+.nb{margin-left:auto;font-size:10px;font-weight:500;padding:1px 6px;border-radius:10px}
+.nb-red{background:#E24B4A;color:#fff}.nb-orange{background:#D97706;color:#fff}.nb-green{background:#639922;color:#fff}
+.sidebar-bottom{padding:12px;border-top:0.5px solid #F3F4F6}
+.store-pill{display:flex;align-items:center;gap:8px;padding:8px;border-radius:6px;background:#F5F7FA}
+.store-avatar{width:28px;height:28px;border-radius:50%;background:#1A56DB;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:500;color:#fff}
+.store-name{font-size:12px;font-weight:500}
+.store-plan{font-size:11px;color:#9CA3AF}
+.main{flex:1;display:flex;flex-direction:column;overflow:hidden}
+.topbar{padding:14px 20px;background:#FFFFFF;border-bottom:0.5px solid #F3F4F6;display:flex;align-items:center;justify-content:space-between;flex-shrink:0}
+.topbar-title{font-size:16px;font-weight:500}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:6px;font-size:13px;border:0.5px solid #E5E7EB;background:transparent;cursor:pointer;color:#0F1923}
+.content{flex:1;overflow-y:auto;padding:20px;display:flex;flex-direction:column;gap:16px}
+.progress-banner{background:#EFF6FF;border:0.5px solid #B5D4F4;border-radius:8px;padding:14px 18px;display:flex;align-items:center;gap:16px}
+.pb-icon{width:40px;height:40px;border-radius:50%;background:#0866FF;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.pb-icon i{font-size:20px;color:#fff}
+.pb-title{font-size:14px;font-weight:500;color:#0C447C;margin-bottom:3px}
+.pb-sub{font-size:12px;color:#185FA5}
+.pb-steps{display:flex;align-items:center;gap:6px;margin-left:auto}
+.step-dot{width:10px;height:10px;border-radius:50%}
+.step-done{background:#059669}.step-active{background:#0866FF}.step-pend{background:#E5E7EB}
+.channels-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.channel-card{background:#FFFFFF;border:0.5px solid #F3F4F6;border-radius:8px;overflow:hidden}
+.channel-card.connected{border-color:#9FE1CB}
+.channel-card.pending{border-color:#FAC775}
+.channel-card.locked{opacity:.7}
+.cc-header{padding:12px 14px;display:flex;align-items:center;gap:10px;border-bottom:0.5px solid #F3F4F6}
+.cc-icon{width:36px;height:36px;border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.cc-icon i{font-size:18px}
+.cc-name{font-size:14px;font-weight:500}
+.cc-desc{font-size:11px;color:#4B5563;margin-top:1px}
+.cc-status{margin-left:auto;font-size:11px;padding:3px 10px;border-radius:10px;font-weight:500}
+.s-connected{background:#EAF3DE;color:#27500A}
+.s-pending{background:#FEF3C7;color:#633806}
+.s-locked{background:#F5F7FA;color:#4B5563}
+.cc-body{padding:12px 14px}
+.cc-metric{display:flex;justify-content:space-between;font-size:12px;padding:3px 0;border-bottom:0.5px solid #F3F4F6}
+.cc-metric:last-of-type{border-bottom:none}
+.cc-action{width:100%;margin-top:10px;padding:7px;border-radius:6px;font-size:12px;font-weight:500;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px;border:0.5px solid}
+.btn-connected{background:#F5F7FA;border-color:#E5E7EB;color:#4B5563}
+.btn-pending{background:#FEF3C7;border-color:#FAC775;color:#633806}
+.onboarding-card{background:#FFFFFF;border:0.5px solid #F3F4F6;border-radius:8px;padding:16px}
+.ob-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.ob-title{font-size:14px;font-weight:500;display:flex;align-items:center;gap:7px}
+.ob-title i{color:#0866FF}
+.ob-toggle{display:flex;gap:6px}
+.ob-tab{font-size:12px;padding:4px 12px;border-radius:10px;border:0.5px solid #E5E7EB;color:#4B5563}
+.ob-tab.active{background:#0866FF;color:#fff;border-color:#0866FF;font-weight:500}
+.steps-list{display:flex;flex-direction:column;gap:8px}
+.step-item{display:flex;align-items:flex-start;gap:10px;padding:10px 12px;border-radius:6px;border:0.5px solid #F3F4F6}
+.step-item.done{background:#F0FDF4;border-color:#9FE1CB}
+.step-item.active{background:#EFF6FF;border-color:#B5D4F4;border-left:3px solid #0866FF}
+.step-item.wait{background:#F5F7FA}
+.step-num{width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:500;flex-shrink:0}
+.sn-done{background:#059669;color:#fff}.sn-active{background:#0866FF;color:#fff}.sn-wait{background:#E5E7EB;color:#4B5563}
+.step-title{font-size:13px;font-weight:500;margin-bottom:2px}
+.step-title.done{color:#059669}.step-title.active{color:#0866FF}.step-title.wait{color:#4B5563}
+.step-desc{font-size:11px;color:#4B5563;line-height:1.4}
+.step-btn{display:inline-flex;align-items:center;gap:5px;padding:5px 12px;border-radius:6px;font-size:11px;font-weight:500;border:none;background:#0866FF;color:#fff;margin-top:6px}
+</style>
+
+<div class="shell">
+<div class="sidebar">
+<div class="logo"><div class="logo-dot"><i class="ti ti-bolt"></i></div><span>Zennio</span></div>
+<div class="nav">
+<div class="nav-section">Principal</div>
+<div class="nav-item"><i class="ti ti-layout-dashboard"></i> Painel</div>
+<div class="nav-item"><i class="ti ti-brand-whatsapp"></i> WhatsApp <span class="nb nb-red">12</span></div>
+<div class="nav-item"><i class="ti ti-shopping-cart"></i> Pedidos</div>
+<div class="nav-item"><i class="ti ti-package"></i> Catalogo</div>
+<div class="nav-section">Canais</div>
+<div class="nav-item active"><i class="ti ti-brand-meta"></i> Canais Meta <span class="nb nb-orange">2</span></div>
+<div class="nav-item"><i class="ti ti-robot"></i> Motor IA</div>
+<div class="nav-item"><i class="ti ti-refresh"></i> Recorrencia</div>
+<div class="nav-section">Gestao</div>
+<div class="nav-item"><i class="ti ti-trending-up"></i> Ranking</div>
+<div class="nav-item"><i class="ti ti-chart-bar"></i> Relatorios</div>
+<div class="nav-item"><i class="ti ti-users"></i> Gestores</div>
+</div>
+<div class="sidebar-bottom"><div class="store-pill"><div class="store-avatar">DJ</div><div><div class="store-name">Dalia Varejo</div><div class="store-plan">Plano Growth</div></div></div></div>
+</div>
+
+<div class="main">
+<div class="topbar">
+<div class="topbar-title">Canais Meta</div>
+<div style="display:flex;gap:8px"><button class="btn"><i class="ti ti-help"></i> Preciso de ajuda</button><button class="btn" style="background:#0866FF;color:#fff;border-color:#0866FF"><i class="ti ti-brand-meta"></i> Verificar conta Meta</button></div>
+</div>
+
+<div class="content">
+<div class="progress-banner">
+<div class="pb-icon"><i class="ti ti-brand-meta"></i></div>
+<div style="flex:1">
+<div class="pb-title">Conecte seus canais Meta - WhatsApp, Instagram e Facebook</div>
+<div class="pb-sub">Seu catalogo ja esta enriquecido e pronto para distribuir. Falta conectar os canais.</div>
+</div>
+<div class="pb-steps">
+<div class="step-dot step-done"></div>
+<div class="step-dot step-active"></div>
+<div class="step-dot step-pend"></div>
+<div class="step-dot step-pend"></div>
+<span style="font-size:12px;color:#185FA5;margin-left:4px">2 de 4</span>
+</div>
+</div>
+
+<div class="channels-grid">
+
+<div class="channel-card connected">
+<div class="cc-header">
+<div class="cc-icon" style="background:#DCFCE7"><i class="ti ti-brand-whatsapp" style="color:#059669"></i></div>
+<div><div class="cc-name">WhatsApp Business</div><div class="cc-desc">Agente IA 24/7 + vendas conversacionais</div></div>
+<span class="cc-status s-connected">Conectado</span>
+</div>
+<div class="cc-body">
+<div class="cc-metric"><span style="color:#4B5563">Numero</span><span style="font-weight:500">(11) 98888-0001</span></div>
+<div class="cc-metric"><span style="color:#4B5563">Modo</span><span style="font-weight:500">Coexistence ativo</span></div>
+<div class="cc-metric"><span style="color:#4B5563">Conversas hoje</span><span style="font-weight:500;color:#059669">47</span></div>
+<div class="cc-metric"><span style="color:#4B5563">Quality Rating</span><span style="font-weight:500;color:#059669">Verde</span></div>
+<button class="cc-action btn-connected"><i class="ti ti-settings"></i> Gerenciar</button>
+</div>
+</div>
+
+<div class="channel-card pending">
+<div class="cc-header">
+<div class="cc-icon" style="background:#FFF0F5"><i class="ti ti-brand-instagram" style="color:#E1306C"></i></div>
+<div><div class="cc-name">Instagram Business</div><div class="cc-desc">DM automatico para comentarios</div></div>
+<span class="cc-status s-pending">Pendente</span>
+</div>
+<div class="cc-body">
+<div class="cc-metric"><span style="color:#4B5563">Conta detectada</span><span style="font-weight:500">@daliavarejo</span></div>
+<div class="cc-metric"><span style="color:#4B5563">Permissao DM</span><span style="font-weight:500;color:#D97706">Aguardando</span></div>
+<div class="cc-metric"><span style="color:#4B5563">App Review Meta</span><span style="font-weight:500;color:#D97706">5-14 dias</span></div>
+<button class="cc-action btn-pending"><i class="ti ti-player-play"></i> Continuar configuracao</button>
+</div>
+</div>
+
+<div class="channel-card locked">
+<div class="cc-header">
+<div class="cc-icon" style="background:#EFF6FF"><i class="ti ti-brand-facebook" style="color:#1877F2"></i></div>
+<div><div class="cc-name">Facebook Commerce</div><div class="cc-desc">Catalogo no Shop e Marketplace</div></div>
+<span class="cc-status s-locked">Aguarda Instagram</span>
+</div>
+<div class="cc-body">
+<div class="cc-metric"><span style="color:#4B5563">Commerce Manager</span><span style="font-weight:500;color:#4B5563">Nao criado</span></div>
+<div class="cc-metric"><span style="color:#4B5563">Facebook Shop</span><span style="font-weight:500;color:#4B5563">Inativo</span></div>
+<div class="cc-metric"><span style="color:#4B5563">Produtos</span><span style="font-weight:500;color:#4B5563">0</span></div>
+<button class="cc-action btn-connected" disabled><i class="ti ti-lock"></i> Disponivel apos Instagram</button>
+</div>
+</div>
+
+<div class="channel-card locked">
+<div class="cc-header">
+<div class="cc-icon" style="background:#EDE9FE"><i class="ti ti-speakerphone" style="color:#7C3AED"></i></div>
+<div><div class="cc-name">Comment-to-DM IA</div><div class="cc-desc">DM automatico para curtidas/comentarios</div></div>
+<span class="cc-status s-locked">Aguarda Instagram</span>
+</div>
+<div class="cc-body">
+<div class="cc-metric"><span style="color:#4B5563">Posts monitorados</span><span style="font-weight:500;color:#4B5563">0</span></div>
+<div class="cc-metric"><span style="color:#4B5563">DMs enviados/mes</span><span style="font-weight:500;color:#4B5563">0</span></div>
+<div class="cc-metric"><span style="color:#4B5563">Taxa conversao</span><span style="font-weight:500;color:#4B5563">-</span></div>
+<button class="cc-action btn-connected" disabled><i class="ti ti-lock"></i> Disponivel apos Instagram</button>
+</div>
+</div>
+
+</div>
+
+<div class="onboarding-card">
+<div class="ob-header">
+<span class="ob-title"><i class="ti ti-list-check"></i> Guia de configuracao</span>
+<div class="ob-toggle"><div class="ob-tab active">Sem conta Meta</div><div class="ob-tab">Ja tenho conta Meta</div></div>
+</div>
+
+<div class="steps-list">
+
+<div class="step-item done">
+<div class="step-num sn-done"><i class="ti ti-check" style="font-size:12px"></i></div>
+<div style="flex:1">
+<div class="step-title done">Conta Meta Business criada e verificada</div>
+<div class="step-desc">CNPJ, razao social e documentos aprovados pela Meta</div>
+</div>
+</div>
+
+<div class="step-item done">
+<div class="step-num sn-done"><i class="ti ti-check" style="font-size:12px"></i></div>
+<div style="flex:1">
+<div class="step-title done">WhatsApp Business API conectado</div>
+<div class="step-desc">Numero (11) 98888-0001 conectado via Embedded Signup. Coexistence ativo.</div>
+</div>
+</div>
+
+<div class="step-item active">
+<div class="step-num sn-active">3</div>
+<div style="flex:1">
+<div class="step-title active">Conectar Instagram Business</div>
+<div class="step-desc">Authorize o acesso ao @daliavarejo. O sistema vai solicitar permissao para DM e comentarios.</div>
+<button class="step-btn"><i class="ti ti-brand-instagram"></i> Autorizar Instagram agora</button>
+</div>
+</div>
+
+<div class="step-item wait">
+<div class="step-num sn-wait">4</div>
+<div style="flex:1">
+<div class="step-title wait">App Review da Meta - permissao de DM</div>
+<div class="step-desc">Apos autorizar, a Meta aprova a permissao em 5 a 14 dias uteis.</div>
+</div>
+</div>
+
+<div class="step-item wait">
+<div class="step-num sn-wait">5</div>
+<div style="flex:1">
+<div class="step-title wait">Facebook Commerce Manager</div>
+<div class="step-desc">O catalogo enriquecido sera importado automaticamente.</div>
+</div>
+</div>
+
+<div class="step-item wait">
+<div class="step-num sn-wait">6</div>
+<div style="flex:1">
+<div class="step-title wait">Configurar automacoes de Comment-to-DM</div>
+<div class="step-desc">Defina quais tipos de comentario disparam DM automatico.</div>
+</div>
+</div>
+
+</div>
+</div>
+
+</div>
+</div>
+</div>
+</body>
+</html>
